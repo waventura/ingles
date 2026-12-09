@@ -69,6 +69,31 @@
       "id": "b2_7",
       "level": "B2",
       "title": "7. Vocabulary Day: I Want It That Way"
+    },
+    {
+      "id": "b2_8",
+      "level": "B2",
+      "title": "8. WH-Questions (Guía Completa)"
+    },
+    {
+      "id": "b2_9",
+      "level": "B2",
+      "title": "9. Adverbios de Frecuencia (0%–100%)"
+    },
+    {
+      "id": "b2_10",
+      "level": "B2",
+      "title": "10. Pasado Simple & 20 Irregulares"
+    },
+    {
+      "id": "b2_11",
+      "level": "B2",
+      "title": "11. Modales (Can, Could, Should, Must)"
+    },
+    {
+      "id": "b2_12",
+      "level": "B2",
+      "title": "12. Comparativos y Superlativos"
     }
   ],
   "connectors": [
@@ -121,6 +146,21 @@
       "en": "Besides,",
       "es": "Además,",
       "use": "Sumar otro punto"
+    },
+    {
+      "en": "However,",
+      "es": "Sin embargo,",
+      "use": "Contrastar idea"
+    },
+    {
+      "en": "So,",
+      "es": "Así que / Por eso,",
+      "use": "Resultado"
+    },
+    {
+      "en": "In my opinion,",
+      "es": "En mi opinión,",
+      "use": "Dar opinión"
     }
   ],
   "pronouns": [
@@ -1305,6 +1345,90 @@
       "es": "Estrenar ropa",
       "pron": "/uer niu kloudz/",
       "ex": "I will wear new clothes on Christmas."
+    },
+    {
+      "cat": "Pasado (B2)",
+      "en": "Go → Went",
+      "es": "Ir → Fui / Fue",
+      "pron": "/gou → uent/",
+      "ex": "Yesterday I went to work early."
+    },
+    {
+      "cat": "Pasado (B2)",
+      "en": "Eat → Ate",
+      "es": "Comer → Comí / Comió",
+      "pron": "/it → eit/",
+      "ex": "We ate pupusas last night."
+    },
+    {
+      "cat": "Pasado (B2)",
+      "en": "Buy → Bought",
+      "es": "Comprar → Compré",
+      "pron": "/bai → bot/",
+      "ex": "I bought a new book yesterday."
+    },
+    {
+      "cat": "Pasado (B2)",
+      "en": "Think → Thought",
+      "es": "Pensar → Pensé",
+      "pron": "/zink → zot/",
+      "ex": "I thought the class was great."
+    },
+    {
+      "cat": "Pasado (B2)",
+      "en": "Speak → Spoke",
+      "es": "Hablar → Hablé",
+      "pron": "/spik → spouk/",
+      "ex": "She spoke English very clearly."
+    },
+    {
+      "cat": "Pasado (B2)",
+      "en": "Wake up → Woke up",
+      "es": "Despertar → Desperté",
+      "pron": "/ueik ap → uouk ap/",
+      "ex": "I woke up at 7:00 AM today."
+    },
+    {
+      "cat": "Modales (B2)",
+      "en": "Should",
+      "es": "Debería (consejo)",
+      "pron": "/shud/",
+      "ex": "You should listen to English every day."
+    },
+    {
+      "cat": "Modales (B2)",
+      "en": "Could you...?",
+      "es": "¿Podrías...? (cortés)",
+      "pron": "/kud iu/",
+      "ex": "Could you repeat that, please?"
+    },
+    {
+      "cat": "Modales (B2)",
+      "en": "Have to",
+      "es": "Tener que (obligación)",
+      "pron": "/jav tu/",
+      "ex": "I have to finish my homework tonight."
+    },
+    {
+      "cat": "Frecuencia (B2)",
+      "en": "Often",
+      "es": "A menudo / Seguido",
+      "pron": "/ó-fen/",
+      "ex": "I often practice my speaking."
+    },
+    {
+      "cat": "Frecuencia (B2)",
+      "en": "Rarely",
+      "es": "Rara vez",
+      "pron": "/rér-li/",
+      "ex": "He rarely eats fast food."
+    },
+    {
+      "cat": "Conectores (B2)",
+      "en": "However",
+      "es": "Sin embargo",
+      "pron": "/jau-é-ver/",
+      "ex": "It was difficult; however, I did it."
     }
   ],
   "quizBank": [
@@ -1703,6 +1827,94 @@
       ],
       "ans": 1,
       "exp": "Umbrella comienza con sonido vocal (/am-bré-la/), por eso lleva an."
+    },
+    {
+      "level": "B2",
+      "q": "Adverbio de frecuencia + verbo To Be: elige la oración correcta:",
+      "opts": [
+        "She always is happy.",
+        "She is always happy.",
+        "Always she is happy."
+      ],
+      "ans": 1,
+      "exp": "El adverbio de frecuencia va DESPUÉS del verbo To Be (is always), pero ANTES de otros verbos (always wakes up)."
+    },
+    {
+      "level": "B2",
+      "q": "Pasado Simple (negativa): \"Yesterday I ___ to the party.\"",
+      "opts": [
+        "didn't went",
+        "didn't go",
+        "not went"
+      ],
+      "ans": 1,
+      "exp": "Con el auxiliar didn't el verbo principal vuelve a su forma base: didn't go."
+    },
+    {
+      "level": "B2",
+      "q": "Pasado Simple (pregunta): \"___ you study English last night?\"",
+      "opts": [
+        "Did",
+        "Do",
+        "Were"
+      ],
+      "ans": 0,
+      "exp": "Para preguntas en Pasado Simple con verbos de acción (study) usamos el auxiliar Did."
+    },
+    {
+      "level": "B2",
+      "q": "¿Cuál es el pasado del verbo irregular \"Buy\" (comprar)?",
+      "opts": [
+        "Buyed",
+        "Bought",
+        "Brought"
+      ],
+      "ans": 1,
+      "exp": "Buy → Bought (comprar → compré). Brought es el pasado de Bring (traer)."
+    },
+    {
+      "level": "B2",
+      "q": "Verbos modales (consejo): \"You ___ practice 15 minutes every day.\"",
+      "opts": [
+        "should to",
+        "should",
+        "shoulds"
+      ],
+      "ans": 1,
+      "exp": "Después de modales (can, could, should, must) el verbo va limpio sin \"to\" ni \"-s\"."
+    },
+    {
+      "level": "B2",
+      "q": "Comparativo irregular: \"My English is ___ than last month.\"",
+      "opts": [
+        "more good",
+        "gooder",
+        "better"
+      ],
+      "ans": 2,
+      "exp": "Good es irregular: good → better (comparativo) → the best (superlativo)."
+    },
+    {
+      "level": "B2",
+      "q": "Comparativo de adjetivo largo: \"This phone is ___ than my old one.\"",
+      "opts": [
+        "expensiver",
+        "more expensive",
+        "most expensive"
+      ],
+      "ans": 1,
+      "exp": "Con adjetivos largos (expensive) usamos \"more + adjetivo + than\"."
+    },
+    {
+      "level": "B2",
+      "q": "WH-Question de frecuencia: \"___ do you exercise?\" — \"Three times a week.\"",
+      "opts": [
+        "How much",
+        "How often",
+        "Where"
+      ],
+      "ans": 1,
+      "exp": "How often pregunta con qué frecuencia realizas una actividad."
     }
   ],
   "homework": {
@@ -1797,6 +2009,34 @@
         "wrong": "I am agree with you.",
         "right": "I agree with you.",
         "why": "Agree ya es un verbo (estar de acuerdo); no necesita am/is/are antes."
+      },
+      {
+        "level": "B2",
+        "topic": "Pasado con didn't",
+        "wrong": "I didn't went to class yesterday.",
+        "right": "I didn't go to class yesterday.",
+        "why": "Después de did / didn't el verbo siempre vuelve a su forma base (go)."
+      },
+      {
+        "level": "B2",
+        "topic": "Modales sin \"to\"",
+        "wrong": "You should to practice more.",
+        "right": "You should practice more.",
+        "why": "Can, could, should y must nunca llevan \"to\" antes del verbo."
+      },
+      {
+        "level": "B2",
+        "topic": "Comparativo de Good",
+        "wrong": "My pronunciation is more good now.",
+        "right": "My pronunciation is better now.",
+        "why": "Good es irregular: su comparativo es better y su superlativo es the best."
+      },
+      {
+        "level": "B2",
+        "topic": "Why vs. Because",
+        "wrong": "Why I want a better job.",
+        "right": "Because I want a better job.",
+        "why": "Why es para preguntar (¿Por qué?); Because es para responder (Porque)."
       }
     ],
     "fillBlanks": [
@@ -2085,6 +2325,84 @@
         ],
         "hint": "Profesión que repara tuberías.",
         "exp": "Plumber significa plomero."
+      },
+      {
+        "level": "B2",
+        "topic": "Pasado Simple (Negativa)",
+        "sentence": "Yesterday I ___ go to work because I was sick.",
+        "answer": "didn't",
+        "options": [
+          "didn't",
+          "don't",
+          "wasn't"
+        ],
+        "hint": "Negación en pasado con verbo de acción (go).",
+        "exp": "Usamos didn't + verbo base para negar acciones en pasado."
+      },
+      {
+        "level": "B2",
+        "topic": "Verbos Irregulares",
+        "sentence": "Last weekend we ___ to the beach and ___ pupusas.",
+        "answer": "went / ate",
+        "options": [
+          "goed / eated",
+          "went / ate",
+          "go / eat"
+        ],
+        "hint": "Pasado de go y eat.",
+        "exp": "Go → went; eat → ate."
+      },
+      {
+        "level": "B2",
+        "topic": "Adverbios de Frecuencia",
+        "sentence": "My brother is ___ late for work.",
+        "answer": "never",
+        "options": [
+          "never",
+          "doesn't never",
+          "not never"
+        ],
+        "hint": "En inglés no se usa doble negación.",
+        "exp": "Con \"never\" el verbo va en afirmativo: He is never late."
+      },
+      {
+        "level": "B2",
+        "topic": "Modales (Consejo)",
+        "sentence": "If you feel tired, you ___ rest and drink water.",
+        "answer": "should",
+        "options": [
+          "should",
+          "should to",
+          "can to"
+        ],
+        "hint": "Consejo / recomendación sin \"to\".",
+        "exp": "Should + verbo base se usa para dar consejos."
+      },
+      {
+        "level": "B2",
+        "topic": "Comparativos",
+        "sentence": "Speaking English is ___ than before because I practice daily.",
+        "answer": "easier",
+        "options": [
+          "more easy",
+          "easier",
+          "easiest"
+        ],
+        "hint": "Adjetivo corto terminado en -y.",
+        "exp": "Easy cambia la -y a -ier en comparativo: easier than."
+      },
+      {
+        "level": "B2",
+        "topic": "WH-Questions",
+        "sentence": "___ do you study English every night?",
+        "answer": "Why",
+        "options": [
+          "Why",
+          "Because",
+          "Who"
+        ],
+        "hint": "Pregunta por la razón.",
+        "exp": "Why se usa para preguntar (¿Por qué?); Because para responder (Porque)."
       }
     ],
     "miniChallenges": [
@@ -2143,6 +2461,34 @@
         "promptEs": "Di en inglés: \"Normalmente tomo café, pero hoy estoy tomando té.\"",
         "hintEn": "Usa: Usually I drink... / today I am drinking...",
         "answerEn": "Usually I drink coffee, but today I am drinking tea."
+      },
+      {
+        "level": "B2",
+        "topic": "Pasado Simple",
+        "promptEs": "Di en inglés: \"Ayer me desperté temprano, fui al trabajo y comí con mi familia.\"",
+        "hintEn": "Usa: woke up / went to work / ate with",
+        "answerEn": "Yesterday, I woke up early, went to work, and ate with my family."
+      },
+      {
+        "level": "B2",
+        "topic": "Verbos Modales",
+        "promptEs": "Di en inglés: \"¿Podrías repetir eso más despacio, por favor?\"",
+        "hintEn": "Usa: Could you repeat... / more slowly",
+        "answerEn": "Could you repeat that more slowly, please?"
+      },
+      {
+        "level": "B2",
+        "topic": "Adverbios de Frecuencia",
+        "promptEs": "Di en inglés: \"Normalmente estudio inglés por la noche y nunca falto a clase.\"",
+        "hintEn": "Usa: usually study / never miss class",
+        "answerEn": "I usually study English at night, and I never miss class."
+      },
+      {
+        "level": "B2",
+        "topic": "Comparativos",
+        "promptEs": "Di en inglés: \"Practicar todos los días es la mejor manera de aprender.\"",
+        "hintEn": "Usa: Practicing every day / the best way",
+        "answerEn": "Practicing every day is the best way to learn."
       }
     ],
     "sentenceBuilder": [
@@ -2288,6 +2634,76 @@
           "bank."
         ],
         "exp": "Un empleo específico es contable: a new job."
+      },
+      {
+        "level": "B2",
+        "topic": "Adverbios de Frecuencia",
+        "promptEs": "Ordena: \"Ella siempre está feliz en clase.\"",
+        "words": [
+          "She",
+          "is",
+          "always",
+          "happy",
+          "in",
+          "class."
+        ],
+        "exp": "El adverbio de frecuencia va DESPUÉS del verbo To Be (is always)."
+      },
+      {
+        "level": "B2",
+        "topic": "Pasado Simple (Negativa)",
+        "promptEs": "Ordena: \"Ayer no fui al trabajo.\"",
+        "words": [
+          "Yesterday",
+          "I",
+          "didn't",
+          "go",
+          "to",
+          "work."
+        ],
+        "exp": "Con didn't el verbo principal va en forma base (go, no went)."
+      },
+      {
+        "level": "B2",
+        "topic": "Verbos Modales",
+        "promptEs": "Ordena: \"Deberías practicar inglés todos los días.\"",
+        "words": [
+          "You",
+          "should",
+          "practice",
+          "English",
+          "every",
+          "day."
+        ],
+        "exp": "Modal should + verbo en forma base sin \"to\"."
+      },
+      {
+        "level": "B2",
+        "topic": "Comparativos",
+        "promptEs": "Ordena: \"Mi inglés es mejor que antes.\"",
+        "words": [
+          "My",
+          "English",
+          "is",
+          "better",
+          "than",
+          "before."
+        ],
+        "exp": "Good → better than (comparativo irregular)."
+      },
+      {
+        "level": "B2",
+        "topic": "WH-Questions (Frecuencia)",
+        "promptEs": "Ordena: \"¿Con qué frecuencia practicas inglés?\"",
+        "words": [
+          "How",
+          "often",
+          "do",
+          "you",
+          "practice",
+          "English?"
+        ],
+        "exp": "Estructura: How often + do/does + sujeto + verbo base?"
       }
     ]
   },
@@ -2594,5 +3010,283 @@
         }
       ]
     }
-  ]
+  ],
+  "b2Extra": {
+    "whQuestions": [
+      {
+        "wh": "What",
+        "es": "Qué / Cuál",
+        "use": "Cosas, acciones, información",
+        "q": "What do you do in your free time?",
+        "a": "I listen to music and study English."
+      },
+      {
+        "wh": "Where",
+        "es": "Dónde",
+        "use": "Lugares y ubicación",
+        "q": "Where does your sister live?",
+        "a": "She lives near the park."
+      },
+      {
+        "wh": "When",
+        "es": "Cuándo",
+        "use": "Tiempo, días, fechas",
+        "q": "When do you start your English class?",
+        "a": "I start at 8:00 PM on Mondays."
+      },
+      {
+        "wh": "Who",
+        "es": "Quién",
+        "use": "Personas",
+        "q": "Who do you live with?",
+        "a": "I live with my parents."
+      },
+      {
+        "wh": "Why",
+        "es": "Por qué",
+        "use": "Razones (se responde con because)",
+        "q": "Why are you learning English?",
+        "a": "Because it opens better job opportunities."
+      },
+      {
+        "wh": "How",
+        "es": "Cómo",
+        "use": "Manera, estado o pasos",
+        "q": "How do you go to work?",
+        "a": "I usually take the bus."
+      },
+      {
+        "wh": "How often",
+        "es": "Con qué frecuencia",
+        "use": "Hábitos y rutinas",
+        "q": "How often do you practice English?",
+        "a": "I practice every day for 20 minutes."
+      },
+      {
+        "wh": "How much / many",
+        "es": "Cuánto / Cuántos",
+        "use": "Cantidad (much = incontable, many = contable)",
+        "q": "How many brothers do you have?",
+        "a": "I have two brothers."
+      }
+    ],
+    "frequencyAdverbs": [
+      {
+        "word": "Always",
+        "pct": 100,
+        "es": "Siempre",
+        "ex": "I always brush my teeth after breakfast."
+      },
+      {
+        "word": "Usually",
+        "pct": 80,
+        "es": "Normalmente",
+        "ex": "She usually wakes up at 6:00 AM."
+      },
+      {
+        "word": "Often",
+        "pct": 65,
+        "es": "A menudo / Seguido",
+        "ex": "We often eat pupusas on weekends."
+      },
+      {
+        "word": "Sometimes",
+        "pct": 50,
+        "es": "A veces",
+        "ex": "Sometimes I watch movies in English."
+      },
+      {
+        "word": "Rarely",
+        "pct": 15,
+        "es": "Rara vez",
+        "ex": "He rarely drinks soda."
+      },
+      {
+        "word": "Never",
+        "pct": 0,
+        "es": "Nunca",
+        "ex": "They are never late for class."
+      }
+    ],
+    "irregularVerbs": [
+      {
+        "base": "Go",
+        "past": "Went",
+        "es": "Ir",
+        "ex": "Yesterday I went to the supermarket."
+      },
+      {
+        "base": "Eat",
+        "past": "Ate",
+        "es": "Comer",
+        "ex": "We ate pizza last night."
+      },
+      {
+        "base": "Have",
+        "past": "Had",
+        "es": "Tener / Comer",
+        "ex": "I had a great weekend with my family."
+      },
+      {
+        "base": "Do",
+        "past": "Did",
+        "es": "Hacer",
+        "ex": "She did her homework before dinner."
+      },
+      {
+        "base": "See",
+        "past": "Saw",
+        "es": "Ver",
+        "ex": "I saw an amazing movie on Saturday."
+      },
+      {
+        "base": "Make",
+        "past": "Made",
+        "es": "Hacer / Crear",
+        "ex": "My mom made delicious coffee."
+      },
+      {
+        "base": "Get",
+        "past": "Got",
+        "es": "Conseguir / Recibir",
+        "ex": "He got a new job last month."
+      },
+      {
+        "base": "Take",
+        "past": "Took",
+        "es": "Tomar / Llevar",
+        "ex": "I took a shower at 6:30 AM."
+      },
+      {
+        "base": "Buy",
+        "past": "Bought",
+        "es": "Comprar",
+        "ex": "She bought a new notebook."
+      },
+      {
+        "base": "Come",
+        "past": "Came",
+        "es": "Venir",
+        "ex": "My friends came to my house yesterday."
+      },
+      {
+        "base": "Give",
+        "past": "Gave",
+        "es": "Dar",
+        "ex": "The teacher gave us good advice."
+      },
+      {
+        "base": "Know",
+        "past": "Knew",
+        "es": "Saber / Conocer",
+        "ex": "I knew all the answers on the quiz."
+      },
+      {
+        "base": "Think",
+        "past": "Thought",
+        "es": "Pensar",
+        "ex": "I thought the exam was easy."
+      },
+      {
+        "base": "Speak",
+        "past": "Spoke",
+        "es": "Hablar",
+        "ex": "We spoke English for ten minutes."
+      },
+      {
+        "base": "Write",
+        "past": "Wrote",
+        "es": "Escribir",
+        "ex": "I wrote my own answers in my notebook."
+      },
+      {
+        "base": "Read",
+        "past": "Read (/red/)",
+        "es": "Leer",
+        "ex": "Yesterday I read a short story in English."
+      },
+      {
+        "base": "Sleep",
+        "past": "Slept",
+        "es": "Dormir",
+        "ex": "I slept eight hours last night."
+      },
+      {
+        "base": "Drink",
+        "past": "Drank",
+        "es": "Beber / Tomar",
+        "ex": "He drank two glasses of water."
+      },
+      {
+        "base": "Wake up",
+        "past": "Woke up",
+        "es": "Despertarse",
+        "ex": "On Sunday I woke up at 8:00 AM."
+      },
+      {
+        "base": "Feel",
+        "past": "Felt",
+        "es": "Sentirse",
+        "ex": "I felt very confident during the presentation."
+      }
+    ],
+    "modals": [
+      {
+        "modal": "CAN / CAN'T",
+        "es": "Poder (Habilidad / Permiso)",
+        "rule": "Sujeto + can/can't + verbo base (sin \"to\")",
+        "ex": "I can speak English better now. Can you help me?"
+      },
+      {
+        "modal": "COULD",
+        "es": "Podría / Pude (Cortesía o pasado)",
+        "rule": "Ideal para pedir algo con mucha educación",
+        "ex": "Could you repeat that slowly, please?"
+      },
+      {
+        "modal": "SHOULD / SHOULDN'T",
+        "es": "Debería (Consejo / Recomendación)",
+        "rule": "Sujeto + should + verbo base",
+        "ex": "You should practice English 15 minutes every day."
+      },
+      {
+        "modal": "HAVE TO / DON'T HAVE TO",
+        "es": "Tener que (Obligación externa)",
+        "rule": "Con He/She/It usa \"has to\" / \"doesn't have to\"",
+        "ex": "I have to wake up early tomorrow. She has to work on Saturday."
+      },
+      {
+        "modal": "MUST / MUSTN'T",
+        "es": "Deber (Regla fuerte / Prohibición)",
+        "rule": "Mustn't = está prohibido",
+        "ex": "You must study for the test. You mustn't use your phone during the exam."
+      }
+    ],
+    "comparatives": [
+      {
+        "rule": "Adjetivos cortos (1 sílaba)",
+        "comp": "+ er (than)",
+        "sup": "the + est",
+        "ex": "Today is colder than yesterday. Winter is the coldest season."
+      },
+      {
+        "rule": "Terminados en -y",
+        "comp": "-ier (than)",
+        "sup": "the + -iest",
+        "ex": "English is easier than before. This is the easiest lesson."
+      },
+      {
+        "rule": "Adjetivos largos (2+ sílabas)",
+        "comp": "more + adj (than)",
+        "sup": "the most + adj",
+        "ex": "This phone is more expensive than mine. It is the most useful app."
+      },
+      {
+        "rule": "Irregulares (¡Memorízalos!)",
+        "comp": "good → better • bad → worse",
+        "sup": "the best • the worst",
+        "ex": "My English is better now. Practice is the best way to learn."
+      }
+    ]
+  }
 }

@@ -1476,6 +1476,106 @@ function prevSentenceBuilder() {
 }
 
 // ============================================================
+// B2 EXTRA: WH-QUESTIONS, FRECUENCIA, IRREGULARES, MODALES, COMPARATIVOS
+// ============================================================
+function renderIrregularVerbs() {
+  const el = document.getElementById('b2-irregular-grid');
+  if (!el) return;
+  const q = (document.getElementById('irregular-search')?.value || '').toLowerCase().trim();
+  const list = ((BASE_DATA.b2Extra && BASE_DATA.b2Extra.irregularVerbs) || []).filter(v =>
+    !q ||
+    v.base.toLowerCase().includes(q) ||
+    v.past.toLowerCase().includes(q) ||
+    v.es.toLowerCase().includes(q)
+  );
+  if (!list.length) {
+    el.innerHTML = '<p class="col-span-full text-slate-400 text-xs py-2">No se encontraron verbos.</p>';
+    return;
+  }
+  el.innerHTML = list.map(v => `
+    <button onclick="speak('${escapeAttr(v.base + '. ' + v.past.replace(/\s*\(.*?\)/g, '') + '. ' + v.ex)}')" class="min-h-[58px] text-left bg-slate-50 hover:bg-purple-50 p-3 rounded-xl border border-slate-200 flex items-center justify-between gap-2 active:scale-[0.99] transition">
+      <div class="space-y-0.5 min-w-0">
+        <div class="font-extrabold text-purple-800">${escapeHtml(v.base)} → <span class="text-indigo-700">${escapeHtml(v.past)}</span> <span class="font-semibold text-slate-500">(${escapeHtml(v.es)})</span></div>
+        <div class="text-[11px] italic text-slate-600">"${escapeHtml(v.ex)}"</div>
+      </div>
+      <span class="shrink-0">🔊</span>
+    </button>
+  `).join('');
+}
+
+function renderB2Extra() {
+  const extra = BASE_DATA.b2Extra || {};
+
+  const whEl = document.getElementById('b2-wh-grid');
+  if (whEl && Array.isArray(extra.whQuestions)) {
+    whEl.innerHTML = extra.whQuestions.map(w => `
+      <button onclick="speak('${escapeAttr(w.q + ' ' + w.a)}')" class="text-left bg-slate-50 hover:bg-indigo-50 p-3 rounded-xl border border-slate-200 space-y-1 active:scale-[0.99] transition">
+        <div class="flex items-center justify-between gap-2">
+          <span class="font-black text-indigo-700 text-xs">${escapeHtml(w.wh)} <span class="font-semibold text-slate-500">(${escapeHtml(w.es)})</span></span>
+          <span>🔊</span>
+        </div>
+        <div class="text-[11px] text-slate-500">${escapeHtml(w.use)}</div>
+        <div class="text-xs font-bold text-slate-900">"${escapeHtml(w.q)}"</div>
+        <div class="text-[11px] text-emerald-700 font-semibold">→ ${escapeHtml(w.a)}</div>
+      </button>
+    `).join('');
+  }
+
+  const freqEl = document.getElementById('b2-freq-list');
+  if (freqEl && Array.isArray(extra.frequencyAdverbs)) {
+    freqEl.innerHTML = extra.frequencyAdverbs.map(f => `
+      <button onclick="speak('${escapeAttr(f.word + '. ' + f.ex)}')" class="w-full text-left bg-slate-50 hover:bg-purple-50 p-3 rounded-xl border border-slate-200 space-y-1.5 active:scale-[0.99] transition">
+        <div class="flex items-center justify-between gap-2">
+          <div>
+            <span class="font-black text-purple-700">${escapeHtml(f.word)}</span>
+            <span class="text-slate-500 font-semibold"> — ${escapeHtml(f.es)}</span>
+          </div>
+          <span class="text-[11px] font-black text-indigo-700">${f.pct}% 🔊</span>
+        </div>
+        <div class="w-full h-2 bg-slate-200 rounded-full overflow-hidden">
+          <div class="h-full bg-gradient-to-r from-indigo-500 to-purple-600 rounded-full" style="width: ${f.pct}%"></div>
+        </div>
+        <div class="text-[11px] italic text-slate-600">"${escapeHtml(f.ex)}"</div>
+      </button>
+    `).join('');
+  }
+
+  renderIrregularVerbs();
+
+  const modalsEl = document.getElementById('b2-modals-list');
+  if (modalsEl && Array.isArray(extra.modals)) {
+    modalsEl.innerHTML = extra.modals.map(m => `
+      <div class="bg-slate-50 p-3 rounded-xl border border-slate-200 space-y-1.5">
+        <div class="flex flex-wrap items-center justify-between gap-1">
+          <strong class="text-indigo-700 text-xs">${escapeHtml(m.modal)}</strong>
+          <span class="text-[11px] font-bold text-slate-500">${escapeHtml(m.es)}</span>
+        </div>
+        <div class="text-[11px] text-slate-600">📐 ${escapeHtml(m.rule)}</div>
+        <button onclick="speak('${escapeAttr(m.ex)}')" class="w-full text-left bg-white hover:bg-indigo-50 px-3 py-2 rounded-lg border border-slate-200 text-xs font-semibold text-indigo-900 flex items-center justify-between gap-2">
+          <span>"${escapeHtml(m.ex)}"</span><span class="shrink-0">🔊</span>
+        </button>
+      </div>
+    `).join('');
+  }
+
+  const compEl = document.getElementById('b2-comp-list');
+  if (compEl && Array.isArray(extra.comparatives)) {
+    compEl.innerHTML = extra.comparatives.map(c => `
+      <div class="bg-slate-50 p-3 rounded-xl border border-slate-200 space-y-1.5">
+        <div class="font-extrabold text-purple-800">${escapeHtml(c.rule)}</div>
+        <div class="flex flex-wrap gap-1.5 text-[11px]">
+          <span class="px-2 py-0.5 rounded-md bg-indigo-100 text-indigo-800 font-bold">Comp: ${escapeHtml(c.comp)}</span>
+          <span class="px-2 py-0.5 rounded-md bg-purple-100 text-purple-800 font-bold">Sup: ${escapeHtml(c.sup)}</span>
+        </div>
+        <button onclick="speak('${escapeAttr(c.ex)}')" class="w-full text-left bg-white hover:bg-purple-50 px-3 py-2 rounded-lg border border-slate-200 text-xs font-semibold text-slate-800 flex items-center justify-between gap-2">
+          <span>"${escapeHtml(c.ex)}"</span><span class="shrink-0">🔊</span>
+        </button>
+      </div>
+    `).join('');
+  }
+}
+
+// ============================================================
 // ARRANQUE INICIAL
 // ============================================================
 function renderAllDynamic() {
@@ -1492,6 +1592,7 @@ function renderAllDynamic() {
   renderPrepositions();
   renderExtraIdioms();
   renderRoutineVerbsAndSongVocab();
+  renderB2Extra();
   renderHomeworkScript();
   renderHomeworkAudios();
   updateTimerDisplay();
