@@ -26,6 +26,16 @@
       "title": "5. Preposiciones (IN, ON, AT, TO)"
     },
     {
+      "id": "b1_6",
+      "level": "B1",
+      "title": "6. Profesiones y Ocupaciones (24)"
+    },
+    {
+      "id": "b1_7",
+      "level": "B1",
+      "title": "7. Clima, Frutas, Lugares y Celebraciones"
+    },
+    {
       "id": "b2_1",
       "level": "B2",
       "title": "1. Presente Simple (3.ª persona)"
@@ -106,6 +116,11 @@
       "en": "For example,",
       "es": "Por ejemplo,",
       "use": "Dar ejemplos"
+    },
+    {
+      "en": "Besides,",
+      "es": "Además,",
+      "use": "Sumar otro punto"
     }
   ],
   "pronouns": [
@@ -386,6 +401,7 @@
   ],
   "questionBank": [
     {
+      "level": "B2",
       "num": 1,
       "tense": "Presente Simple (I)",
       "q": "What is your daily routine?",
@@ -403,6 +419,7 @@
       "ansEs": "Todos los días me despierto temprano alrededor de las 6:00 AM. Primero, me ducho, me cepillo los dientes y me visto. Luego, desayuno café con pan. Después de eso, voy a trabajar y me mantengo ocupado hasta la tarde. En la noche, vuelvo a casa, ceno y asisto a mi clase de inglés a las 8:00 PM. Finalmente, me relajo un rato y me acuesto alrededor de las 10:30 PM."
     },
     {
+      "level": "B2",
       "num": 2,
       "tense": "3.ª Persona (-s / -es)",
       "q": "Tell me about your mother, and what is her daily routine?",
@@ -421,6 +438,7 @@
       "ansEs": "Mi madre es una mujer muy amable, trabajadora y cariñosa. Cada mañana, se despierta temprano y prepara el desayuno para la familia. Luego, limpia la casa y hace las compras. En la tarde, cocina el almuerzo y descansa un poco. En la noche, ve televisión, conversa con nosotros y se duerme temprano."
     },
     {
+      "level": "B2",
       "num": 3,
       "tense": "3.ª Persona (-s / -es)",
       "q": "Tell me about your father, and what is his daily routine?",
@@ -438,6 +456,7 @@
       "ansEs": "Mi padre es una persona muy responsable y fuerte. Se despierta a las 5:30 AM todos los días. Primero, toma una taza de café y se alista para trabajar. Trabaja duro toda la mañana y la tarde. Cuando llega a casa en la noche, se baña, cena con la familia y ve las noticias antes de acostarse."
     },
     {
+      "level": "B2",
       "num": 4,
       "tense": "3.ª Persona + Preposiciones",
       "q": "What is your pet's daily routine? And describe it.",
@@ -455,6 +474,7 @@
       "ansEs": "Tengo un perro juguetón. Es de tamaño mediano, café y muy amigable. Cada mañana se despierta temprano y espera junto a la puerta por su comida. Después de comer, corre en el patio y juega con su pelota. En la tarde, duerme debajo de un árbol o al lado del sofá. En la noche, cena y duerme en su cama."
     },
     {
+      "level": "B2",
       "num": 5,
       "tense": "To Be + Presente",
       "q": "Tell me about yourself.",
@@ -472,6 +492,7 @@
       "ansEs": "Mi nombre es Wilber y soy de El Salvador. Soy una persona responsable, amigable y motivada. Ahora mismo estoy estudiando inglés porque quiero mejorar mis habilidades. En mi tiempo libre, me gusta escuchar música, pasar tiempo con mi familia y aprender cosas nuevas."
     },
     {
+      "level": "B2",
       "num": 6,
       "tense": "Presente Continuo (-ing)",
       "q": "What are you doing right now?",
@@ -489,6 +510,7 @@
       "ansEs": "Ahora mismo estoy sentado en mi cuarto practicando mi inglés. Estoy respondiendo preguntas del Question Bank, escuchando la pronunciación e intentando hablar con más fluidez. También estoy tomando un vaso de agua."
     },
     {
+      "level": "B2",
       "num": 7,
       "tense": "Presente Continuo (-ing)",
       "q": "What do you think your mother is doing right now?",
@@ -506,6 +528,7 @@
       "ansEs": "Creo que mi madre está descansando en la sala ahora mismo. Tal vez esté viendo su programa favorito de televisión o hablando por teléfono con un familiar. Probablemente se esté preparando para dormir pronto."
     },
     {
+      "level": "B2",
       "num": 8,
       "tense": "Presente Simple + Because",
       "q": "What is your favorite food? Why?",
@@ -523,6 +546,7 @@
       "ansEs": "Mi comida favorita son las pupusas, especialmente de queso con frijoles. Me encantan porque son deliciosas, tradicionales y llenan mucho. Normalmente las como con curtido y salsa de tomate los fines de semana con mi familia."
     },
     {
+      "level": "B2",
       "num": 9,
       "tense": "Adjetivos + 3.ª Persona",
       "q": "Describe someone you admire.",
@@ -540,6 +564,7 @@
       "ansEs": "Admiro mucho a mi madre. Es una persona muy paciente, honesta y trabajadora. La admiro porque nunca se rinde cuando las cosas se ponen difíciles y siempre apoya a nuestra familia. Me enseña a ser una mejor persona cada día."
     },
     {
+      "level": "B2",
       "num": 10,
       "tense": "Descripciones (To Be / Have)",
       "q": "Describe your mother.",
@@ -557,6 +582,7 @@
       "ansEs": "Mi madre es una persona maravillosa. Físicamente, es de estatura mediana, con cabello oscuro y una sonrisa cálida. Su personalidad es muy dulce, generosa y organizada. Le encanta cocinar para la familia y siempre da excelentes consejos."
     },
     {
+      "level": "B2",
       "num": 11,
       "tense": "Descripciones (To Be / Have)",
       "q": "Describe your father.",
@@ -575,6 +601,7 @@
       "ansEs": "Mi padre es un hombre muy honesto y dedicado. Es alto, de cabello corto y rostro serio pero amable. Es muy trabajador y protector con su familia. Le gusta ver deportes y arreglar cosas en la casa."
     },
     {
+      "level": "B2",
       "num": 12,
       "tense": "Futuro (Going to / Will)",
       "q": "What are your plans after you finish your English course?",
@@ -592,6 +619,7 @@
       "ansEs": "Después de terminar mi curso de inglés, voy a buscar mejores oportunidades laborales donde pueda usar el inglés. También voy a seguir practicando todos los días viendo películas y leyendo en inglés. En el futuro, probablemente viajaré a otro país."
     },
     {
+      "level": "B2",
       "num": 13,
       "tense": "Presente Simple + Because",
       "q": "What is your favorite day of the week?",
@@ -608,6 +636,7 @@
       "ansEs": "Mi día favorito de la semana es el domingo. Me encantan los domingos porque no tengo que madrugar y puedo pasar tiempo de calidad con mi familia. Normalmente, almorzamos juntos, nos relajamos en casa y recargamos energías para el lunes."
     },
     {
+      "level": "B2",
       "num": 14,
       "tense": "Presente Simple (We)",
       "q": "Tell me about your family.",
@@ -625,6 +654,7 @@
       "ansEs": "Mi familia es muy unida y nos apoyamos mucho. Vivimos juntos y siempre nos ayudamos mutuamente. Los fines de semana nos gusta comer juntos, hablar sobre nuestra semana y visitar a otros familiares. Son la parte más importante de mi vida."
     },
     {
+      "level": "B2",
       "num": 15,
       "tense": "Presente Simple + Opinión",
       "q": "What is your favorite movie?",
@@ -642,6 +672,7 @@
       "ansEs": "Mi película favorita es Avengers. Es una película de acción con una gran historia y efectos especiales increíbles. Me encanta porque es emocionante de principio a fin y puedo verla muchas veces sin aburrirme."
     },
     {
+      "level": "B2",
       "num": 16,
       "tense": "Conectores de Secuencia",
       "q": "How do you install Facebook / Instagram / WhatsApp on your cell phone?",
@@ -661,6 +692,7 @@
       "ansEs": "Es muy fácil. Primero, desbloquea la pantalla de tu celular y ve a Play Store o App Store. Luego, toca la barra de búsqueda y escribe el nombre de la app, por ejemplo, WhatsApp. Después, toca el botón Instalar y espera a que se descargue. Finalmente, abre la aplicación, inicia sesión con tu cuenta y empieza a usarla."
     },
     {
+      "level": "B2",
       "num": 17,
       "tense": "Rutina + Preposiciones (TAREA)",
       "q": "What do you usually do on Saturdays?",
@@ -678,6 +710,7 @@
       "ansEs": "Los sábados mi rutina es más relajada. Primero, me despierto alrededor de las 8:00 AM y desayuno con mi familia. Después de eso, limpio mi cuarto y organizo mis cosas. En la tarde, salgo a un café al lado del parque o hago algunos mandados. Finalmente, en la noche veo una película y descanso."
     },
     {
+      "level": "B2",
       "num": 18,
       "tense": "Presente Continuo + Razones",
       "q": "Why are you studying English?",
@@ -695,6 +728,7 @@
       "ansEs": "Estoy estudiando inglés porque es un idioma global que abre muchas puertas. Primero, quiero conseguir mejores oportunidades profesionales. Segundo, quiero comunicarme con personas de otros países cuando viaje. Finalmente, me ayuda a entender mucho mejor películas, música y tecnología."
     },
     {
+      "level": "B2",
       "num": 19,
       "tense": "Fechas (ON + Ordinal)",
       "q": "When is your birthday? / What do you usually do to celebrate your birthday?",
@@ -712,6 +746,7 @@
       "ansEs": "Mi cumpleaños es el 15 de octubre. Normalmente, lo celebro con mi familia y amigos cercanos. Tenemos una cena especial, comemos pastel de cumpleaños y tomamos muchas fotos. Siempre es un día feliz y relajado para mí."
     },
     {
+      "level": "B2",
       "num": 20,
       "tense": "Preposiciones de Lugar",
       "q": "Describe your room.",
@@ -729,6 +764,279 @@
       "tip": "¡Lúcete aquí! Usa al menos 5 preposiciones de lugar de la Semana 5.",
       "ansEn": "My room is comfortable and organized. My bed is next to the window, and there is a small night table beside it. My shoes are under the bed, and my backpack is by the door. On the wall above my desk, there is a shelf with my books. My closet is opposite the bed, and there is a chair in front of the desk.",
       "ansEs": "Mi cuarto es cómodo y organizado. Mi cama está al lado de la ventana, y hay una pequeña mesa de noche junto a ella. Mis zapatos están debajo de la cama, y mi mochila está junto a la puerta. En la pared arriba de mi escritorio hay una repisa con mis libros. Mi clóset está enfrente de la cama, y hay una silla delante del escritorio."
+    },
+    {
+      "num": 21,
+      "level": "B1",
+      "tense": "Futuro: Will",
+      "q": "What will you do tomorrow?",
+      "qEs": "¿Qué harás mañana?",
+      "formula": "Tomorrow, I will [acción 1]. Then, I will [acción 2] and I will [acción 3].",
+      "keywords": [
+        "I will wake up",
+        "Then",
+        "take a shower",
+        "go to work"
+      ],
+      "tip": "Usa \"will + verbo base\" (sin -s ni -ing) para responder preguntas con Will.",
+      "ansEn": "Tomorrow, I will wake up early. Then, I will take a shower, have breakfast, and I will go to work. In the evening, I will study English and rest.",
+      "ansEs": "Mañana me despertaré temprano. Luego, me ducharé, desayunaré e iré a trabajar. En la noche estudiaré inglés y descansaré."
+    },
+    {
+      "num": 22,
+      "level": "B1",
+      "tense": "Futuro: Will",
+      "q": "You will win the lottery. What will you do with the money?",
+      "qEs": "Ganarás la lotería. ¿Qué harás con el dinero?",
+      "formula": "If I win the lottery, I will buy [cosa]. Also, I will travel to [lugar] and I will help [persona].",
+      "keywords": [
+        "I will buy",
+        "Also",
+        "The Eiffel Tower",
+        "give money to"
+      ],
+      "tip": "Recuerda usar \"The\" en monumentos famosos como The Eiffel Tower o The Statue of Liberty.",
+      "ansEn": "I will buy a big house for my family. Also, I will travel to The Eiffel Tower in Paris, and I will give money to my parents and save some for the future.",
+      "ansEs": "Compraré una casa grande para mi familia. Además, viajaré a la Torre Eiffel en París, daré dinero a mis padres y ahorraré un poco para el futuro."
+    },
+    {
+      "num": 23,
+      "level": "B1",
+      "tense": "Futuro: Will",
+      "q": "You will go to a party tonight. What will you do?",
+      "qEs": "Irás a una fiesta esta noche. ¿Qué harás?",
+      "formula": "Tonight, I will [acción 1] with my friends. Also, I will eat [comida] and I will drink [bebida].",
+      "keywords": [
+        "dance with",
+        "eat pizza",
+        "drink soda",
+        "take pictures"
+      ],
+      "tip": "Une 3 acciones con \"Also\" y \"Finally\" para sonar más natural.",
+      "ansEn": "Tonight, I will dance with my friends and listen to good music. Also, I will eat pizza and I will drink soda. Finally, I will take lots of pictures.",
+      "ansEs": "Esta noche bailaré con mis amigos y escucharé buena música. Además, comeré pizza y tomaré soda. Finalmente, tomaré muchas fotos."
+    },
+    {
+      "num": 24,
+      "level": "B1",
+      "tense": "Futuro: Will",
+      "q": "You will travel to Spain. What will you do in that country?",
+      "qEs": "Viajarás a España. ¿Qué harás en ese país?",
+      "formula": "In Spain, I will visit [ciudad]. I will eat [comida]. Besides, I will [acción].",
+      "keywords": [
+        "visit Madrid",
+        "eat paella",
+        "Besides",
+        "take photos"
+      ],
+      "tip": "\"Besides,\" (Además,) es un conector excelente para sumar una idea extra.",
+      "ansEn": "In Spain, I will visit Madrid and Barcelona. I will eat traditional paella and walk around the city. Besides, I will take a lot of photos and buy souvenirs.",
+      "ansEs": "En España visitaré Madrid y Barcelona. Comeré paella tradicional y caminaré por la ciudad. Además, tomaré muchas fotos y compraré recuerdos."
+    },
+    {
+      "num": 25,
+      "level": "B1",
+      "tense": "Futuro: Will",
+      "q": "You will meet your crush today. What will you do?",
+      "qEs": "Conocerás/verás a tu crush hoy. ¿Qué harás?",
+      "formula": "First, I will say [saludo]. Then, I will invite him/her to [actividad]. Finally, I will ask for [cosa].",
+      "keywords": [
+        "say hello",
+        "invite to a coffee",
+        "ask for a phone number",
+        "smile"
+      ],
+      "tip": "Practica los pronombres objeto: invite HIM / invite HER.",
+      "ansEn": "First, I will smile and say hello. Then, I will invite her to a coffee so we can talk. Finally, I will ask for her phone number.",
+      "ansEs": "Primero sonreiré y diré hola. Luego, la invitaré a un café para conversar. Finalmente, le pediré su número de teléfono."
+    },
+    {
+      "num": 26,
+      "level": "B1",
+      "tense": "Futuro: Will",
+      "q": "What will you do on Christmas?",
+      "qEs": "¿Qué harás en Navidad?",
+      "formula": "On Christmas, I will wear [ropa] and I will watch [actividad] with my family. Also, I will [acción].",
+      "keywords": [
+        "wear new clothes",
+        "watch the fireworks",
+        "exchange gifts",
+        "have dinner"
+      ],
+      "tip": "Usa el vocabulario clave: wear new clothes (estrenar ropa) y fireworks (fuegos artificiales).",
+      "ansEn": "On Christmas, I will wear new clothes and have a special dinner with my family. Also, we will exchange gifts and I will watch the fireworks at midnight.",
+      "ansEs": "En Navidad estrenaré ropa y tendré una cena especial con mi familia. Además, intercambiaremos regalos y veré los fuegos artificiales a medianoche."
+    },
+    {
+      "num": 27,
+      "level": "B1",
+      "tense": "Futuro: Will",
+      "q": "You will travel in your country. What will you do in El Salvador?",
+      "qEs": "Viajarás por tu país. ¿Qué harás en El Salvador?",
+      "formula": "In El Salvador, I will go to [lugar 1]. Then, I will eat [comida] and visit [lugar 2].",
+      "keywords": [
+        "go to the beach",
+        "eat pupusas",
+        "Coatepeque Lake",
+        "mountains"
+      ],
+      "tip": "Recuerda: Coatepeque Lake NO lleva \"The\".",
+      "ansEn": "In El Salvador, I will go to the beach and relax. Then, I will eat delicious pupusas and I will visit Coatepeque Lake and the mountains.",
+      "ansEs": "En El Salvador iré a la playa y me relajaré. Luego, comeré deliciosas pupusas y visitaré el Lago de Coatepeque y las montañas."
+    },
+    {
+      "num": 28,
+      "level": "B1",
+      "tense": "Futuro: Will",
+      "q": "You will travel to the USA. What will you do in the country?",
+      "qEs": "Viajarás a Estados Unidos. ¿Qué harás en el país?",
+      "formula": "In the USA, I will visit [monumento]. Also, I will [actividad 1] and I will [actividad 2].",
+      "keywords": [
+        "The Statue of Liberty",
+        "go shopping",
+        "eat hot dogs",
+        "practice English"
+      ],
+      "tip": "The Statue of Liberty y The Grand Canyon SÍ llevan \"The\".",
+      "ansEn": "In the USA, I will visit The Statue of Liberty and The Grand Canyon. Also, I will go shopping at a big mall, eat hot dogs, and practice my English.",
+      "ansEs": "En Estados Unidos visitaré la Estatua de la Libertad y el Gran Cañón. Además, iré de compras a un centro comercial grande, comeré hot dogs y practicaré mi inglés."
+    },
+    {
+      "num": 29,
+      "level": "B1",
+      "tense": "Futuro: Going To",
+      "q": "What are you going to do on New Year's Eve?",
+      "qEs": "¿Qué vas a hacer en Nochevieja / Fin de Año?",
+      "formula": "On New Year's Eve, I am going to [plan 1]. Then, we are going to [plan 2] at midnight.",
+      "keywords": [
+        "am going to",
+        "have dinner",
+        "hug at midnight",
+        "watch fireworks"
+      ],
+      "tip": "La pregunta usa \"going to\", así que responde con \"I am going to + verbo base\".",
+      "ansEn": "On New Year's Eve, I am going to have dinner with my family and listen to music. At midnight, we are going to hug each other and celebrate the new year.",
+      "ansEs": "En Fin de Año voy a cenar con mi familia y escuchar música. A medianoche nos vamos a abrazar y celebrar el año nuevo."
+    },
+    {
+      "num": 30,
+      "level": "B1",
+      "tense": "Futuro: Going To",
+      "q": "Imagine that tomorrow you are going to the zoo. What are you going to do?",
+      "qEs": "Imagina que mañana vas al zoológico. ¿Qué vas a hacer?",
+      "formula": "At the zoo, I am going to see [animal 1] and [animal 2]. Also, I am going to [acción].",
+      "keywords": [
+        "kangaroos",
+        "macaws",
+        "penguins",
+        "toucans",
+        "take photos"
+      ],
+      "tip": "Usa el vocabulario de zoológico: macaw, kangaroo, penguin, toucan.",
+      "ansEn": "Tomorrow at the zoo, I am going to see the kangaroos, the macaws, and the penguins. I am going to take lots of photos of them and buy some ice cream.",
+      "ansEs": "Mañana en el zoológico voy a ver los canguros, las guacamayas y los pingüinos. Voy a tomarles muchas fotos y comprar helado."
+    },
+    {
+      "num": 31,
+      "level": "B1",
+      "tense": "Futuro: Going To",
+      "q": "What are you going to do on Valentine's Day?",
+      "qEs": "¿Qué vas a hacer el Día de San Valentín?",
+      "formula": "On Valentine's Day, I am going to buy [regalo]. After that, I am going to [plan].",
+      "keywords": [
+        "buy flowers",
+        "chocolates",
+        "have dinner",
+        "spend time with"
+      ],
+      "tip": "Usa \"on Valentine's Day\" porque es un día específico.",
+      "ansEn": "On Valentine's Day, I am going to buy flowers and chocolates. After that, I am going to have a nice dinner and spend quality time with my loved ones.",
+      "ansEs": "En el Día de San Valentín voy a comprar flores y chocolates. Después de eso, voy a tener una linda cena y pasar tiempo de calidad con mis seres queridos."
+    },
+    {
+      "num": 32,
+      "level": "B1",
+      "tense": "Futuro: Going To",
+      "q": "What are you going to do on your birthday?",
+      "qEs": "¿Qué vas a hacer en tu cumpleaños?",
+      "formula": "On my birthday, I am going to [plan 1] and I am going to [plan 2] with my friends.",
+      "keywords": [
+        "eat cake",
+        "spend time with",
+        "celebrate",
+        "open presents"
+      ],
+      "tip": "Recuerda: \"I am going to\" + verbo en forma base.",
+      "ansEn": "On my birthday, I am going to eat birthday cake and spend time with my family and friends. Also, I am going to have a special lunch and take pictures.",
+      "ansEs": "En mi cumpleaños voy a comer pastel y pasar tiempo con mi familia y amigos. Además, voy a tener un almuerzo especial y tomar fotos."
+    },
+    {
+      "num": 33,
+      "level": "B1",
+      "tense": "Futuro: Going To",
+      "q": "You are going to go to the bank today. What are you going to do?",
+      "qEs": "Vas a ir al banco hoy. ¿Qué vas a hacer?",
+      "formula": "At the bank, I am going to [trámite 1]. Then, I am going to talk to [persona] about [tema].",
+      "keywords": [
+        "deposit money",
+        "talk to the manager",
+        "credit card",
+        "pay a bill"
+      ],
+      "tip": "Aprovecha para usar la profesión \"manager\" (gerente).",
+      "ansEn": "Today at the bank, I am going to deposit some money and pay a bill. Then, I am going to talk to the manager about a credit card.",
+      "ansEs": "Hoy en el banco voy a depositar algo de dinero y pagar una factura. Luego, voy a hablar con el gerente sobre una tarjeta de crédito."
+    },
+    {
+      "num": 34,
+      "level": "B1",
+      "tense": "Futuro: Going To",
+      "q": "You are going to go to church. What are you going to do?",
+      "qEs": "Vas a ir a la iglesia. ¿Qué vas a hacer?",
+      "formula": "At church, I am going to [acción 1] with my family. Also, I am going to [acción 2].",
+      "keywords": [
+        "pray",
+        "sing songs",
+        "listen to the pastor",
+        "greet friends"
+      ],
+      "tip": "Recuerda \"listen TO\" (listen to the pastor).",
+      "ansEn": "At church, I am going to pray with my family. Also, I am going to sing songs and I am going to listen to the pastor's message.",
+      "ansEs": "En la iglesia voy a orar con mi familia. Además, voy a cantar canciones y voy a escuchar el mensaje del pastor."
+    },
+    {
+      "num": 35,
+      "level": "B1",
+      "tense": "Futuro: Going To",
+      "q": "You are going to go to the hospital today. What are you going to do?",
+      "qEs": "Vas a ir al hospital hoy. ¿Qué vas a hacer?",
+      "formula": "At the hospital, I am going to visit [persona]. Besides, I am going to bring [cosa].",
+      "keywords": [
+        "visit my friend",
+        "who is sick",
+        "bring medicine",
+        "talk to the doctor"
+      ],
+      "tip": "Usa el pronombre objeto: bring HIM / bring HER some medicine.",
+      "ansEn": "Today at the hospital, I am going to visit my friend who is sick. Besides, I am going to bring him some medicine and talk to the doctor.",
+      "ansEs": "Hoy en el hospital voy a visitar a mi amigo que está enfermo. Además, le voy a llevar medicina y hablar con el doctor."
+    },
+    {
+      "num": 36,
+      "level": "B1",
+      "tense": "Futuro: Going To",
+      "q": "What are you going to do next year?",
+      "qEs": "¿Qué vas a hacer el próximo año?",
+      "formula": "Next year, I am going to [meta 1]. Also, I am going to [meta 2] and [meta 3].",
+      "keywords": [
+        "study English",
+        "get a better job",
+        "travel",
+        "save money"
+      ],
+      "tip": "\"Next year\" no lleva preposición (no digas \"in next year\").",
+      "ansEn": "Next year, I am going to keep studying English and get a better job. Also, I am going to save money and travel to another country.",
+      "ansEs": "El próximo año voy a seguir estudiando inglés y conseguir un mejor empleo. Además, voy a ahorrar dinero y viajar a otro país."
     }
   ],
   "baseFlashcards": [
@@ -885,6 +1193,118 @@
       "es": "Forma informal negativa",
       "pron": "/eint/",
       "ex": "It ain't nothing but a heartache."
+    },
+    {
+      "cat": "Profesiones (B1)",
+      "en": "Firefighter",
+      "es": "Bombero / Bombera",
+      "pron": "/fáier-fáiter/",
+      "ex": "A firefighter saves lives every day."
+    },
+    {
+      "cat": "Profesiones (B1)",
+      "en": "Lawyer",
+      "es": "Abogado / Abogada",
+      "pron": "/ló-yer/",
+      "ex": "My aunt is a very smart lawyer."
+    },
+    {
+      "cat": "Profesiones (B1)",
+      "en": "Plumber",
+      "es": "Plomero / Fontanero",
+      "pron": "/plá-mer/",
+      "ex": "The plumber fixed the water pipe."
+    },
+    {
+      "cat": "Profesiones (B1)",
+      "en": "Journalist",
+      "es": "Periodista",
+      "pron": "/yér-na-list/",
+      "ex": "The journalist interviewed the mayor."
+    },
+    {
+      "cat": "Profesiones (B1)",
+      "en": "Flight attendant",
+      "es": "Auxiliar de vuelo",
+      "pron": "/fláit a-tén-dant/",
+      "ex": "The flight attendant welcomed the passengers."
+    },
+    {
+      "cat": "Profesiones (B1)",
+      "en": "Freelancer",
+      "es": "Trabajador independiente",
+      "pron": "/frí-lan-ser/",
+      "ex": "She works as a freelancer from home."
+    },
+    {
+      "cat": "Profesiones (B1)",
+      "en": "Handyman",
+      "es": "Persona que repara cosas",
+      "pron": "/ján-di-man/",
+      "ex": "We called a handyman to repair the door."
+    },
+    {
+      "cat": "Profesiones (B1)",
+      "en": "Librarian",
+      "es": "Bibliotecario/a",
+      "pron": "/lai-bré-rian/",
+      "ex": "The librarian helped me find a book."
+    },
+    {
+      "cat": "Clima y Frutas",
+      "en": "Autumn / Fall",
+      "es": "Otoño (UK / US)",
+      "pron": "/ó-tom / fol/",
+      "ex": "In autumn, the weather is cool."
+    },
+    {
+      "cat": "Clima y Frutas",
+      "en": "Pineapple",
+      "es": "Piña",
+      "pron": "/páin-a-pol/",
+      "ex": "Pineapple is my favorite tropical fruit."
+    },
+    {
+      "cat": "Clima y Frutas",
+      "en": "Strawberry",
+      "es": "Fresa",
+      "pron": "/stró-be-ri/",
+      "ex": "I put strawberries in my yogurt."
+    },
+    {
+      "cat": "Clima y Frutas",
+      "en": "Grapefruit",
+      "es": "Toronja",
+      "pron": "/gréip-frut/",
+      "ex": "Grapefruit is healthy for breakfast."
+    },
+    {
+      "cat": "Lugares y Zoo",
+      "en": "Library",
+      "es": "Biblioteca",
+      "pron": "/lái-bre-ri/",
+      "ex": "I study quietly at the library."
+    },
+    {
+      "cat": "Lugares y Zoo",
+      "en": "Macaw",
+      "es": "Guacamaya",
+      "pron": "/ma-kó/",
+      "ex": "We saw a colorful macaw at the zoo."
+    },
+    {
+      "cat": "Lugares y Zoo",
+      "en": "Fireworks",
+      "es": "Fuegos artificiales",
+      "pron": "/fáier-uorks/",
+      "ex": "We watch the fireworks on Christmas."
+    },
+    {
+      "cat": "Lugares y Zoo",
+      "en": "Wear new clothes",
+      "es": "Estrenar ropa",
+      "pron": "/uer niu kloudz/",
+      "ex": "I will wear new clothes on Christmas."
     }
   ],
   "quizBank": [
@@ -1195,6 +1615,94 @@
       ],
       "ans": 1,
       "exp": "\"Ain't\" reemplaza am/is/are/has/have + not en contextos informales."
+    },
+    {
+      "level": "B1",
+      "q": "¿Cómo se corrige: \"He will works tomorrow\"?",
+      "opts": [
+        "He will working tomorrow.",
+        "He will work tomorrow.",
+        "He wills work tomorrow."
+      ],
+      "ans": 1,
+      "exp": "Después de will el verbo principal siempre va en forma base (sin -s)."
+    },
+    {
+      "level": "B1",
+      "q": "¿Cuál es la forma negativa correcta de \"She will go to the party\"?",
+      "opts": [
+        "She don't will go to the party.",
+        "She won't go to the party.",
+        "She isn't will go to the party."
+      ],
+      "ans": 1,
+      "exp": "La negación de will es won't (will not), nunca don't will."
+    },
+    {
+      "level": "B1",
+      "q": "Adjetivo posesivo: \"The dog is eating ___ food.\"",
+      "opts": [
+        "his",
+        "its",
+        "their"
+      ],
+      "ans": 1,
+      "exp": "Para un animal u objeto en singular (It) usamos el posesivo its."
+    },
+    {
+      "level": "B1",
+      "q": "Going To (negativa): \"My parents ___ going to visit me tomorrow.\"",
+      "opts": [
+        "isn't",
+        "aren't",
+        "am not"
+      ],
+      "ans": 1,
+      "exp": "My parents = They, por lo tanto usamos aren't going to."
+    },
+    {
+      "level": "B1",
+      "q": "Pronombre objeto: \"The teacher is talking to ___.\"",
+      "opts": [
+        "he",
+        "him",
+        "his"
+      ],
+      "ans": 1,
+      "exp": "Después de una preposición (to) usamos el pronombre objeto: him."
+    },
+    {
+      "level": "B1",
+      "q": "Vocabulario (Profesiones): ¿Qué significa \"Plumber\"?",
+      "opts": [
+        "Bombero",
+        "Plomero",
+        "Abogado"
+      ],
+      "ans": 1,
+      "exp": "Plumber = Plomero; Firefighter = Bombero; Lawyer = Abogado."
+    },
+    {
+      "level": "B1",
+      "q": "¿Cómo se dice \"otoño\" en inglés británico y americano?",
+      "opts": [
+        "Spring / Winter",
+        "Autumn / Fall",
+        "Sunny / Windy"
+      ],
+      "ans": 1,
+      "exp": "Autumn se usa más en inglés británico (UK) y Fall en inglés americano (US)."
+    },
+    {
+      "level": "B1",
+      "q": "Artículo indefinido: \"I have ___ umbrella in my bag.\"",
+      "opts": [
+        "a",
+        "an",
+        "the"
+      ],
+      "ans": 1,
+      "exp": "Umbrella comienza con sonido vocal (/am-bré-la/), por eso lleva an."
     }
   ],
   "homework": {
@@ -1499,6 +2007,84 @@
         ],
         "hint": "Significa \"alcanzar / lograr\".",
         "exp": "Reach your goals = alcanzar tus metas."
+      },
+      {
+        "level": "B1",
+        "topic": "Adjetivos Posesivos",
+        "sentence": "Maria is traveling with ___ parents next week.",
+        "answer": "her",
+        "options": [
+          "his",
+          "her",
+          "their"
+        ],
+        "hint": "El poseedor es Maria (She).",
+        "exp": "El adjetivo posesivo de she es her."
+      },
+      {
+        "level": "B1",
+        "topic": "Preposición IN (Año)",
+        "sentence": "She was born ___ 1995 in El Salvador.",
+        "answer": "in",
+        "options": [
+          "in",
+          "on",
+          "at"
+        ],
+        "hint": "Años y meses llevan IN.",
+        "exp": "Con años calendario siempre usamos IN (in 1995)."
+      },
+      {
+        "level": "B1",
+        "topic": "Going To (Negativa)",
+        "sentence": "Sofia ___ going to go shopping today.",
+        "answer": "isn't",
+        "options": [
+          "isn't",
+          "aren't",
+          "am not"
+        ],
+        "hint": "Sofia = She.",
+        "exp": "Con he/she/it la negación de To Be es isn't."
+      },
+      {
+        "level": "B1",
+        "topic": "Pronombres Objeto",
+        "sentence": "I will send the email to ___ tomorrow.",
+        "answer": "them",
+        "options": [
+          "they",
+          "them",
+          "their"
+        ],
+        "hint": "Va después de la preposición \"to\".",
+        "exp": "Después de un verbo o preposición usamos pronombre objeto: them."
+      },
+      {
+        "level": "B1",
+        "topic": "Artículos A / An",
+        "sentence": "I have ___ umbrella and ___ new notebook in my bag.",
+        "answer": "an / a",
+        "options": [
+          "a / a",
+          "an / a",
+          "an / an"
+        ],
+        "hint": "Umbrella = sonido vocal; new = sonido consonante.",
+        "exp": "An umbrella (sonido vocal) y a new notebook (sonido consonante)."
+      },
+      {
+        "level": "B1",
+        "topic": "Profesiones",
+        "sentence": "We called a ___ to fix the kitchen sink.",
+        "answer": "plumber",
+        "options": [
+          "plumber",
+          "lawyer",
+          "florist"
+        ],
+        "hint": "Profesión que repara tuberías.",
+        "exp": "Plumber significa plomero."
       }
     ],
     "miniChallenges": [
@@ -1558,6 +2144,455 @@
         "hintEn": "Usa: Usually I drink... / today I am drinking...",
         "answerEn": "Usually I drink coffee, but today I am drinking tea."
       }
+    ],
+    "sentenceBuilder": [
+      {
+        "level": "B1",
+        "topic": "To Be (Edad)",
+        "promptEs": "Ordena: \"Tengo 25 años.\"",
+        "words": [
+          "I",
+          "am",
+          "25",
+          "years",
+          "old."
+        ],
+        "exp": "Estructura: Sujeto + am/is/are + edad + years old."
+      },
+      {
+        "level": "B1",
+        "topic": "Futuro con Will (Pregunta)",
+        "promptEs": "Ordena: \"¿Terminarás temprano mañana?\"",
+        "words": [
+          "Will",
+          "you",
+          "finish",
+          "early",
+          "tomorrow?"
+        ],
+        "exp": "Pregunta con Will: Will + sujeto + verbo base + complemento?"
+      },
+      {
+        "level": "B1",
+        "topic": "Futuro con Going To",
+        "promptEs": "Ordena: \"Ella no va a ver televisión.\"",
+        "words": [
+          "She",
+          "isn't",
+          "going",
+          "to",
+          "watch",
+          "TV."
+        ],
+        "exp": "Negativa: Sujeto + isn't + going to + verbo base."
+      },
+      {
+        "level": "B1",
+        "topic": "Pronombres Objeto",
+        "promptEs": "Ordena: \"Mi mamá hablará con nosotros.\"",
+        "words": [
+          "My",
+          "mom",
+          "will",
+          "talk",
+          "to",
+          "us."
+        ],
+        "exp": "El pronombre objeto (us) va después de la preposición (to)."
+      },
+      {
+        "level": "B1",
+        "topic": "Preposiciones IN / ON / AT",
+        "promptEs": "Ordena: \"Tenemos un examen el viernes a las 8:00.\"",
+        "words": [
+          "We",
+          "have",
+          "a",
+          "test",
+          "on",
+          "Friday",
+          "at",
+          "8:00."
+        ],
+        "exp": "Día de la semana lleva ON; hora exacta lleva AT."
+      },
+      {
+        "level": "B1",
+        "topic": "Fechas y Ordinales",
+        "promptEs": "Ordena: \"Mi cumpleaños es el 25 de marzo.\"",
+        "words": [
+          "My",
+          "birthday",
+          "is",
+          "on",
+          "March",
+          "25th."
+        ],
+        "exp": "Fecha completa lleva ON + Mes con mayúscula + número ordinal."
+      },
+      {
+        "level": "B2",
+        "topic": "3.ª Persona (Pregunta)",
+        "promptEs": "Ordena: \"¿Trabaja tu mamá los sábados?\"",
+        "words": [
+          "Does",
+          "your",
+          "mother",
+          "work",
+          "on",
+          "Saturdays?"
+        ],
+        "exp": "Con Does el verbo principal (work) va en forma base sin -s."
+      },
+      {
+        "level": "B2",
+        "topic": "Presente Continuo",
+        "promptEs": "Ordena: \"Ahora mismo estoy practicando mi inglés.\"",
+        "words": [
+          "Right",
+          "now,",
+          "I",
+          "am",
+          "practicing",
+          "my",
+          "English."
+        ],
+        "exp": "Presente Continuo: Sujeto + am/is/are + verbo-ing."
+      },
+      {
+        "level": "B2",
+        "topic": "Preposiciones de Lugar",
+        "promptEs": "Ordena: \"El banco está enfrente del supermercado.\"",
+        "words": [
+          "The",
+          "bank",
+          "is",
+          "opposite",
+          "the",
+          "supermarket."
+        ],
+        "exp": "Opposite (cara a cara cruzando la calle) nunca lleva \"of\"."
+      },
+      {
+        "level": "B2",
+        "topic": "Work vs. Job",
+        "promptEs": "Ordena: \"Ella consiguió un nuevo empleo en el banco.\"",
+        "words": [
+          "She",
+          "got",
+          "a",
+          "new",
+          "job",
+          "at",
+          "the",
+          "bank."
+        ],
+        "exp": "Un empleo específico es contable: a new job."
+      }
     ]
-  }
+  },
+  "professions": [
+    {
+      "en": "Dentist",
+      "es": "Dentista",
+      "ex": "My sister is a dentist."
+    },
+    {
+      "en": "Designer",
+      "es": "Diseñador/a",
+      "ex": "He works as a graphic designer."
+    },
+    {
+      "en": "Detective",
+      "es": "Detective",
+      "ex": "The detective solved the mystery."
+    },
+    {
+      "en": "Doctor",
+      "es": "Doctor/a",
+      "ex": "She is a great doctor at the hospital."
+    },
+    {
+      "en": "Electrician",
+      "es": "Electricista",
+      "ex": "We called an electrician to fix the lights."
+    },
+    {
+      "en": "Event planner",
+      "es": "Organizador/a de eventos",
+      "ex": "An event planner organizes weddings and parties."
+    },
+    {
+      "en": "Farmer",
+      "es": "Agricultor/a",
+      "ex": "The farmer grows fresh vegetables."
+    },
+    {
+      "en": "Fashion designer",
+      "es": "Diseñador/a de moda",
+      "ex": "She wants to be a fashion designer."
+    },
+    {
+      "en": "Firefighter",
+      "es": "Bombero/a",
+      "ex": "A firefighter helps people in emergencies."
+    },
+    {
+      "en": "Fisherman",
+      "es": "Pescador",
+      "ex": "The fisherman wakes up early every morning."
+    },
+    {
+      "en": "Flight attendant",
+      "es": "Auxiliar de vuelo",
+      "ex": "The flight attendant travels to many countries."
+    },
+    {
+      "en": "Florist",
+      "es": "Florista",
+      "ex": "I bought roses from the florist."
+    },
+    {
+      "en": "Freelancer",
+      "es": "Trabajador independiente",
+      "ex": "He is a freelancer and works from home."
+    },
+    {
+      "en": "Gardener",
+      "es": "Jardinero/a",
+      "ex": "The gardener waters the plants every day."
+    },
+    {
+      "en": "Handyman",
+      "es": "Persona que repara cosas",
+      "ex": "The handyman fixed our broken door."
+    },
+    {
+      "en": "Editor",
+      "es": "Editor/a",
+      "ex": "She is an editor at a magazine."
+    },
+    {
+      "en": "Professor",
+      "es": "Profesor/a universitario",
+      "ex": "My professor explains grammar clearly."
+    },
+    {
+      "en": "Interpreter",
+      "es": "Intérprete",
+      "ex": "An interpreter translates spoken languages."
+    },
+    {
+      "en": "Journalist",
+      "es": "Periodista",
+      "ex": "The journalist writes news articles."
+    },
+    {
+      "en": "Lawyer",
+      "es": "Abogado/a",
+      "ex": "My uncle is a lawyer."
+    },
+    {
+      "en": "Librarian",
+      "es": "Bibliotecario/a",
+      "ex": "The librarian works at the library."
+    },
+    {
+      "en": "Plumber",
+      "es": "Plomero/a",
+      "ex": "We need a plumber to fix the sink."
+    },
+    {
+      "en": "Makeup artist",
+      "es": "Maquillista",
+      "ex": "She works as a makeup artist for events."
+    },
+    {
+      "en": "Manager",
+      "es": "Gerente / Encargado",
+      "ex": "I am going to talk to the bank manager."
+    }
+  ],
+  "vocabThemes": [
+    {
+      "id": "weather",
+      "label": "🌦️ Clima y Estaciones",
+      "items": [
+        {
+          "en": "Spring",
+          "es": "Primavera",
+          "ex": "In spring, flowers bloom and it is warm."
+        },
+        {
+          "en": "Summer",
+          "es": "Verano",
+          "ex": "In summer, it is hot and sunny."
+        },
+        {
+          "en": "Autumn / Fall",
+          "es": "Otoño (UK / US)",
+          "ex": "In autumn, leaves fall from the trees."
+        },
+        {
+          "en": "Winter",
+          "es": "Invierno",
+          "ex": "In winter, it is cold and snowy."
+        },
+        {
+          "en": "Sunny",
+          "es": "Soleado",
+          "ex": "Today is a bright, sunny day."
+        },
+        {
+          "en": "Rainy",
+          "es": "Lluvioso",
+          "ex": "Take an umbrella because it is rainy."
+        },
+        {
+          "en": "Cloudy",
+          "es": "Nublado",
+          "ex": "The sky is cloudy this afternoon."
+        },
+        {
+          "en": "Windy",
+          "es": "Ventoso",
+          "ex": "It is very windy near the beach."
+        }
+      ]
+    },
+    {
+      "id": "fruits",
+      "label": "🍓 Frutas (Spelling)",
+      "items": [
+        {
+          "en": "Pineapple",
+          "es": "Piña",
+          "ex": "I like fresh pineapple juice."
+        },
+        {
+          "en": "Strawberry",
+          "es": "Fresa",
+          "ex": "She bought a box of strawberries."
+        },
+        {
+          "en": "Watermelon",
+          "es": "Sandía",
+          "ex": "Watermelon is delicious in summer."
+        },
+        {
+          "en": "Grapefruit",
+          "es": "Toronja",
+          "ex": "He drinks grapefruit juice for breakfast."
+        },
+        {
+          "en": "Peach",
+          "es": "Durazno",
+          "ex": "This peach is very sweet."
+        },
+        {
+          "en": "Orange",
+          "es": "Naranja",
+          "ex": "I want to eat an orange."
+        }
+      ]
+    },
+    {
+      "id": "places",
+      "label": "🏙️ Lugares",
+      "items": [
+        {
+          "en": "Church",
+          "es": "Iglesia",
+          "ex": "We are going to go to church on Sunday."
+        },
+        {
+          "en": "Library",
+          "es": "Biblioteca",
+          "ex": "My school is next to the library."
+        },
+        {
+          "en": "Police Station",
+          "es": "Estación de policía",
+          "ex": "The police station is opposite the park."
+        },
+        {
+          "en": "Mall",
+          "es": "Centro comercial",
+          "ex": "I will go shopping at the mall."
+        },
+        {
+          "en": "Bank",
+          "es": "Banco",
+          "ex": "I am going to deposit money at the bank."
+        },
+        {
+          "en": "Hospital",
+          "es": "Hospital",
+          "ex": "I am going to visit my friend at the hospital."
+        }
+      ]
+    },
+    {
+      "id": "zoo",
+      "label": "🦜 Zoológico",
+      "items": [
+        {
+          "en": "Macaw",
+          "es": "Guacamaya",
+          "ex": "We are going to see colorful macaws at the zoo."
+        },
+        {
+          "en": "Kangaroo",
+          "es": "Canguro",
+          "ex": "The kangaroo jumps very high."
+        },
+        {
+          "en": "Penguin",
+          "es": "Pingüino",
+          "ex": "Penguins love cold water."
+        },
+        {
+          "en": "Toucan",
+          "es": "Tucán",
+          "ex": "The toucan has a big colorful beak."
+        },
+        {
+          "en": "Toad",
+          "es": "Sapo",
+          "ex": "There is a small toad near the pond."
+        }
+      ]
+    },
+    {
+      "id": "celebrations",
+      "label": "🎄 Celebraciones",
+      "items": [
+        {
+          "en": "Fireworks",
+          "es": "Fuegos artificiales",
+          "ex": "I will watch the fireworks with my family."
+        },
+        {
+          "en": "Hug",
+          "es": "Abrazo / Abrazar",
+          "ex": "We are going to hug at midnight."
+        },
+        {
+          "en": "Gift / Present",
+          "es": "Regalo",
+          "ex": "I bought a birthday present for my mom."
+        },
+        {
+          "en": "Wear new clothes",
+          "es": "Estrenar ropa",
+          "ex": "On Christmas, I will wear new clothes."
+        },
+        {
+          "en": "Spend time with",
+          "es": "Pasar tiempo con",
+          "ex": "I love to spend time with my family."
+        }
+      ]
+    }
+  ]
 }

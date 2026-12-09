@@ -318,14 +318,44 @@
         <p class="text-xs text-indigo-100 mt-0.5">Toca cada tema para desplegar la explicación, ejemplos con audio y trucos para evitar errores.</p>
       </div>
 
+      <!-- Masterclass: ¿Cuándo usar qué? -->
+      <details open class="bg-gradient-to-br from-amber-50 to-orange-50 rounded-2xl border border-amber-200 shadow-sm overflow-hidden">
+        <summary class="p-4 flex items-center justify-between cursor-pointer select-none min-h-[56px]">
+          <span class="font-extrabold text-sm text-amber-950">🎯 Masterclass: ¿Cuándo usar qué? (Reglas de Oro)</span>
+          <span class="chevron text-amber-700 text-xs">▼</span>
+        </summary>
+        <div class="px-4 pb-4 space-y-2 text-xs border-t border-amber-200/70 pt-3">
+          <div class="bg-white rounded-xl p-2.5 border border-amber-100">
+            <strong class="text-indigo-700">1. To Be vs. Have:</strong> Para edad, profesiones, sentimientos y nacionalidad usa <strong>am/is/are</strong> (<em>I am 20 years old. She is a doctor.</em>). Nunca uses <em>have</em> para la edad.
+          </div>
+          <div class="bg-white rounded-xl p-2.5 border border-amber-100">
+            <strong class="text-blue-700">2. Will vs. Going To:</strong> <strong>Will</strong> = decisión al momento o promesa (<em>"I will help you!"</em>). <strong>Going to</strong> = plan ya agendado (<em>"I am going to travel next month."</em>).
+          </div>
+          <div class="bg-white rounded-xl p-2.5 border border-amber-100">
+            <strong class="text-purple-700">3. Object Pronouns:</strong> <em>me, him, her, us, them</em> reciben la acción y van <strong>después</strong> de verbo o preposición (<em>"Call me" / "Talk to us"</em>).
+          </div>
+          <div class="bg-white rounded-xl p-2.5 border border-amber-100">
+            <strong class="text-emerald-700">4. IN / ON / AT:</strong> <strong>AT</strong> = hora exacta o punto (<em>at 7:00, at the bus stop</em>). <strong>ON</strong> = día, fecha o superficie (<em>on Monday, on the table</em>). <strong>IN</strong> = mes, año o dentro (<em>in May, in 2025, in the room</em>).
+          </div>
+        </div>
+      </details>
+
       <!-- B1 Tema 1 -->
-      <details open class="bg-white rounded-2xl border border-slate-200 shadow-sm overflow-hidden">
+      <details class="bg-white rounded-2xl border border-slate-200 shadow-sm overflow-hidden">
         <summary class="p-4 flex items-center justify-between cursor-pointer select-none min-h-[56px]">
           <span class="font-extrabold text-sm text-slate-900">1. Deletreo, Correos, Puntuación y Fechas</span>
           <span class="chevron text-slate-400 text-xs">▼</span>
         </summary>
         <div class="px-4 pb-4 space-y-3 text-xs sm:text-sm border-t border-slate-100 pt-3">
           <p class="text-slate-600">Al dictar correos o escribir fechas en inglés, recuerda que los <strong>días y meses siempre llevan mayúscula inicial</strong> (<em>Monday, December</em>).</p>
+          <div class="bg-amber-50 border border-amber-200 rounded-xl p-2.5 space-y-1.5 text-xs">
+            <div class="font-extrabold text-amber-900">🔤 ¡No confundas estas 3 vocales al deletrear!</div>
+            <div class="grid grid-cols-3 gap-1.5">
+              <button onclick="speak('A')" class="bg-white px-2 py-1.5 rounded-lg border border-amber-200 font-bold text-center">A (/ei/) 🔊</button>
+              <button onclick="speak('E')" class="bg-white px-2 py-1.5 rounded-lg border border-amber-200 font-bold text-center">E (/i/) 🔊</button>
+              <button onclick="speak('I')" class="bg-white px-2 py-1.5 rounded-lg border border-amber-200 font-bold text-center">I (/ai/) 🔊</button>
+            </div>
+          </div>
           <div class="grid grid-cols-2 sm:grid-cols-3 gap-2">
             <button onclick="speak('at')" class="bg-slate-50 p-2.5 rounded-xl border border-slate-200 text-left flex justify-between items-center"><span><strong>@</strong> = at</span><span>🔊</span></button>
             <button onclick="speak('dot')" class="bg-slate-50 p-2.5 rounded-xl border border-slate-200 text-left flex justify-between items-center"><span><strong>.</strong> = dot</span><span>🔊</span></button>
@@ -333,6 +363,15 @@
             <button onclick="speak('hyphen or dash')" class="bg-slate-50 p-2.5 rounded-xl border border-slate-200 text-left flex justify-between items-center"><span><strong>-</strong> = hyphen/dash</span><span>🔊</span></button>
             <button onclick="speak('slash')" class="bg-slate-50 p-2.5 rounded-xl border border-slate-200 text-left flex justify-between items-center"><span><strong>/</strong> = slash</span><span>🔊</span></button>
             <button onclick="speak('question mark')" class="bg-slate-50 p-2.5 rounded-xl border border-slate-200 text-left flex justify-between items-center"><span><strong>?</strong> = question mark</span><span>🔊</span></button>
+          </div>
+          <div class="bg-slate-50 p-3 rounded-xl border border-slate-200 space-y-1.5 text-xs">
+            <div class="font-bold text-slate-800">📧 Practica dictando estos correos (toca para escuchar):</div>
+            <button onclick="speak('my underscore exam twenty twenty four at gmail dot com')" class="w-full text-left bg-white px-3 py-2 rounded-lg border border-slate-200 font-mono text-indigo-800 flex justify-between items-center gap-2">
+              <span class="truncate">my_exam2024@gmail.com</span><span>🔊</span>
+            </button>
+            <button onclick="speak('student hyphen english at school dot net')" class="w-full text-left bg-white px-3 py-2 rounded-lg border border-slate-200 font-mono text-indigo-800 flex justify-between items-center gap-2">
+              <span class="truncate">student-english@school.net</span><span>🔊</span>
+            </button>
           </div>
           <div class="bg-indigo-50 p-3 rounded-xl border border-indigo-100 space-y-1.5">
             <div class="font-bold text-indigo-800 text-xs">📅 Números Ordinales para Fechas:</div>
@@ -458,6 +497,31 @@
             <p class="text-slate-600"><strong>Uso:</strong> go to work, go to school, travel to Japan, listen to music.</p>
             <p class="text-slate-500 italic">Excepción: go home (sin "to").</p>
           </div>
+        </div>
+      </details>
+
+      <!-- B1 Tema 6: Profesiones y Ocupaciones -->
+      <details class="bg-white rounded-2xl border border-slate-200 shadow-sm overflow-hidden">
+        <summary class="p-4 flex items-center justify-between cursor-pointer select-none min-h-[56px]">
+          <span class="font-extrabold text-sm text-slate-900">6. Profesiones y Ocupaciones (24 con audio 🔊)</span>
+          <span class="chevron text-slate-400 text-xs">▼</span>
+        </summary>
+        <div class="px-4 pb-4 space-y-3 text-xs border-t border-slate-100 pt-3">
+          <p class="text-slate-600">Toca cualquier profesión para escuchar su pronunciación y un ejemplo real.</p>
+          <input id="professions-search" oninput="renderProfessions()" type="text" placeholder="Buscar profesión (ej. lawyer, plumber, doctor)..." class="w-full min-h-[42px] px-3 py-2 rounded-xl border border-slate-300 text-xs focus:outline-none focus:ring-2 focus:ring-indigo-500" />
+          <div id="professions-grid" class="grid grid-cols-2 sm:grid-cols-3 gap-2"></div>
+        </div>
+      </details>
+
+      <!-- B1 Tema 7: Vocabulario Clave (Clima, Frutas, Lugares, Zoo, Celebraciones) -->
+      <details class="bg-white rounded-2xl border border-slate-200 shadow-sm overflow-hidden">
+        <summary class="p-4 flex items-center justify-between cursor-pointer select-none min-h-[56px]">
+          <span class="font-extrabold text-sm text-slate-900">7. Vocabulario: Clima, Frutas, Lugares, Zoo y Fiestas</span>
+          <span class="chevron text-slate-400 text-xs">▼</span>
+        </summary>
+        <div class="px-4 pb-4 space-y-3 text-xs border-t border-slate-100 pt-3">
+          <div id="vocab-themes-tabs" class="flex gap-1.5 overflow-x-auto no-scrollbar pb-1"></div>
+          <div id="vocab-themes-grid" class="grid grid-cols-1 sm:grid-cols-2 gap-2"></div>
         </div>
       </details>
     </section>
@@ -707,13 +771,19 @@
       <div class="bg-white rounded-2xl border border-slate-200 p-3.5 shadow-sm space-y-2.5">
         <div class="flex items-center justify-between">
           <div>
-            <h3 id="qbank-heading" class="font-extrabold text-sm text-slate-900">💬 Question Bank Basic 2</h3>
+            <h3 id="qbank-heading" class="font-extrabold text-sm text-slate-900">💬 Question Bank B1 &amp; B2</h3>
             <p class="text-[11px] text-slate-500">Cada pregunta incluye: <strong>fórmula fácil</strong>, <strong>vocabulario</strong>, <strong>respuesta con español</strong> y espacio para escribir la tuya.</p>
           </div>
-          <span id="qbank-progress-badge" class="px-2.5 py-1 rounded-full bg-indigo-100 text-indigo-800 text-xs font-black shrink-0">0/20</span>
+          <span id="qbank-progress-badge" class="px-2.5 py-1 rounded-full bg-indigo-100 text-indigo-800 text-xs font-black shrink-0">0/36</span>
+        </div>
+        <div class="flex gap-1.5 overflow-x-auto no-scrollbar pb-0.5">
+          <button onclick="setQBankFilter('all')" data-qbfilter="all" class="qbfilter-btn shrink-0 px-3 py-1.5 rounded-xl text-xs font-bold bg-indigo-600 text-white">Todas</button>
+          <button onclick="setQBankFilter('B1')" data-qbfilter="B1" class="qbfilter-btn shrink-0 px-3 py-1.5 rounded-xl text-xs font-bold bg-slate-100 text-slate-700">📘 B1 (Will / Going To)</button>
+          <button onclick="setQBankFilter('B2')" data-qbfilter="B2" class="qbfilter-btn shrink-0 px-3 py-1.5 rounded-xl text-xs font-bold bg-slate-100 text-slate-700">🚀 B2 (Rutinas)</button>
+          <button id="qbfilter-classroom-btn" onclick="setQBankFilter('Classroom')" data-qbfilter="Classroom" class="hidden qbfilter-btn shrink-0 px-3 py-1.5 rounded-xl text-xs font-bold bg-emerald-50 text-emerald-700 border border-emerald-200">📚 Classroom</button>
         </div>
         <div class="flex gap-2">
-          <input id="qbank-search" oninput="renderQuestionBank()" type="text" placeholder="Buscar pregunta (ej. mother, room, food, Saturday, classroom)..." class="w-full min-h-[42px] px-3 py-2 rounded-xl border border-slate-300 text-xs focus:outline-none focus:ring-2 focus:ring-indigo-500" />
+          <input id="qbank-search" oninput="renderQuestionBank()" type="text" placeholder="Buscar pregunta (ej. mother, lottery, Spain, zoo, Saturday)..." class="w-full min-h-[42px] px-3 py-2 rounded-xl border border-slate-300 text-xs focus:outline-none focus:ring-2 focus:ring-indigo-500" />
         </div>
       </div>
 
@@ -825,8 +895,44 @@
         </div>
       </div>
 
-      <!-- Sub-vista: Refuerzo Activo (Completa + Retos + Errores Comunes) -->
+      <!-- Sub-vista: Refuerzo Activo (Ordena + Completa + Retos + Errores Comunes) -->
       <div id="practice-reinforce-view" class="hidden space-y-5">
+        <!-- 0) Constructor Interactivo de Oraciones (Ordena las palabras) -->
+        <div class="bg-white rounded-2xl border border-slate-200 shadow-sm p-4 sm:p-5 space-y-3.5">
+          <div class="flex flex-wrap items-center justify-between gap-2">
+            <div>
+              <h3 class="font-extrabold text-sm sm:text-base text-slate-900">🧩 Ordena la Oración (Constructor Interactivo)</h3>
+              <p class="text-xs text-slate-500">Toca las palabras en orden para armar la oración correcta en inglés y dominar la estructura.</p>
+            </div>
+            <span id="sb-progress-label" class="px-2.5 py-1 rounded-full bg-purple-50 text-purple-700 text-xs font-black">1 / 10</span>
+          </div>
+
+          <div class="bg-slate-50 rounded-2xl border border-slate-200 p-4 space-y-3">
+            <div class="flex items-center justify-between gap-2">
+              <span id="sb-topic-badge" class="px-2.5 py-0.5 rounded-full bg-indigo-100 text-indigo-800 text-[11px] font-black">B1</span>
+              <button onclick="resetSentenceBuilder()" class="text-[11px] font-bold text-slate-600 bg-white border border-slate-200 px-2.5 py-1 rounded-lg">↺ Limpiar</button>
+            </div>
+            <p id="sb-prompt" class="text-sm font-extrabold text-slate-900"></p>
+
+            <!-- Zona de respuesta construida -->
+            <div id="sb-answer-zone" class="min-h-[56px] p-2.5 rounded-xl bg-white border-2 border-dashed border-indigo-200 flex flex-wrap gap-1.5 items-center">
+              <span class="text-xs text-slate-400">Toca las palabras de abajo en orden...</span>
+            </div>
+
+            <!-- Banco de palabras desordenadas -->
+            <div id="sb-word-bank" class="flex flex-wrap gap-2"></div>
+
+            <!-- Feedback -->
+            <div id="sb-feedback" class="hidden rounded-xl p-3 text-xs space-y-2"></div>
+
+            <div class="flex items-center justify-between gap-2 pt-1">
+              <button onclick="prevSentenceBuilder()" class="min-h-[42px] px-3.5 py-2 rounded-xl bg-white border border-slate-200 text-xs font-bold text-slate-700">← Anterior</button>
+              <button onclick="checkSentenceBuilder()" class="flex-1 min-h-[42px] px-4 py-2 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-black active:scale-95 transition">✓ Comprobar</button>
+              <button onclick="nextSentenceBuilder()" class="min-h-[42px] px-3.5 py-2 rounded-xl bg-indigo-600 text-white text-xs font-extrabold">Siguiente →</button>
+            </div>
+          </div>
+        </div>
+
         <!-- 1) Ejercicios de Completa el Espacio -->
         <div class="bg-white rounded-2xl border border-slate-200 shadow-sm p-4 sm:p-5 space-y-3.5">
           <div class="flex flex-wrap items-center justify-between gap-2">

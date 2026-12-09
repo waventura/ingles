@@ -700,10 +700,29 @@ function resetTimer() {
   updateTimerDisplay();
 }
 
+let currentQBankFilter = 'all';
+
+function setQBankFilter(filter) {
+  currentQBankFilter = filter;
+  document.querySelectorAll('.qbfilter-btn').forEach(btn => {
+    const active = btn.dataset.qbfilter === filter;
+    btn.className = active
+      ? 'qbfilter-btn shrink-0 px-3 py-1.5 rounded-xl text-xs font-bold bg-indigo-600 text-white'
+      : 'qbfilter-btn shrink-0 px-3 py-1.5 rounded-xl text-xs font-bold bg-slate-100 text-slate-700';
+  });
+  renderQuestionBank();
+}
+
 function getAllQuestions() {
-  const base = (BASE_DATA.questionBank || []).map(q => ({ ...q, id: String(q.num), fromClassroom: false }));
+  const base = (BASE_DATA.questionBank || []).map(q => ({
+    ...q,
+    level: q.level || 'B2',
+    id: String(q.num),
+    fromClassroom: false
+  }));
   const cr = (CLASSROOM_DATA.generatedQuestions || []).map((q, idx) => ({
     ...q,
+    level: 'Classroom',
     num: base.length + idx + 1,
     id: `cr-${q.sourceId || idx}-${idx}`,
     fromClassroom: true
@@ -715,14 +734,23 @@ function renderQuestionBank() {
   const list = document.getElementById('qbank-list');
   if (!list) return;
   const all = getAllQuestions();
+  const crCount = (CLASSROOM_DATA.generatedQuestions || []).length;
+  const crBtn = document.getElementById('qbfilter-classroom-btn');
+  if (crBtn) {
+    crBtn.classList.toggle('hidden', crCount === 0);
+    if (crCount > 0) crBtn.textContent = `📚 Classroom (${crCount})`;
+  }
+
   const query = (document.getElementById('qbank-search')?.value || '').toLowerCase().trim();
-  const filtered = all.filter(item =>
-    !query ||
-    item.q.toLowerCase().includes(query) ||
-    (item.qEs || '').toLowerCase().includes(query) ||
-    (item.tense || '').toLowerCase().includes(query) ||
-    (item.fromClassroom && 'classroom'.includes(query))
-  );
+  const filtered = all.filter(item => {
+    const matchLevel = currentQBankFilter === 'all' || item.level === currentQBankFilter;
+    if (!matchLevel) return false;
+    return !query ||
+      item.q.toLowerCase().includes(query) ||
+      (item.qEs || '').toLowerCase().includes(query) ||
+      (item.tense || '').toLowerCase().includes(query) ||
+      (item.level || '').toLowerCase().includes(query);
+  });
 
   const heading = document.getElementById('qbank-heading');
   if (heading) heading.textContent = `💬 Question Bank (${all.length} Preguntas)`;
@@ -741,7 +769,7 @@ function renderQuestionBank() {
         <div class="flex items-start justify-between gap-2">
           <div class="space-y-1">
             <div class="flex flex-wrap items-center gap-1.5">
-              <span class="px-2 py-0.5 rounded-md ${item.fromClassroom ? 'bg-emerald-600' : 'bg-indigo-600'} text-white text-[10px] font-black">${item.fromClassroom ? '📚 Classroom' : '#' + item.num}</span>
+              <span class="px-2 py-0.5 rounded-md ${item.fromClassroom ? 'bg-emerald-600' : item.level === 'B1' ? 'bg-blue-600' : 'bg-indigo-600'} text-white text-[10px] font-black">${item.fromClassroom ? '📚 Classroom' : item.level + ' #' + item.num}</span>
               <span class="px-2 py-0.5 rounded-md bg-purple-100 text-purple-800 text-[10px] font-bold">${escapeHtml(item.tense)}</span>
             </div>
             <h4 class="font-extrabold text-sm text-slate-900 leading-snug">${escapeHtml(item.q)}</h4>
@@ -1259,6 +1287,195 @@ function renderCommonMistakes() {
 }
 
 // ============================================================
+// B1 EXTRA: PROFESIONES (24) Y TEMAS DE VOCABULARIO
+// ============================================================
+function renderProfessions() {
+  const el = document.getElementById('professions-grid');
+  if (!el) return;
+  const q = (document.getElementById('professions-search')?.value || '').toLowerCase().trim();
+  const list = (BASE_DATA.professions || []).filter(p =>
+    !q || p.en.toLowerCase().includes(q) || p.es.toLowerCase().includes(q)
+  );
+  if (!list.length) {
+    el.innerHTML = '<p class="col-span-full text-slate-400 text-xs py-2">No se encontraron profesiones.</p>';
+    return;
+  }
+  el.innerHTML = list.map(p => `
+    <button onclick="speak('${escapeAttr(p.en + '. ' + p.ex)}')" class="min-h-[54px] text-left bg-slate-50 hover:bg-indigo-50 px-3 py-2 rounded-xl border border-slate-200 flex items-center justify-between gap-2 active:scale-95 transition">
+      <div class="min-w-0">
+        <div class="font-extrabold text-indigo-700 truncate">${escapeHtml(p.en)}</div>
+        <div class="text-[11px] text-slate-500 truncate">${escapeHtml(p.es)}</div>
+      </div>
+      <span class="shrink-0">🔊</span>
+    </button>
+  `).join('');
+}
+
+let currentVocabThemeId = 'weather';
+
+function selectVocabTheme(id) {
+  currentVocabThemeId = id;
+  renderVocabThemes();
+}
+
+function renderVocabThemes() {
+  const tabsEl = document.getElementById('vocab-themes-tabs');
+  const gridEl = document.getElementById('vocab-themes-grid');
+  const themes = BASE_DATA.vocabThemes || [];
+  if (!tabsEl || !gridEl || !themes.length) return;
+
+  if (!themes.some(t => t.id === currentVocabThemeId)) {
+    currentVocabThemeId = themes[0].id;
+  }
+
+  tabsEl.innerHTML = themes.map(t => `
+    <button onclick="selectVocabTheme('${escapeAttr(t.id)}')" class="shrink-0 min-h-[38px] px-3 py-1.5 rounded-xl text-xs font-bold transition ${currentVocabThemeId === t.id ? 'bg-indigo-600 text-white shadow-sm' : 'bg-slate-100 text-slate-700'}">
+      ${escapeHtml(t.label)}
+    </button>
+  `).join('');
+
+  const activeTheme = themes.find(t => t.id === currentVocabThemeId) || themes[0];
+  gridEl.innerHTML = (activeTheme.items || []).map(item => `
+    <button onclick="speak('${escapeAttr(item.en + '. ' + item.ex)}')" class="min-h-[56px] text-left bg-slate-50 hover:bg-indigo-50 p-3 rounded-xl border border-slate-200 flex items-center justify-between gap-2 active:scale-[0.99] transition">
+      <div class="space-y-0.5 min-w-0">
+        <div class="font-extrabold text-indigo-700">${escapeHtml(item.en)} <span class="font-semibold text-slate-500">— ${escapeHtml(item.es)}</span></div>
+        <div class="text-[11px] italic text-slate-600">"${escapeHtml(item.ex)}"</div>
+      </div>
+      <span class="shrink-0">🔊</span>
+    </button>
+  `).join('');
+}
+
+// ============================================================
+// CONSTRUCTOR INTERACTIVO DE ORACIONES (ORDENA LAS PALABRAS)
+// ============================================================
+let sbIdx = 0;
+let sbBank = [];
+let sbSelected = [];
+
+function shuffleWords_(words) {
+  const arr = words.map((w, i) => ({ id: i, text: w }));
+  for (let i = arr.length - 1; i > 0; i--) {
+    const j = Math.floor(Math.random() * (i + 1));
+    [arr[i], arr[j]] = [arr[j], arr[i]];
+  }
+  if (arr.every((item, idx) => item.id === idx) && arr.length > 1) {
+    [arr[0], arr[1]] = [arr[1], arr[0]];
+  }
+  return arr;
+}
+
+function loadSentenceBuilderItem() {
+  const list = (BASE_DATA.reinforcement && BASE_DATA.reinforcement.sentenceBuilder) || [];
+  if (!list.length) return;
+  if (sbIdx >= list.length) sbIdx = 0;
+  const item = list[sbIdx];
+  sbBank = shuffleWords_(item.words);
+  sbSelected = [];
+  renderSentenceBuilder();
+}
+
+function renderSentenceBuilder() {
+  const list = (BASE_DATA.reinforcement && BASE_DATA.reinforcement.sentenceBuilder) || [];
+  if (!list.length) return;
+  const item = list[sbIdx];
+
+  const label = document.getElementById('sb-progress-label');
+  const badge = document.getElementById('sb-topic-badge');
+  const prompt = document.getElementById('sb-prompt');
+  const ansZone = document.getElementById('sb-answer-zone');
+  const bankEl = document.getElementById('sb-word-bank');
+  const fb = document.getElementById('sb-feedback');
+  if (!ansZone || !bankEl) return;
+
+  if (label) label.textContent = `${sbIdx + 1} / ${list.length}`;
+  if (badge) badge.textContent = `${item.level} • ${item.topic}`;
+  if (prompt) prompt.textContent = item.promptEs;
+  if (fb) fb.classList.add('hidden');
+
+  if (!sbSelected.length) {
+    ansZone.innerHTML = '<span class="text-xs text-slate-400">Toca las palabras de abajo en orden...</span>';
+  } else {
+    ansZone.innerHTML = sbSelected.map((w, pos) => `
+      <button onclick="removeBuilderWord(${pos})" class="min-h-[38px] px-3 py-1.5 rounded-xl bg-indigo-600 text-white text-xs font-extrabold shadow-sm active:scale-95 transition">
+        ${escapeHtml(w.text)}
+      </button>
+    `).join('');
+  }
+
+  const usedIds = new Set(sbSelected.map(w => w.id));
+  bankEl.innerHTML = sbBank.map((w, idx) => {
+    const used = usedIds.has(w.id);
+    return `
+      <button ${used ? 'disabled' : ''} onclick="pickBuilderWord(${idx})" class="min-h-[40px] px-3 py-1.5 rounded-xl border text-xs font-extrabold transition ${used ? 'bg-slate-200 text-slate-400 border-slate-200 opacity-50' : 'bg-white hover:bg-indigo-50 text-slate-800 border-slate-300 shadow-xs active:scale-95'}">
+        ${escapeHtml(w.text)}
+      </button>
+    `;
+  }).join('');
+}
+
+function pickBuilderWord(bankIdx) {
+  const word = sbBank[bankIdx];
+  if (!word || sbSelected.some(w => w.id === word.id)) return;
+  sbSelected.push(word);
+  renderSentenceBuilder();
+}
+
+function removeBuilderWord(pos) {
+  sbSelected.splice(pos, 1);
+  renderSentenceBuilder();
+}
+
+function resetSentenceBuilder() {
+  sbSelected = [];
+  renderSentenceBuilder();
+}
+
+function checkSentenceBuilder() {
+  const list = (BASE_DATA.reinforcement && BASE_DATA.reinforcement.sentenceBuilder) || [];
+  if (!list.length) return;
+  const item = list[sbIdx];
+  const fb = document.getElementById('sb-feedback');
+  if (!fb) return;
+
+  if (sbSelected.length < item.words.length) {
+    showToast('Coloca todas las palabras antes de comprobar.');
+    return;
+  }
+
+  const userSentence = sbSelected.map(w => w.text).join(' ');
+  const correctSentence = item.words.join(' ');
+  const ok = userSentence === correctSentence;
+
+  fb.className = ok
+    ? 'rounded-xl p-3 text-xs space-y-2 bg-emerald-50 border border-emerald-200 text-emerald-900'
+    : 'rounded-xl p-3 text-xs space-y-2 bg-rose-50 border border-rose-200 text-rose-900';
+  fb.innerHTML = `
+    <div><strong>${ok ? '✅ ¡Perfecto!' : '❌ Orden correcto:'}</strong> ${ok ? escapeHtml(item.exp) : ''}</div>
+    <button onclick="speak('${escapeAttr(correctSentence)}')" class="w-full text-left bg-white px-3 py-2 rounded-lg border border-slate-200 text-indigo-900 font-bold flex items-center justify-between gap-2">
+      <span>"${escapeHtml(correctSentence)}"</span><span class="shrink-0">🔊</span>
+    </button>
+    ${!ok ? `<div class="text-[11px] text-slate-700">💡 ${escapeHtml(item.exp)}</div>` : ''}
+  `;
+  fb.classList.remove('hidden');
+  if (ok) speak(correctSentence);
+}
+
+function nextSentenceBuilder() {
+  const list = (BASE_DATA.reinforcement && BASE_DATA.reinforcement.sentenceBuilder) || [];
+  if (!list.length) return;
+  sbIdx = (sbIdx + 1) % list.length;
+  loadSentenceBuilderItem();
+}
+
+function prevSentenceBuilder() {
+  const list = (BASE_DATA.reinforcement && BASE_DATA.reinforcement.sentenceBuilder) || [];
+  if (!list.length) return;
+  sbIdx = (sbIdx - 1 + list.length) % list.length;
+  loadSentenceBuilderItem();
+}
+
+// ============================================================
 // ARRANQUE INICIAL
 // ============================================================
 function renderAllDynamic() {
@@ -1269,6 +1486,8 @@ function renderAllDynamic() {
   renderCustomNotes();
   renderClassroom();
   renderPronounsTable();
+  renderProfessions();
+  renderVocabThemes();
   updateAppSteps();
   renderPrepositions();
   renderExtraIdioms();
@@ -1280,6 +1499,7 @@ function renderAllDynamic() {
   renderVocabCategories();
   renderVocabContent();
   startQuiz(currentQuizFilter);
+  loadSentenceBuilderItem();
   startFillBlanks(currentFbFilter);
   renderChallenges();
   renderCommonMistakes();
