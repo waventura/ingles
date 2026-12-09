@@ -1,0 +1,1207 @@
+{
+  "topics": [
+    {
+      "id": "b1_1",
+      "level": "B1",
+      "title": "1. Deletreo, Correos y Fechas"
+    },
+    {
+      "id": "b1_2",
+      "level": "B1",
+      "title": "2. To Be vs. Have y Artículos"
+    },
+    {
+      "id": "b1_3",
+      "level": "B1",
+      "title": "3. Futuro: Will vs. Going To"
+    },
+    {
+      "id": "b1_4",
+      "level": "B1",
+      "title": "4. Tabla Maestra de Pronombres"
+    },
+    {
+      "id": "b1_5",
+      "level": "B1",
+      "title": "5. Preposiciones (IN, ON, AT, TO)"
+    },
+    {
+      "id": "b2_1",
+      "level": "B2",
+      "title": "1. Presente Simple (3.ª persona)"
+    },
+    {
+      "id": "b2_2",
+      "level": "B2",
+      "title": "2. Simple vs. Continuo (Lectura)"
+    },
+    {
+      "id": "b2_3",
+      "level": "B2",
+      "title": "3. WH Questions & Instalar Apps"
+    },
+    {
+      "id": "b2_4",
+      "level": "B2",
+      "title": "4. Preposiciones de Lugar (SVG)"
+    },
+    {
+      "id": "b2_5",
+      "level": "B2",
+      "title": "5. Idioms: When pigs fly + 5"
+    },
+    {
+      "id": "b2_6",
+      "level": "B2",
+      "title": "6. Break a leg!, Work vs. Job y Verbos"
+    },
+    {
+      "id": "b2_7",
+      "level": "B2",
+      "title": "7. Vocabulary Day: I Want It That Way"
+    }
+  ],
+  "connectors": [
+    {
+      "en": "First,",
+      "es": "Primero,",
+      "use": "Para empezar"
+    },
+    {
+      "en": "Then,",
+      "es": "Luego / Entonces,",
+      "use": "Siguiente paso"
+    },
+    {
+      "en": "After that,",
+      "es": "Después de eso,",
+      "use": "Continuar"
+    },
+    {
+      "en": "Finally,",
+      "es": "Finalmente,",
+      "use": "Para cerrar"
+    },
+    {
+      "en": "Because",
+      "es": "Porque",
+      "use": "Dar razón"
+    },
+    {
+      "en": "Also,",
+      "es": "Además / También,",
+      "use": "Agregar idea"
+    },
+    {
+      "en": "Usually,",
+      "es": "Normalmente,",
+      "use": "Rutinas"
+    },
+    {
+      "en": "Right now,",
+      "es": "Ahora mismo,",
+      "use": "Presente continuo"
+    },
+    {
+      "en": "For example,",
+      "es": "Por ejemplo,",
+      "use": "Dar ejemplos"
+    }
+  ],
+  "pronouns": [
+    {
+      "sub": "I",
+      "pos": "My",
+      "obj": "Me",
+      "ref": "Myself",
+      "ex": "I love my family. Call me. I did it myself."
+    },
+    {
+      "sub": "You",
+      "pos": "Your",
+      "obj": "You",
+      "ref": "Yourself",
+      "ex": "You have your keys. I see you. Enjoy yourself."
+    },
+    {
+      "sub": "He",
+      "pos": "His",
+      "obj": "Him",
+      "ref": "Himself",
+      "ex": "He rides his bike. Help him. He fixed it himself."
+    },
+    {
+      "sub": "She",
+      "pos": "Her",
+      "obj": "Her",
+      "ref": "Herself",
+      "ex": "She cooks her lunch. Talk to her. She taught herself."
+    },
+    {
+      "sub": "It",
+      "pos": "Its",
+      "obj": "It",
+      "ref": "Itself",
+      "ex": "The cat drinks its milk. Look at it. It cleans itself."
+    },
+    {
+      "sub": "We",
+      "pos": "Our",
+      "obj": "Us",
+      "ref": "Ourselves",
+      "ex": "We water our plants. Join us. We made it ourselves."
+    },
+    {
+      "sub": "They",
+      "pos": "Their",
+      "obj": "Them",
+      "ref": "Themselves",
+      "ex": "They love their house. Visit them. They helped themselves."
+    }
+  ],
+  "prepositions": [
+    {
+      "name": "NEXT TO / BESIDE",
+      "es": "Al lado de / Junto a",
+      "svg": "<rect x=\"18\" y=\"22\" width=\"24\" height=\"24\" rx=\"4\" fill=\"#6366f1\"/><circle cx=\"56\" cy=\"34\" r=\"10\" fill=\"#f59e0b\"/>",
+      "examples": [
+        "She sits beside her best friend during lunch.",
+        "We will park the car next to the entrance tomorrow.",
+        "My school is next to the library."
+      ]
+    },
+    {
+      "name": "BY",
+      "es": "Cerca de / Junto a",
+      "svg": "<rect x=\"15\" y=\"16\" width=\"22\" height=\"36\" rx=\"3\" fill=\"#6366f1\"/><circle cx=\"58\" cy=\"40\" r=\"9\" fill=\"#f59e0b\"/>",
+      "examples": [
+        "He waits by the door every morning.",
+        "I will leave your backpack by the sofa.",
+        "There is a small convenience store by the main road."
+      ]
+    },
+    {
+      "name": "BETWEEN",
+      "es": "Entre (dos elementos)",
+      "svg": "<rect x=\"10\" y=\"22\" width=\"18\" height=\"24\" rx=\"3\" fill=\"#6366f1\"/><circle cx=\"40\" cy=\"34\" r=\"9\" fill=\"#f59e0b\"/><rect x=\"52\" y=\"22\" width=\"18\" height=\"24\" rx=\"3\" fill=\"#6366f1\"/>",
+      "examples": [
+        "The shop is between the bank and the train station.",
+        "My notebook is between two thick folders."
+      ]
+    },
+    {
+      "name": "BEHIND",
+      "es": "Detrás de (sin \"of\")",
+      "svg": "<circle cx=\"48\" cy=\"26\" r=\"9\" fill=\"#f59e0b\"/><rect x=\"24\" y=\"22\" width=\"26\" height=\"26\" rx=\"4\" fill=\"#6366f1\"/>",
+      "examples": [
+        "The church is behind the school.",
+        "The cat hides behind the curtain.",
+        "He is standing behind you."
+      ]
+    },
+    {
+      "name": "IN FRONT OF",
+      "es": "Enfrente / Delante de",
+      "svg": "<rect x=\"28\" y=\"18\" width=\"26\" height=\"26\" rx=\"4\" fill=\"#6366f1\"/><circle cx=\"34\" cy=\"44\" r=\"9\" fill=\"#f59e0b\"/>",
+      "examples": [
+        "The hotel is in front of the supermarket.",
+        "We will wait for you in front of the cinema.",
+        "The student stands in front of the class."
+      ]
+    },
+    {
+      "name": "OPPOSITE",
+      "es": "Frente a frente (cruzando)",
+      "svg": "<rect x=\"10\" y=\"22\" width=\"18\" height=\"24\" rx=\"3\" fill=\"#6366f1\"/><line x1=\"40\" y1=\"12\" x2=\"40\" y2=\"56\" stroke=\"#94a3b8\" stroke-dasharray=\"4 3\" stroke-width=\"2\"/><circle cx=\"60\" cy=\"34\" r=\"9\" fill=\"#f59e0b\"/>",
+      "examples": [
+        "The bank is opposite the supermarket.",
+        "They will open a new store opposite the station.",
+        "He sits opposite me at the table."
+      ]
+    },
+    {
+      "name": "UNDER",
+      "es": "Debajo de (cubierto)",
+      "svg": "<rect x=\"22\" y=\"14\" width=\"36\" height=\"14\" rx=\"3\" fill=\"#6366f1\"/><circle cx=\"40\" cy=\"44\" r=\"9\" fill=\"#f59e0b\"/>",
+      "examples": [
+        "The ball is under the chair.",
+        "My shoes are under my bed.",
+        "We will keep the box under the stairs."
+      ]
+    },
+    {
+      "name": "ABOVE",
+      "es": "Por encima (sin tocar)",
+      "svg": "<circle cx=\"40\" cy=\"18\" r=\"9\" fill=\"#f59e0b\"/><rect x=\"22\" y=\"38\" width=\"36\" height=\"14\" rx=\"3\" fill=\"#6366f1\"/>",
+      "examples": [
+        "The temperature is above thirty degrees today.",
+        "We will install a shelf above the desk.",
+        "The clock is above the table."
+      ]
+    },
+    {
+      "name": "BELOW",
+      "es": "Por debajo (nivel inferior)",
+      "svg": "<rect x=\"22\" y=\"12\" width=\"36\" height=\"14\" rx=\"3\" fill=\"#6366f1\"/><line x1=\"16\" y1=\"32\" x2=\"64\" y2=\"32\" stroke=\"#cbd5e1\" stroke-dasharray=\"3 3\"/><circle cx=\"40\" cy=\"48\" r=\"9\" fill=\"#f59e0b\"/>",
+      "examples": [
+        "The TV is below the picture.",
+        "Her score is below average this week.",
+        "The water level will drop below the mark tomorrow."
+      ]
+    }
+  ],
+  "extraIdioms": [
+    {
+      "idiom": "Piece of cake",
+      "es": "Pan comido (muy fácil)",
+      "ex": "The English quiz was a piece of cake!"
+    },
+    {
+      "idiom": "Hit the books",
+      "es": "Ponerse a estudiar duro",
+      "ex": "I need to hit the books tonight for my test."
+    },
+    {
+      "idiom": "Under the weather",
+      "es": "Sentirse un poco enfermo",
+      "ex": "I feel under the weather today, so I will rest."
+    },
+    {
+      "idiom": "Once in a blue moon",
+      "es": "Muy rara vez",
+      "ex": "I eat fast food once in a blue moon."
+    },
+    {
+      "idiom": "Cost an arm and a leg",
+      "es": "Costar un ojo de la cara",
+      "ex": "That new cell phone costs an arm and a leg."
+    }
+  ],
+  "routineVerbs": [
+    {
+      "es": "Despertarse",
+      "en": "Wake up"
+    },
+    {
+      "es": "Levantarse",
+      "en": "Get up"
+    },
+    {
+      "es": "Ducharse / bañarse",
+      "en": "Take a shower"
+    },
+    {
+      "es": "Vestirse",
+      "en": "Get dressed"
+    },
+    {
+      "es": "Desayunar",
+      "en": "Have breakfast"
+    },
+    {
+      "es": "Cepillarse los dientes",
+      "en": "Brush my teeth"
+    },
+    {
+      "es": "Ir a la escuela",
+      "en": "Go to school"
+    },
+    {
+      "es": "Ir a trabajar",
+      "en": "Go to work"
+    },
+    {
+      "es": "Estudiar",
+      "en": "Study"
+    },
+    {
+      "es": "Trabajar",
+      "en": "Work"
+    },
+    {
+      "es": "Almorzar",
+      "en": "Have lunch"
+    },
+    {
+      "es": "Ir a casa",
+      "en": "Go home"
+    },
+    {
+      "es": "Cocinar",
+      "en": "Cook"
+    },
+    {
+      "es": "Hacer tarea",
+      "en": "Do homework"
+    },
+    {
+      "es": "Cenar",
+      "en": "Have dinner"
+    },
+    {
+      "es": "Ver televisión",
+      "en": "Watch TV"
+    },
+    {
+      "es": "Dormir",
+      "en": "Sleep"
+    }
+  ],
+  "songVocab": [
+    {
+      "word": "Desire",
+      "es": "Deseo",
+      "ex": "My main desire is to travel around the world."
+    },
+    {
+      "word": "Reach",
+      "es": "Alcanzar / Llegar a",
+      "ex": "If you work hard, you can reach all your goals."
+    },
+    {
+      "word": "Heartache",
+      "es": "Pena / Angustia",
+      "ex": "Writing songs helps him heal his heartache."
+    },
+    {
+      "word": "Believe",
+      "es": "Creer",
+      "ex": "She believes in herself. I believe that everything will be okay."
+    },
+    {
+      "word": "Apart",
+      "es": "Separados / A distancia",
+      "ex": "My best friend and I live two countries apart."
+    },
+    {
+      "word": "Mistake",
+      "es": "Error",
+      "ex": "Everyone makes mistakes. I learned from my mistake."
+    },
+    {
+      "word": "Tell me why",
+      "es": "Dime por qué",
+      "ex": "Can you tell me why you are late?"
+    }
+  ],
+  "questionBank": [
+    {
+      "num": 1,
+      "tense": "Presente Simple (I)",
+      "q": "What is your daily routine?",
+      "qEs": "¿Cuál es tu rutina diaria?",
+      "formula": "Every day, I wake up at [hora]. First, I [acción 1]. Then, I [acción 2]. In the afternoon, I [acción 3]. Finally, I go to bed at [hora].",
+      "keywords": [
+        "wake up",
+        "take a shower",
+        "have breakfast",
+        "go to work",
+        "go to bed"
+      ],
+      "tip": "Usa verbos en forma base con \"I\" (sin -s) y divide tu día en mañana, tarde y noche.",
+      "ansEn": "Every day, I wake up early around 6:00 AM. First, I take a shower, brush my teeth, and get dressed. Then, I have breakfast with coffee and bread. After that, I go to work and stay busy until the afternoon. In the evening, I come home, have dinner, and attend my English class at 8:00 PM. Finally, I relax for a little while and go to bed around 10:30 PM.",
+      "ansEs": "Todos los días me despierto temprano alrededor de las 6:00 AM. Primero, me ducho, me cepillo los dientes y me visto. Luego, desayuno café con pan. Después de eso, voy a trabajar y me mantengo ocupado hasta la tarde. En la noche, vuelvo a casa, ceno y asisto a mi clase de inglés a las 8:00 PM. Finalmente, me relajo un rato y me acuesto alrededor de las 10:30 PM."
+    },
+    {
+      "num": 2,
+      "tense": "3.ª Persona (-s / -es)",
+      "q": "Tell me about your mother, and what is her daily routine?",
+      "qEs": "Háblame de tu madre, ¿y cuál es su rutina diaria?",
+      "formula": "My mother is [adjetivo 1] and [adjetivo 2]. Every morning, she wakes up at [hora] and [verbo+s]. In the afternoon, she [verbo+s]. At night, she [verbo+s].",
+      "keywords": [
+        "kind",
+        "hardworking",
+        "wakes up",
+        "prepares",
+        "cooks",
+        "goes to sleep"
+      ],
+      "tip": "¡No olvides la -s / -es con \"she\"! (wakes, prepares, cleans, does, watches, goes).",
+      "ansEn": "My mother is a very kind, hardworking, and caring woman. Every morning, she wakes up early and prepares breakfast for the family. Then, she cleans the house and does the shopping. In the afternoon, she cooks lunch and rests for a bit. At night, she watches TV, talks with us, and goes to sleep early.",
+      "ansEs": "Mi madre es una mujer muy amable, trabajadora y cariñosa. Cada mañana, se despierta temprano y prepara el desayuno para la familia. Luego, limpia la casa y hace las compras. En la tarde, cocina el almuerzo y descansa un poco. En la noche, ve televisión, conversa con nosotros y se duerme temprano."
+    },
+    {
+      "num": 3,
+      "tense": "3.ª Persona (-s / -es)",
+      "q": "Tell me about your father, and what is his daily routine?",
+      "qEs": "Háblame de tu padre, ¿y cuál es su rutina diaria?",
+      "formula": "My father is [adjetivo]. He wakes up at [hora]. First, he [verbo+s]. He works [dónde/cuándo]. In the evening, he [verbo+s] and goes to bed.",
+      "keywords": [
+        "responsible",
+        "wakes up",
+        "drinks coffee",
+        "works hard",
+        "has dinner"
+      ],
+      "tip": "Recuerda los irregulares en 3.ª persona: have → HAS, go → GOES, do → DOES.",
+      "ansEn": "My father is a very responsible and strong person. He wakes up at 5:30 AM every day. First, he drinks a cup of coffee and gets ready for work. He works hard all morning and afternoon. When he gets home in the evening, he takes a shower, has dinner with the family, and watches the news before going to bed.",
+      "ansEs": "Mi padre es una persona muy responsable y fuerte. Se despierta a las 5:30 AM todos los días. Primero, toma una taza de café y se alista para trabajar. Trabaja duro toda la mañana y la tarde. Cuando llega a casa en la noche, se baña, cena con la familia y ve las noticias antes de acostarse."
+    },
+    {
+      "num": 4,
+      "tense": "3.ª Persona + Preposiciones",
+      "q": "What is your pet's daily routine? And describe it.",
+      "qEs": "¿Cuál es la rutina diaria de tu mascota? Y descríbela.",
+      "formula": "I have a [animal] named [nombre]. He/She is [color/tamaño]. Every morning, he/she [verbo+s]. In the afternoon, he/she sleeps under/next to [lugar].",
+      "keywords": [
+        "playful",
+        "friendly",
+        "by the door",
+        "under a tree",
+        "next to the sofa"
+      ],
+      "tip": "Aprovecha para usar preposiciones de lugar (by the door, under a tree, next to the sofa).",
+      "ansEn": "I have a playful dog. He is medium-sized, brown, and very friendly. Every morning, he wakes up early and waits by the door for his food. After eating, he runs in the yard and plays with his ball. In the afternoon, he sleeps under a tree or next to the sofa. At night, he eats dinner and sleeps in his bed.",
+      "ansEs": "Tengo un perro juguetón. Es de tamaño mediano, café y muy amigable. Cada mañana se despierta temprano y espera junto a la puerta por su comida. Después de comer, corre en el patio y juega con su pelota. En la tarde, duerme debajo de un árbol o al lado del sofá. En la noche, cena y duerme en su cama."
+    },
+    {
+      "num": 5,
+      "tense": "To Be + Presente",
+      "q": "Tell me about yourself.",
+      "qEs": "Háblame sobre ti.",
+      "formula": "My name is [nombre] and I am from [país]. I am [edad] years old. I am a [adjetivo] person. Right now, I am studying English. In my free time, I like [hobby].",
+      "keywords": [
+        "I am from",
+        "years old",
+        "responsible",
+        "motivated",
+        "in my free time"
+      ],
+      "tip": "Recuerda decir tu edad con \"I am ... years old\" (nunca \"I have\").",
+      "ansEn": "My name is Wilber, and I am from El Salvador. I am a responsible, friendly, and motivated person. Right now, I am studying English because I want to improve my skills. In my free time, I like listening to music, spending time with my family, and learning new things.",
+      "ansEs": "Mi nombre es Wilber y soy de El Salvador. Soy una persona responsable, amigable y motivada. Ahora mismo estoy estudiando inglés porque quiero mejorar mis habilidades. En mi tiempo libre, me gusta escuchar música, pasar tiempo con mi familia y aprender cosas nuevas."
+    },
+    {
+      "num": 6,
+      "tense": "Presente Continuo (-ing)",
+      "q": "What are you doing right now?",
+      "qEs": "¿Qué estás haciendo ahora mismo?",
+      "formula": "Right now, I am [verbo-ing] in my [lugar]. I am also [verbo-ing] and [verbo-ing].",
+      "keywords": [
+        "Right now",
+        "am sitting",
+        "am practicing",
+        "am answering",
+        "am drinking"
+      ],
+      "tip": "Usa siempre \"am + verbo con -ing\" porque la acción ocurre en este instante.",
+      "ansEn": "Right now, I am sitting in my room and practicing my English. I am answering questions from the Question Bank, listening to the pronunciation, and trying to speak more fluently. I am also drinking a glass of water.",
+      "ansEs": "Ahora mismo estoy sentado en mi cuarto practicando mi inglés. Estoy respondiendo preguntas del Question Bank, escuchando la pronunciación e intentando hablar con más fluidez. También estoy tomando un vaso de agua."
+    },
+    {
+      "num": 7,
+      "tense": "Presente Continuo (-ing)",
+      "q": "What do you think your mother is doing right now?",
+      "qEs": "¿Qué crees que está haciendo tu madre ahora mismo?",
+      "formula": "I think my mother is [verbo-ing] in the [lugar] right now. Maybe she is [verbo-ing] or [verbo-ing].",
+      "keywords": [
+        "I think",
+        "Maybe",
+        "is resting",
+        "is watching",
+        "is talking"
+      ],
+      "tip": "Usa \"I think...\" o \"Maybe...\" + \"she is + verbo-ing\".",
+      "ansEn": "I think my mother is resting in the living room right now. Maybe she is watching her favorite TV show or talking on the phone with a relative. She is probably getting ready to go to sleep soon.",
+      "ansEs": "Creo que mi madre está descansando en la sala ahora mismo. Tal vez esté viendo su programa favorito de televisión o hablando por teléfono con un familiar. Probablemente se esté preparando para dormir pronto."
+    },
+    {
+      "num": 8,
+      "tense": "Presente Simple + Because",
+      "q": "What is your favorite food? Why?",
+      "qEs": "¿Cuál es tu comida favorita? ¿Por qué?",
+      "formula": "My favorite food is [comida]. I love it because it is [adjetivo 1] and [adjetivo 2]. I usually eat it [cuándo/con quién].",
+      "keywords": [
+        "My favorite food is",
+        "because",
+        "delicious",
+        "traditional",
+        "on weekends"
+      ],
+      "tip": "Siempre que te pregunten \"Why?\", responde usando \"because\" (porque).",
+      "ansEn": "My favorite food is pupusas, especially cheese and beans pupusas. I love them because they are delicious, traditional, and very filling. I usually eat them with curtido and tomato sauce on weekends with my family.",
+      "ansEs": "Mi comida favorita son las pupusas, especialmente de queso con frijoles. Me encantan porque son deliciosas, tradicionales y llenan mucho. Normalmente las como con curtido y salsa de tomate los fines de semana con mi familia."
+    },
+    {
+      "num": 9,
+      "tense": "Adjetivos + 3.ª Persona",
+      "q": "Describe someone you admire.",
+      "qEs": "Describe a alguien a quien admiras.",
+      "formula": "I really admire [persona]. He/She is [adjetivo 1] and [adjetivo 2]. I admire him/her because he/she always [acción].",
+      "keywords": [
+        "I admire",
+        "patient",
+        "honest",
+        "never gives up",
+        "supports"
+      ],
+      "tip": "Menciona primero quién es, luego 2 o 3 cualidades y al final por qué lo/la admiras.",
+      "ansEn": "I really admire my mother. She is a very patient, honest, and hardworking person. I admire her because she never gives up when things get difficult, and she always supports our family. She teaches me to be a better person every day.",
+      "ansEs": "Admiro mucho a mi madre. Es una persona muy paciente, honesta y trabajadora. La admiro porque nunca se rinde cuando las cosas se ponen difíciles y siempre apoya a nuestra familia. Me enseña a ser una mejor persona cada día."
+    },
+    {
+      "num": 10,
+      "tense": "Descripciones (To Be / Have)",
+      "q": "Describe your mother.",
+      "qEs": "Describe a tu madre.",
+      "formula": "My mother is a [adjetivo] person. Physically, she is [estatura] with [cabello/sonrisa]. Her personality is [cualidades]. She loves [actividad].",
+      "keywords": [
+        "medium height",
+        "dark hair",
+        "warm smile",
+        "generous",
+        "great advice"
+      ],
+      "tip": "Divide tu descripción en dos partes: físico (Physically...) y personalidad (Her personality...).",
+      "ansEn": "My mother is a wonderful person. Physically, she is medium height, with dark hair and a warm smile. Her personality is very sweet, generous, and organized. She loves cooking for the family and always gives great advice.",
+      "ansEs": "Mi madre es una persona maravillosa. Físicamente, es de estatura mediana, con cabello oscuro y una sonrisa cálida. Su personalidad es muy dulce, generosa y organizada. Le encanta cocinar para la familia y siempre da excelentes consejos."
+    },
+    {
+      "num": 11,
+      "tense": "Descripciones (To Be / Have)",
+      "q": "Describe your father.",
+      "qEs": "Describe a tu padre.",
+      "formula": "My father is a [adjetivo] man. He is [estatura] with [rasgo]. He is very [personalidad]. He likes [hobby].",
+      "keywords": [
+        "honest",
+        "dedicated",
+        "tall",
+        "short hair",
+        "protective",
+        "fixing things"
+      ],
+      "tip": "Usa \"He is...\" para estatura y personalidad, y \"He likes + verbo-ing\" para sus gustos.",
+      "ansEn": "My father is a very honest and dedicated man. He is tall, with short hair and a serious but kind face. He is very hardworking and protective of his family. He likes watching sports and fixing things around the house.",
+      "ansEs": "Mi padre es un hombre muy honesto y dedicado. Es alto, de cabello corto y rostro serio pero amable. Es muy trabajador y protector con su familia. Le gusta ver deportes y arreglar cosas en la casa."
+    },
+    {
+      "num": 12,
+      "tense": "Futuro (Going to / Will)",
+      "q": "What are your plans after you finish your English course at EduCourse?",
+      "qEs": "¿Cuáles son tus planes después de terminar tu curso de inglés?",
+      "formula": "After I finish my English course, I am going to [plan 1]. I am also going to [plan 2]. In the future, I will probably [meta].",
+      "keywords": [
+        "am going to",
+        "job opportunities",
+        "keep practicing",
+        "will probably",
+        "travel"
+      ],
+      "tip": "Usa \"am going to\" para tus planes seguros y \"will probably\" para posibilidades futuras.",
+      "ansEn": "After I finish my English course, I am going to look for better job opportunities where I can use English. I am also going to keep practicing every day by watching movies and reading in English. In the future, I will probably travel to another country.",
+      "ansEs": "Después de terminar mi curso de inglés, voy a buscar mejores oportunidades laborales donde pueda usar el inglés. También voy a seguir practicando todos los días viendo películas y leyendo en inglés. En el futuro, probablemente viajaré a otro país."
+    },
+    {
+      "num": 13,
+      "tense": "Presente Simple + Because",
+      "q": "What is your favorite day of the week?",
+      "qEs": "¿Cuál es tu día favorito de la semana?",
+      "formula": "My favorite day of the week is [día]. I love [día+s] because [razón]. Usually, I [actividad 1] and [actividad 2].",
+      "keywords": [
+        "Sunday",
+        "quality time",
+        "relax at home",
+        "recharge energy"
+      ],
+      "tip": "Recuerda escribir el día de la semana con mayúscula inicial (Friday, Saturday, Sunday).",
+      "ansEn": "My favorite day of the week is Sunday. I love Sundays because I do not have to wake up early, and I can spend quality time with my family. Usually, we have a big lunch together, relax at home, and recharge energy for Monday.",
+      "ansEs": "Mi día favorito de la semana es el domingo. Me encantan los domingos porque no tengo que madrugar y puedo pasar tiempo de calidad con mi familia. Normalmente, almorzamos juntos, nos relajamos en casa y recargamos energías para el lunes."
+    },
+    {
+      "num": 14,
+      "tense": "Presente Simple (We)",
+      "q": "Tell me about your family.",
+      "qEs": "Háblame de tu familia.",
+      "formula": "My family is [adjetivo 1] and [adjetivo 2]. We live together and we always [acción]. On weekends, we like to [actividad].",
+      "keywords": [
+        "close",
+        "supportive",
+        "help each other",
+        "relatives",
+        "most important"
+      ],
+      "tip": "Usa el pronombre \"We\" y el posesivo \"our\" para hablar de tu familia.",
+      "ansEn": "My family is very close and supportive. We live together and always help each other. On weekends, we like to eat together, talk about our week, and visit other relatives. They are the most important part of my life.",
+      "ansEs": "Mi familia es muy unida y nos apoyamos mucho. Vivimos juntos y siempre nos ayudamos mutuamente. Los fines de semana nos gusta comer juntos, hablar sobre nuestra semana y visitar a otros familiares. Son la parte más importante de mi vida."
+    },
+    {
+      "num": 15,
+      "tense": "Presente Simple + Opinión",
+      "q": "What is your favorite movie?",
+      "qEs": "¿Cuál es tu película favorita?",
+      "formula": "My favorite movie is [película]. It is an [género] movie. I love it because it is [adjetivo] and has [detalle].",
+      "keywords": [
+        "action movie",
+        "great story",
+        "special effects",
+        "exciting",
+        "without getting bored"
+      ],
+      "tip": "Menciona el género (action, comedy, drama, sci-fi) y por qué te gusta.",
+      "ansEn": "My favorite movie is Avengers. It is an action movie with a great story and amazing special effects. I love it because it is exciting from beginning to end, and I can watch it many times without getting bored.",
+      "ansEs": "Mi película favorita es Avengers. Es una película de acción con una gran historia y efectos especiales increíbles. Me encanta porque es emocionante de principio a fin y puedo verla muchas veces sin aburrirme."
+    },
+    {
+      "num": 16,
+      "tense": "Conectores de Secuencia",
+      "q": "How do you install Facebook / Instagram / WhatsApp on your cell phone?",
+      "qEs": "¿Cómo instalas Facebook / Instagram / WhatsApp en tu celular?",
+      "formula": "First, unlock the screen and go to [tienda]. Next, look for [app] and type the name. Then, tap install and download it. Finally, open it and log in.",
+      "keywords": [
+        "unlock the screen",
+        "go to",
+        "look for",
+        "type",
+        "tap",
+        "download",
+        "open"
+      ],
+      "tip": "Usa los conectores First, Next, Then, Finally y el vocabulario oficial de tu clase.",
+      "ansEn": "It is very easy. First, unlock the screen of your cell phone and go to the Play Store or App Store. Next, tap the search bar and type the name of the app, for example, WhatsApp. Then, tap on the Install button and wait for it to download. Finally, open the app, log in with your account, and start using it.",
+      "ansEs": "Es muy fácil. Primero, desbloquea la pantalla de tu celular y ve a Play Store o App Store. Luego, toca la barra de búsqueda y escribe el nombre de la app, por ejemplo, WhatsApp. Después, toca el botón Instalar y espera a que se descargue. Finalmente, abre la aplicación, inicia sesión con tu cuenta y empieza a usarla."
+    },
+    {
+      "num": 17,
+      "tense": "Rutina + Preposiciones (TAREA)",
+      "q": "What do you usually do on Saturdays?",
+      "qEs": "¿Qué haces normalmente los sábados? (¡Pregunta de la tarea!)",
+      "formula": "On Saturdays, first I wake up at [hora]. After that, I [actividad mañana]. In the afternoon, I [actividad tarde]. Finally, at night I [actividad noche].",
+      "keywords": [
+        "On Saturdays",
+        "First",
+        "After that",
+        "In the afternoon",
+        "Finally"
+      ],
+      "tip": "Usa \"ON Saturdays\". Practica esta pregunta con el cronómetro de 45 segundos arriba.",
+      "ansEn": "On Saturdays, my routine is more relaxed. First, I wake up around 8:00 AM and have breakfast with my family. After that, I clean my room and organize my things. In the afternoon, I go out to a cafe next to the park or run some errands. Finally, at night I watch a movie and rest.",
+      "ansEs": "Los sábados mi rutina es más relajada. Primero, me despierto alrededor de las 8:00 AM y desayuno con mi familia. Después de eso, limpio mi cuarto y organizo mis cosas. En la tarde, salgo a un café al lado del parque o hago algunos mandados. Finalmente, en la noche veo una película y descanso."
+    },
+    {
+      "num": 18,
+      "tense": "Presente Continuo + Razones",
+      "q": "Why are you studying English?",
+      "qEs": "¿Por qué estás estudiando inglés?",
+      "formula": "I am studying English because [razón principal]. First, I want to [meta 1]. Second, it helps me [meta 2].",
+      "keywords": [
+        "global language",
+        "opens many doors",
+        "job opportunities",
+        "communicate",
+        "technology"
+      ],
+      "tip": "Organiza 2 o 3 motivos usando \"First... Second... Finally...\" para que tu respuesta sea sólida.",
+      "ansEn": "I am studying English because it is a global language that opens many doors. First, I want to get better professional opportunities. Second, I want to communicate with people from other countries when I travel. Finally, it helps me understand movies, music, and technology much better.",
+      "ansEs": "Estoy estudiando inglés porque es un idioma global que abre muchas puertas. Primero, quiero conseguir mejores oportunidades profesionales. Segundo, quiero comunicarme con personas de otros países cuando viaje. Finalmente, me ayuda a entender mucho mejor películas, música y tecnología."
+    },
+    {
+      "num": 19,
+      "tense": "Fechas (ON + Ordinal)",
+      "q": "When is your birthday? / What do you usually do to celebrate your birthday?",
+      "qEs": "¿Cuándo es tu cumpleaños? / ¿Qué haces normalmente para celebrarlo?",
+      "formula": "My birthday is on [Mes + día ordinal]. Usually, I celebrate it with [personas]. We [actividad 1] and [actividad 2].",
+      "keywords": [
+        "My birthday is on",
+        "celebrate",
+        "special dinner",
+        "birthday cake",
+        "take pictures"
+      ],
+      "tip": "Usa \"ON\" para fecha completa (on October 15th) y \"IN\" si solo dices el mes (in October).",
+      "ansEn": "My birthday is on October 15th. Usually, I celebrate it with my family and close friends. We have a special dinner, eat birthday cake, and take a lot of pictures. It is always a happy and relaxing day for me.",
+      "ansEs": "Mi cumpleaños es el 15 de octubre. Normalmente, lo celebro con mi familia y amigos cercanos. Tenemos una cena especial, comemos pastel de cumpleaños y tomamos muchas fotos. Siempre es un día feliz y relajado para mí."
+    },
+    {
+      "num": 20,
+      "tense": "Preposiciones de Lugar",
+      "q": "Describe your room.",
+      "qEs": "Describe tu habitación.",
+      "formula": "My room is [adjetivo]. My bed is next to [objeto]. My shoes are under [objeto]. Above my desk, there is [objeto]. Opposite the bed, there is [objeto].",
+      "keywords": [
+        "next to",
+        "beside",
+        "under",
+        "by the door",
+        "above",
+        "opposite",
+        "in front of"
+      ],
+      "tip": "¡Lúcete aquí! Usa al menos 5 preposiciones de lugar de la Semana 5.",
+      "ansEn": "My room is comfortable and organized. My bed is next to the window, and there is a small night table beside it. My shoes are under the bed, and my backpack is by the door. On the wall above my desk, there is a shelf with my books. My closet is opposite the bed, and there is a chair in front of the desk.",
+      "ansEs": "Mi cuarto es cómodo y organizado. Mi cama está al lado de la ventana, y hay una pequeña mesa de noche junto a ella. Mis zapatos están debajo de la cama, y mi mochila está junto a la puerta. En la pared arriba de mi escritorio hay una repisa con mis libros. Mi clóset está enfrente de la cama, y hay una silla delante del escritorio."
+    }
+  ],
+  "baseFlashcards": [
+    {
+      "cat": "Conectores",
+      "en": "After that",
+      "es": "Después de eso",
+      "pron": "/áfter dat/",
+      "ex": "After that, I go to work."
+    },
+    {
+      "cat": "Conectores",
+      "en": "Usually",
+      "es": "Normalmente / Usualmente",
+      "pron": "/iú-shua-li/",
+      "ex": "I usually wake up at 6:00 AM."
+    },
+    {
+      "cat": "Conectores",
+      "en": "Because",
+      "es": "Porque (para dar razón)",
+      "pron": "/bi-kóz/",
+      "ex": "I study English because I want a better job."
+    },
+    {
+      "cat": "Conectores",
+      "en": "Finally",
+      "es": "Finalmente",
+      "pron": "/fáinali/",
+      "ex": "Finally, I go to bed at 10:00 PM."
+    },
+    {
+      "cat": "Rutina (B2)",
+      "en": "Wake up",
+      "es": "Despertarse",
+      "pron": "/ueik ap/",
+      "ex": "I wake up early every day."
+    },
+    {
+      "cat": "Rutina (B2)",
+      "en": "Take a shower",
+      "es": "Ducharse / Bañarse",
+      "pron": "/teik a sháuer/",
+      "ex": "First, I take a shower."
+    },
+    {
+      "cat": "Rutina (B2)",
+      "en": "Get dressed",
+      "es": "Vestirse",
+      "pron": "/get drest/",
+      "ex": "I get dressed quickly."
+    },
+    {
+      "cat": "Rutina (B2)",
+      "en": "Brush my teeth",
+      "es": "Cepillarme los dientes",
+      "pron": "/brash mai tiz/",
+      "ex": "I brush my teeth after breakfast."
+    },
+    {
+      "cat": "Preposiciones",
+      "en": "Opposite",
+      "es": "Enfrente (cara a cara)",
+      "pron": "/ó-po-sit/",
+      "ex": "The bank is opposite the supermarket."
+    },
+    {
+      "cat": "Preposiciones",
+      "en": "Behind",
+      "es": "Detrás de (sin \"of\")",
+      "pron": "/bi-jáind/",
+      "ex": "The garden is behind the house."
+    },
+    {
+      "cat": "Preposiciones",
+      "en": "Between",
+      "es": "Entre (dos cosas)",
+      "pron": "/bi-tuín/",
+      "ex": "The shop is between the bank and the park."
+    },
+    {
+      "cat": "Preposiciones",
+      "en": "Above",
+      "es": "Por encima (sin tocar)",
+      "pron": "/a-bóv/",
+      "ex": "The clock is above the table."
+    },
+    {
+      "cat": "Apps (B2)",
+      "en": "Unlock the screen",
+      "es": "Desbloquear la pantalla",
+      "pron": "/anlók de skrin/",
+      "ex": "First, unlock the screen."
+    },
+    {
+      "cat": "Apps (B2)",
+      "en": "Download",
+      "es": "Descargar",
+      "pron": "/daun-lóud/",
+      "ex": "Tap to download the app."
+    },
+    {
+      "cat": "Apps (B2)",
+      "en": "Catch up on",
+      "es": "Ponerse al día con",
+      "pron": "/kach ap on/",
+      "ex": "I catch up on new posts."
+    },
+    {
+      "cat": "Canción (B2)",
+      "en": "Desire",
+      "es": "Deseo",
+      "pron": "/di-záier/",
+      "ex": "My main desire is to travel around the world."
+    },
+    {
+      "cat": "Canción (B2)",
+      "en": "Reach",
+      "es": "Alcanzar / Llegar",
+      "pron": "/rich/",
+      "ex": "If you work hard, you can reach all your goals."
+    },
+    {
+      "cat": "Canción (B2)",
+      "en": "Heartache",
+      "es": "Pena / Angustia",
+      "pron": "/járt-eik/",
+      "ex": "Writing songs helps him heal his heartache."
+    },
+    {
+      "cat": "Canción (B2)",
+      "en": "Believe",
+      "es": "Creer",
+      "pron": "/bi-lív/",
+      "ex": "She believes in herself."
+    },
+    {
+      "cat": "Canción (B2)",
+      "en": "Apart",
+      "es": "Separados / A distancia",
+      "pron": "/a-párt/",
+      "ex": "The two houses are far apart."
+    },
+    {
+      "cat": "Canción (B2)",
+      "en": "Mistake",
+      "es": "Error",
+      "pron": "/mis-téik/",
+      "ex": "I learned from my mistake."
+    },
+    {
+      "cat": "Canción (B2)",
+      "en": "Ain't",
+      "es": "Forma informal negativa",
+      "pron": "/eint/",
+      "ex": "It ain't nothing but a heartache."
+    }
+  ],
+  "quizBank": [
+    {
+      "level": "B1",
+      "q": "¿Cómo se dice el símbolo \"_\" al dictar un correo electrónico?",
+      "opts": [
+        "Hyphen",
+        "Underscore",
+        "Slash"
+      ],
+      "ans": 1,
+      "exp": "\"_\" se llama underscore; \"-\" es hyphen/dash y \"/\" es slash."
+    },
+    {
+      "level": "B1",
+      "q": "Elige la oración correcta para decir tu edad:",
+      "opts": [
+        "I have 24 years old.",
+        "I am 24 years old.",
+        "I has 24 years."
+      ],
+      "ans": 1,
+      "exp": "En inglés la edad siempre se expresa con el verbo To Be (am / is / are)."
+    },
+    {
+      "level": "B1",
+      "q": "Completa: \"She is ___ honest person and studies at ___ university.\"",
+      "opts": [
+        "a / an",
+        "an / a",
+        "an / an"
+      ],
+      "ans": 1,
+      "exp": "\"Honest\" inicia con sonido vocal (h muda → an); \"university\" inicia con sonido consonante \"yu\" (→ a)."
+    },
+    {
+      "level": "B1",
+      "q": "¿Cuál monumento NO lleva el artículo \"The\"?",
+      "opts": [
+        "The Eiffel Tower",
+        "Coatepeque Lake",
+        "The Grand Canyon"
+      ],
+      "ans": 1,
+      "exp": "Coatepeque Lake se usa sin \"The\", a diferencia de The Eiffel Tower o The Grand Canyon."
+    },
+    {
+      "level": "B1",
+      "q": "Elige el número ordinal correcto para el día 21:",
+      "opts": [
+        "21th (twenty-oneth)",
+        "21st (twenty-first)",
+        "21nd (twenty-second)"
+      ],
+      "ans": 1,
+      "exp": "Los números terminados en 1 (excepto 11) terminan en -st: 21st (twenty-first)."
+    },
+    {
+      "level": "B1",
+      "q": "Futuro con plan previo: \"Next year, I ___ to improve my English.\"",
+      "opts": [
+        "am going",
+        "will going",
+        "going"
+      ],
+      "ans": 0,
+      "exp": "La estructura correcta es Sujeto + am/is/are + going to + verbo base."
+    },
+    {
+      "level": "B1",
+      "q": "Futuro con Will: \"She ___ to the party tomorrow.\"",
+      "opts": [
+        "won't goes",
+        "won't go",
+        "not will go"
+      ],
+      "ans": 1,
+      "exp": "Después de will / won't el verbo siempre va en forma base sin -s."
+    },
+    {
+      "level": "B1",
+      "q": "Pronombre objeto: \"My sister is busy. Please call ___ later.\"",
+      "opts": [
+        "she",
+        "her",
+        "hers"
+      ],
+      "ans": 1,
+      "exp": "Después de un verbo (call) se usa el pronombre objeto: her."
+    },
+    {
+      "level": "B1",
+      "q": "Adjetivo posesivo: \"We love ___ English class.\"",
+      "opts": [
+        "us",
+        "our",
+        "ourselves"
+      ],
+      "ans": 1,
+      "exp": "Antes de un sustantivo (English class) se usa el adjetivo posesivo: our."
+    },
+    {
+      "level": "B1",
+      "q": "Preposición de tiempo: \"My class starts ___ 8:00 PM ___ Mondays.\"",
+      "opts": [
+        "on / at",
+        "at / on",
+        "in / on"
+      ],
+      "ans": 1,
+      "exp": "AT se usa para horas exactas (at 8:00 PM) y ON para días de la semana (on Mondays)."
+    },
+    {
+      "level": "B1",
+      "q": "Preposición de tiempo: \"My birthday is ___ October 15th.\"",
+      "opts": [
+        "in",
+        "at",
+        "on"
+      ],
+      "ans": 2,
+      "exp": "Para fechas completas (mes + día) siempre usamos ON."
+    },
+    {
+      "level": "B1",
+      "q": "¿Cuál oración es correcta?",
+      "opts": [
+        "I go to home at 6 PM.",
+        "I go home at 6 PM.",
+        "I go at home at 6 PM."
+      ],
+      "ans": 1,
+      "exp": "\"Go home\" es una expresión fija que nunca lleva \"to\"."
+    },
+    {
+      "level": "B2",
+      "q": "Presente Simple (3.ª persona): \"My brother ___ TV after work.\"",
+      "opts": [
+        "watch",
+        "watches",
+        "watchs"
+      ],
+      "ans": 1,
+      "exp": "Los verbos terminados en -ch agregan -es en 3.ª persona: watches."
+    },
+    {
+      "level": "B2",
+      "q": "Presente Simple pregunta: \"___ your mother work on Saturdays?\"",
+      "opts": [
+        "Do",
+        "Does",
+        "Is"
+      ],
+      "ans": 1,
+      "exp": "Con he/she/it en Presente Simple usamos el auxiliar Does (y el verbo queda limpio: work)."
+    },
+    {
+      "level": "B2",
+      "q": "Presente Simple (consonante + y): \"He ___ English every night.\"",
+      "opts": [
+        "studys",
+        "studies",
+        "study"
+      ],
+      "ans": 1,
+      "exp": "Consonante + y cambia a -ies: study → studies."
+    },
+    {
+      "level": "B2",
+      "q": "Pronombre reflexivo: \"I fixed the computer by ___.\"",
+      "opts": [
+        "me",
+        "my",
+        "myself"
+      ],
+      "ans": 2,
+      "exp": "\"By myself\" significa \"yo solo / por mi cuenta\"."
+    },
+    {
+      "level": "B2",
+      "q": "Simple vs. Continuo: \"Every morning Sofia ___ coffee, but right now she ___ tea.\"",
+      "opts": [
+        "drinks / is drinking",
+        "is drinking / drinks",
+        "drink / drinking"
+      ],
+      "ans": 0,
+      "exp": "\"Every morning\" = rutina (Presente Simple); \"right now\" = en este momento (Presente Continuo)."
+    },
+    {
+      "level": "B2",
+      "q": "¿Qué conector usarías para el ÚLTIMO paso al explicar cómo instalar una app?",
+      "opts": [
+        "First",
+        "Next",
+        "Finally"
+      ],
+      "ans": 2,
+      "exp": "Finally se usa para cerrar la secuencia de pasos."
+    },
+    {
+      "level": "B2",
+      "q": "Preposición de lugar correcta:",
+      "opts": [
+        "The dog is behind of the sofa.",
+        "The dog is behind the sofa.",
+        "The dog is behind to the sofa."
+      ],
+      "ans": 1,
+      "exp": "Behind NUNCA lleva \"of\" ni \"to\"."
+    },
+    {
+      "level": "B2",
+      "q": "Diferencia clave: El banco está cruzando la calle, cara a cara con el súper:",
+      "opts": [
+        "The bank is opposite the supermarket.",
+        "The bank is under the supermarket.",
+        "The bank is above the supermarket."
+      ],
+      "ans": 0,
+      "exp": "Opposite indica frente a frente con una calle, mesa o pasillo en medio."
+    },
+    {
+      "level": "B2",
+      "q": "Diferencia Above vs. On: La lámpara cuelga arriba de la mesa SIN tocarla:",
+      "opts": [
+        "The lamp is on the table.",
+        "The lamp is above the table.",
+        "The lamp is below the table."
+      ],
+      "ans": 1,
+      "exp": "Above se usa cuando algo está más alto sin contacto físico."
+    },
+    {
+      "level": "B2",
+      "q": "¿Qué significa el idiom \"When pigs fly\"?",
+      "opts": [
+        "Algo muy fácil",
+        "Algo que nunca pasará",
+        "Algo muy caro"
+      ],
+      "ans": 1,
+      "exp": "Se usa con humor para decir que algo es imposible o jamás ocurrirá."
+    },
+    {
+      "level": "B2",
+      "q": "Question Bank (#2): \"Every morning, my mother ___ breakfast and ___ the house.\"",
+      "opts": [
+        "prepare / clean",
+        "prepares / cleans",
+        "is preparing / clean"
+      ],
+      "ans": 1,
+      "exp": "Para rutinas en 3.ª persona singular (she) se agrega -s al verbo en Presente Simple."
+    },
+    {
+      "level": "B2",
+      "q": "Question Bank (#7): \"I think my mother ___ in the living room right now.\"",
+      "opts": [
+        "rests",
+        "is resting",
+        "rest"
+      ],
+      "ans": 1,
+      "exp": "\"Right now\" indica acción en progreso: Presente Continuo (is resting)."
+    },
+    {
+      "level": "B2",
+      "q": "¿Cuál es la diferencia correcta entre WORK y JOB?",
+      "opts": [
+        "Work es un puesto específico; Job es la actividad.",
+        "Work es la actividad/esfuerzo; Job es el puesto/empleo específico.",
+        "Son exactamente iguales y siempre contables."
+      ],
+      "ans": 1,
+      "exp": "WORK = actividad/esfuerzo (incontable). JOB = puesto o empleo específico (contable)."
+    },
+    {
+      "level": "B2",
+      "q": "¿Cuándo es correcto decir \"Break a leg!\"?",
+      "opts": [
+        "Cuando la persona ya terminó.",
+        "Mientras está actuando.",
+        "Justo ANTES de iniciar su presentación o entrevista."
+      ],
+      "ans": 2,
+      "exp": "\"Break a leg!\" desea buena suerte justo antes de empezar."
+    },
+    {
+      "level": "B2",
+      "q": "Vocabulario (\"I Want It That Way\"): ¿Qué significa \"Heartache\"?",
+      "opts": [
+        "Dolor de cabeza",
+        "Pena / Angustia emocional",
+        "Alegría extrema"
+      ],
+      "ans": 1,
+      "exp": "Heartache significa pena o angustia profunda del corazón."
+    },
+    {
+      "level": "B2",
+      "q": "En canciones e inglés informal, ¿qué puede reemplazar \"Ain't\"?",
+      "opts": [
+        "Solo \"do not\"",
+        "am not, is not, are not, has not, have not",
+        "Solo \"will not\""
+      ],
+      "ans": 1,
+      "exp": "\"Ain't\" reemplaza am/is/are/has/have + not en contextos informales."
+    }
+  ],
+  "homework": {
+    "question": "What do you usually do on Saturdays?",
+    "questionEs": "¿Qué haces normalmente los sábados?",
+    "goal": "Meta: 5 audios de mínimo 45 segundos.",
+    "fullScript": "On Saturdays, my routine is a little different from weekdays because I have more time to relax and organize my things. First, I wake up around 7:30 or 8:00 in the morning. I take a shower, get dressed, and have a delicious breakfast with my family. After that, I usually clean my room and put my clothes away. I leave my shoes under my bed and my books on the shelf above my desk. In the afternoon, I like to go out for a while. Sometimes I go to a cafe next to the park or visit a store opposite the supermarket to buy some snacks. Later, I come back home and practice my English for a little bit so I don't forget my lessons. Finally, at night, I have dinner, watch a movie or listen to music, and go to sleep late. Saturdays are really great because I can rest and enjoy my day.",
+    "keywordsScript": "🔑 Palabras clave para hablar sin leer: 1) Relaxed routine → 2) First: wake up 8:00, shower, breakfast with family → 3) After that: clean room (shoes under bed, books above desk) → 4) In the afternoon: cafe next to park / store opposite supermarket → 5) Later: practice English → 6) Finally at night: dinner, movie/music, sleep late."
+  }
+}

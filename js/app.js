@@ -1,0 +1,1067 @@
+// ============================================================
+// UTILIDADES Y ESTADO LOCAL (100% compatible con móvil/Vercel)
+// ============================================================
+const STORAGE_KEY = 'ingles_b1_b2_practicas_v4';
+
+function loadState() {
+  try {
+    const raw = localStorage.getItem(STORAGE_KEY) || localStorage.getItem('ingles_b1_b2_practicas_v3');
+    if (raw) {
+      const parsed = JSON.parse(raw);
+      return {
+        checkedTopics: parsed.checkedTopics || {},
+        checkedClassroom: parsed.checkedClassroom || {},
+        practicedQuestions: parsed.practicedQuestions || {},
+        userAnswers: parsed.userAnswers || {},
+        homeworkAudios: Array.isArray(parsed.homeworkAudios) && parsed.homeworkAudios.length === 5
+          ? parsed.homeworkAudios
+          : [false, false, false, false, false],
+        customFlashcards: parsed.customFlashcards || [],
+        customNotes: parsed.customNotes || []
+      };
+    }
+  } catch (e) {
+    console.warn('Storage load error:', e);
+  }
+  return {
+    checkedTopics: {},
+    checkedClassroom: {},
+    practicedQuestions: {},
+    userAnswers: {},
+    homeworkAudios: [false, false, false, false, false],
+    customFlashcards: [],
+    customNotes: []
+  };
+}
+
+let state = loadState();
+function saveState() {
+  try {
+    localStorage.setItem(STORAGE_KEY, JSON.stringify(state));
+  } catch (e) {
+    console.warn('Storage save error:', e);
+  }
+}
+
+function escapeHtml(str) {
+  return String(str || '').replace(/[&<>"']/g, m => ({
+    '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;'
+  }[m]));
+}
+
+function escapeAttr(str) {
+  return String(str || '').replace(/\\/g, '\\\\').replace(/'/g, "\\'").replace(/"/g, '&quot;');
+}
+
+function formatDateEs(iso) {
+  if (!iso) return '';
+  try {
+    return new Intl.DateTimeFormat('es-ES', {
+      day: '2-digit', month: 'short', year: 'numeric', hour: '2-digit', minute: '2-digit'
+    }).format(new Date(iso));
+  } catch (_) {
+    return iso;
+  }
+}
+
+let toastTimer = null;
+function showToast(msg) {
+  const el = document.getElementById('toast');
+  if (!el) return;
+  el.textContent = msg;
+  el.classList.remove('hidden');
+  clearTimeout(toastTimer);
+  toastTimer = setTimeout(() => el.classList.add('hidden'), 2600);
+}
+
+// ============================================================
+// SÍNTESIS DE VOZ (TTS en-US)
+// ============================================================
+let speechRate = 1.0;
+function toggleSpeechRate() {
+  speechRate = speechRate === 1.0 ? 0.75 : 1.0;
+  document.getElementById('speed-label').textContent = speechRate === 1.0 ? '1.0x' : '0.75x';
+  showToast(speechRate === 1.0 ? '🔊 Velocidad normal (1.0x)' : '🐢 Velocidad lenta para practicar (0.75x)');
+}
+
+function speak(text) {
+  if (!('speechSynthesis' in window)) {
+    showToast('Tu navegador no soporta audio TTS.');
+    return;
+  }
+  try {
+    window.speechSynthesis.cancel();
+    const utter = new SpeechSynthesisUtterance(text);
+    utter.lang = 'en-US';
+    utter.rate = speechRate;
+    window.speechSynthesis.speak(utter);
+  } catch (e) {
+    console.error(e);
+  }
+}
+
+// ============================================================
+// DATOS CARGADOS DINÁMICAMENTE DESDE /data/*.json
+// ============================================================
+let BASE_DATA = {
+  topics: [],
+  connectors: [],
+  pronouns: [],
+  prepositions: [],
+  extraIdioms: [],
+  routineVerbs: [],
+  songVocab: [],
+  questionBank: [],
+  baseFlashcards: [],
+  quizBank: [],
+  homework: { fullScript: '', keywordsScript: '' }
+};
+
+let CLASSROOM_DATA = {
+  lastSync: null,
+  courseName: 'Mi Curso de Inglés',
+  courseId: '',
+  items: [],
+  generatedFlashcards: [],
+  generatedQuiz: [],
+  generatedQuestions: []
+};
+
+async function loadAllData() {
+  const cacheBust = `?v=${Date.now()}`;
+  const [baseRes, crRes] = await Promise.allSettled([
+    fetch('/data/base-content.json' + cacheBust),
+    fetch('/data/classroom.json' + cacheBust)
+  ]);
+
+  if (baseRes.status === 'fulfilled' && baseRes.value.ok) {
+    BASE_DATA = await baseRes.value.json();
+  } else {
+    showToast('⚠️ Error cargando contenido base.');
+  }
+
+  if (crRes.status === 'fulfilled' && crRes.value.ok) {
+    CLASSROOM_DATA = await crRes.value.json();
+  }
+}
+
+async function refreshClassroomData() {
+  try {
+    const res = await fetch('/data/classroom.json?v=' + Date.now());
+    if (!res.ok) throw new Error('HTTP ' + res.status);
+    CLASSROOM_DATA = await res.json();
+    renderAllDynamic();
+    showToast('✅ Datos de Classroom actualizados');
+  } catch (e) {
+    showToast('⚠️ No se pudo recargar Classroom');
+  }
+}
+
+// ============================================================
+// NAVEGACIÓN PRINCIPAL Y SUB-PESTAÑAS
+// ============================================================
+function switchTab(tabId) {
+  document.querySelectorAll('.tab-panel').forEach(el => el.classList.add('hidden'));
+  const target = document.getElementById('tab-' + tabId);
+  if (target) target.classList.remove('hidden');
+
+  document.querySelectorAll('.nav-btn').forEach(btn => {
+    const active = btn.dataset.nav === tabId;
+    if (btn.closest('header')) {
+      btn.className = active
+        ? 'nav-btn px-2.5 py-1.5 rounded-lg text-xs font-bold transition bg-white text-indigo-700 shadow-sm'
+        : 'nav-btn px-2.5 py-1.5 rounded-lg text-xs font-bold transition text-slate-600 hover:text-slate-900';
+    } else {
+      btn.className = active
+        ? 'nav-btn flex flex-col items-center justify-center gap-0.5 text-[10px] font-black text-indigo-600'
+        : 'nav-btn flex flex-col items-center justify-center gap-0.5 text-[10px] font-bold text-slate-400';
+    }
+  });
+  window.scrollTo({ top: 0, behavior: 'smooth' });
+}
+
+function switchPracticeSub(sub) {
+  const isCards = sub === 'cards';
+  document.getElementById('practice-cards-view').classList.toggle('hidden', !isCards);
+  document.getElementById('practice-quiz-view').classList.toggle('hidden', isCards);
+  document.getElementById('subtab-cards').className = isCards
+    ? 'min-h-[44px] rounded-xl font-extrabold text-xs transition bg-white text-indigo-700 shadow-sm'
+    : 'min-h-[44px] rounded-xl font-extrabold text-xs transition text-slate-600';
+  document.getElementById('subtab-quiz').className = !isCards
+    ? 'min-h-[44px] rounded-xl font-extrabold text-xs transition bg-white text-indigo-700 shadow-sm'
+    : 'min-h-[44px] rounded-xl font-extrabold text-xs transition text-slate-600';
+}
+
+// ============================================================
+// RENDERIZADO: INICIO (CONECTORES, CHECKLIST, NOTAS, BANNER)
+// ============================================================
+function renderHomeSummary() {
+  const totalQ = getAllQuestions().length;
+  const totalQuiz = getAllQuizQuestions().length;
+  const qbankBtn = document.getElementById('home-qbank-btn');
+  const quizBtn = document.getElementById('home-quiz-btn');
+  const subtabQuiz = document.getElementById('subtab-quiz');
+
+  if (qbankBtn) qbankBtn.textContent = `🎙️ ${totalQ} Preguntas`;
+  if (quizBtn) quizBtn.textContent = `🎯 Quiz (${totalQuiz})`;
+  if (subtabQuiz) subtabQuiz.textContent = `🎯 Quiz (${totalQuiz} Preguntas)`;
+
+  const crItems = CLASSROOM_DATA.items || [];
+  const crCards = CLASSROOM_DATA.generatedFlashcards || [];
+  const crQuiz = CLASSROOM_DATA.generatedQuiz || [];
+
+  const titleEl = document.getElementById('home-classroom-title');
+  const badgeEl = document.getElementById('home-classroom-badge');
+  const metaEl = document.getElementById('home-classroom-meta');
+
+  if (titleEl) titleEl.textContent = CLASSROOM_DATA.courseName || 'Google Classroom Sync';
+  if (CLASSROOM_DATA.lastSync) {
+    if (badgeEl) {
+      badgeEl.textContent = `${crItems.length} publicaciones`;
+      badgeEl.className = 'px-2 py-0.5 rounded-full bg-emerald-100 text-emerald-800 text-[10px] font-black';
+    }
+    if (metaEl) {
+      metaEl.textContent = `Última actualización: ${formatDateEs(CLASSROOM_DATA.lastSync)} • +${crCards.length} flashcards y +${crQuiz.length} preguntas de quiz con IA.`;
+    }
+  } else {
+    if (badgeEl) {
+      badgeEl.textContent = 'Listo para conectar';
+      badgeEl.className = 'px-2 py-0.5 rounded-full bg-amber-100 text-amber-800 text-[10px] font-black';
+    }
+    if (metaEl) {
+      metaEl.textContent = 'Configura scripts/Code.gs en Google Apps Script para sincronizar automáticamente tus clases.';
+    }
+  }
+}
+
+function renderConnectors() {
+  const el = document.getElementById('connectors-grid');
+  if (!el) return;
+  el.innerHTML = BASE_DATA.connectors.map(c => `
+    <button onclick="speak('${escapeAttr(c.en)}')" class="min-h-[54px] text-left bg-slate-50 hover:bg-indigo-50 border border-slate-200 rounded-xl p-2.5 flex items-center justify-between gap-2 active:scale-95 transition">
+      <div>
+        <div class="font-extrabold text-xs text-indigo-700">${escapeHtml(c.en)}</div>
+        <div class="text-[11px] text-slate-600">${escapeHtml(c.es)}</div>
+        <div class="text-[10px] text-slate-400 font-medium">${escapeHtml(c.use)}</div>
+      </div>
+      <span class="shrink-0 text-sm">🔊</span>
+    </button>
+  `).join('');
+}
+
+function toggleTopic(id) {
+  state.checkedTopics[id] = !state.checkedTopics[id];
+  saveState();
+  renderChecklists();
+  updateProgressUI();
+}
+
+function renderChecklists() {
+  const el = document.getElementById('checklist-container');
+  if (!el) return;
+  el.innerHTML = BASE_DATA.topics.map(t => {
+    const checked = !!state.checkedTopics[t.id];
+    return `
+      <label class="flex items-center gap-2.5 p-2.5 rounded-xl border cursor-pointer transition min-h-[46px] ${checked ? 'bg-emerald-50 border-emerald-200' : 'bg-slate-50 border-slate-200'}">
+        <input type="checkbox" ${checked ? 'checked' : ''} onchange="toggleTopic('${t.id}')" class="w-4 h-4 accent-emerald-600 rounded" />
+        <span class="px-1.5 py-0.5 rounded text-[10px] font-black ${t.level === 'B1' ? 'bg-indigo-100 text-indigo-700' : 'bg-purple-100 text-purple-700'}">${t.level}</span>
+        <span class="text-xs font-semibold ${checked ? 'line-through text-emerald-800' : 'text-slate-700'}">${escapeHtml(t.title)}</span>
+      </label>
+    `;
+  }).join('');
+}
+
+function updateProgressUI() {
+  const total = BASE_DATA.topics.length || 1;
+  const done = BASE_DATA.topics.filter(t => state.checkedTopics[t.id]).length;
+  const pct = Math.round((done / total) * 100);
+  document.getElementById('progress-percent').textContent = pct + '%';
+  document.getElementById('progress-count').textContent = `${done}/${BASE_DATA.topics.length} temas`;
+  document.getElementById('progress-bar').style.width = pct + '%';
+}
+
+function renderCustomNotes() {
+  const sec = document.getElementById('custom-notes-section');
+  const list = document.getElementById('custom-notes-list');
+  if (!state.customNotes || state.customNotes.length === 0) {
+    sec.classList.add('hidden');
+    return;
+  }
+  sec.classList.remove('hidden');
+  list.innerHTML = state.customNotes.map((n, idx) => `
+    <div class="bg-slate-50 border border-slate-200 rounded-xl p-3 flex items-start justify-between gap-2">
+      <div class="space-y-0.5">
+        <div class="font-extrabold text-xs text-slate-900">${escapeHtml(n.title)}</div>
+        <p class="text-xs text-slate-600 whitespace-pre-line">${escapeHtml(n.body)}</p>
+      </div>
+      <button onclick="deleteCustomNote(${idx})" class="text-xs text-rose-500 font-bold px-2 py-1">✕</button>
+    </div>
+  `).join('');
+}
+
+function deleteCustomNote(idx) {
+  state.customNotes.splice(idx, 1);
+  saveState();
+  renderCustomNotes();
+  showToast('Nota eliminada');
+}
+
+// ============================================================
+// RENDERIZADO: GOOGLE CLASSROOM
+// ============================================================
+let currentClassroomFilter = 'all';
+
+function setClassroomFilter(filter) {
+  currentClassroomFilter = filter;
+  document.querySelectorAll('.crfilter-btn').forEach(btn => {
+    const active = btn.dataset.crfilter === filter;
+    btn.className = active
+      ? 'crfilter-btn shrink-0 px-3 py-1.5 rounded-xl text-xs font-bold bg-emerald-600 text-white'
+      : 'crfilter-btn shrink-0 px-3 py-1.5 rounded-xl text-xs font-bold bg-slate-100 text-slate-700';
+  });
+  renderClassroom();
+}
+
+function toggleClassroomItemDone(id) {
+  if (!state.checkedClassroom) state.checkedClassroom = {};
+  state.checkedClassroom[id] = !state.checkedClassroom[id];
+  saveState();
+  renderClassroom();
+}
+
+function getClassroomTypeMeta(type) {
+  if (type === 'assignment') return { label: '📝 Tarea', cls: 'bg-amber-100 text-amber-800' };
+  if (type === 'material') return { label: '📎 Material', cls: 'bg-indigo-100 text-indigo-800' };
+  return { label: '📢 Anuncio', cls: 'bg-sky-100 text-sky-800' };
+}
+
+function getMaterialIcon(kind) {
+  if (kind === 'youtube') return '▶️';
+  if (kind === 'form') return '📋';
+  if (kind === 'link') return '🔗';
+  return '📄';
+}
+
+function renderClassroom() {
+  const items = CLASSROOM_DATA.items || [];
+  const cards = CLASSROOM_DATA.generatedFlashcards || [];
+  const quiz = CLASSROOM_DATA.generatedQuiz || [];
+
+  const titleEl = document.getElementById('classroom-course-title');
+  const syncEl = document.getElementById('classroom-sync-time');
+  if (titleEl) titleEl.textContent = '📚 ' + (CLASSROOM_DATA.courseName || 'Mi Google Classroom');
+  if (syncEl) {
+    syncEl.textContent = CLASSROOM_DATA.lastSync
+      ? `Última sincronización: ${formatDateEs(CLASSROOM_DATA.lastSync)}`
+      : 'Aún no sincronizado — sigue la guía en README.md para activar Google Apps Script.';
+  }
+
+  document.getElementById('stat-cr-items').textContent = items.length;
+  document.getElementById('stat-cr-cards').textContent = cards.length;
+  document.getElementById('stat-cr-quiz').textContent = quiz.length;
+
+  const query = (document.getElementById('classroom-search')?.value || '').toLowerCase().trim();
+  const filtered = items.filter(it => {
+    const matchType = currentClassroomFilter === 'all' || it.type === currentClassroomFilter;
+    if (!matchType) return false;
+    if (!query) return true;
+    const hay = [
+      it.title,
+      it.description,
+      it.aiSummary?.topic,
+      it.aiSummary?.summaryEs
+    ].filter(Boolean).join(' ').toLowerCase();
+    return hay.includes(query);
+  });
+
+  const list = document.getElementById('classroom-list');
+  if (!list) return;
+
+  if (!filtered.length) {
+    list.innerHTML = `
+      <div class="bg-white rounded-2xl border border-slate-200 p-6 text-center space-y-2">
+        <div class="text-3xl">📭</div>
+        <p class="text-sm font-bold text-slate-700">No hay publicaciones que coincidan con tu filtro.</p>
+      </div>
+    `;
+    return;
+  }
+
+  list.innerHTML = filtered.map(item => {
+    const meta = getClassroomTypeMeta(item.type);
+    const done = !!state.checkedClassroom?.[item.id];
+    const ai = item.aiSummary;
+    const mats = item.materials || [];
+
+    return `
+      <article class="bg-white rounded-2xl border ${done ? 'border-emerald-300 bg-emerald-50/20' : 'border-slate-200'} shadow-sm p-4 space-y-3">
+        <div class="flex items-start justify-between gap-2">
+          <div class="space-y-1 min-w-0">
+            <div class="flex flex-wrap items-center gap-1.5">
+              <span class="px-2 py-0.5 rounded-md text-[10px] font-black ${meta.cls}">${meta.label}</span>
+              ${ai?.level ? `<span class="px-2 py-0.5 rounded-md bg-purple-100 text-purple-800 text-[10px] font-black">${escapeHtml(ai.level)}</span>` : ''}
+              ${item.dueDate ? `<span class="px-2 py-0.5 rounded-md bg-rose-100 text-rose-800 text-[10px] font-bold">⏰ Entrega: ${escapeHtml(formatDateEs(item.dueDate))}</span>` : ''}
+              <span class="text-[10px] text-slate-400 font-semibold">${escapeHtml(formatDateEs(item.createdAt))}</span>
+            </div>
+            <h3 class="font-extrabold text-sm sm:text-base text-slate-900 leading-snug">${escapeHtml(item.title)}</h3>
+          </div>
+          <label class="flex items-center gap-1 text-[11px] font-bold text-slate-500 cursor-pointer shrink-0">
+            <input type="checkbox" ${done ? 'checked' : ''} onchange="toggleClassroomItemDone('${escapeAttr(item.id)}')" class="w-4 h-4 accent-emerald-600 rounded" />
+            <span class="hidden sm:inline">Visto</span>
+          </label>
+        </div>
+
+        ${item.description ? `<p class="text-xs text-slate-600 whitespace-pre-line leading-relaxed">${escapeHtml(item.description)}</p>` : ''}
+
+        ${mats.length ? `
+          <div class="flex flex-wrap gap-1.5">
+            ${mats.map(m => `
+              <a href="${escapeAttr(m.url)}" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-xl bg-slate-100 hover:bg-indigo-50 border border-slate-200 text-[11px] font-bold text-slate-700 hover:text-indigo-700 transition">
+                <span>${getMaterialIcon(m.kind)}</span>
+                <span class="truncate max-w-[220px]">${escapeHtml(m.title)}</span>
+              </a>
+            `).join('')}
+          </div>
+        ` : ''}
+
+        ${ai ? `
+          <div class="bg-gradient-to-br from-indigo-50/80 to-purple-50/70 border border-indigo-100 rounded-xl p-3 space-y-2 text-xs">
+            <div class="flex items-center justify-between gap-2">
+              <span class="font-extrabold text-indigo-800">🤖 Guía de Estudio IA ${ai.topic ? '• ' + escapeHtml(ai.topic) : ''}</span>
+            </div>
+            ${ai.summaryEs ? `<p class="text-slate-700 leading-relaxed">${escapeHtml(ai.summaryEs)}</p>` : ''}
+            ${Array.isArray(ai.keyPoints) && ai.keyPoints.length ? `
+              <ul class="list-disc list-inside space-y-1 text-slate-700">
+                ${ai.keyPoints.map(kp => `<li>${escapeHtml(kp)}</li>`).join('')}
+              </ul>
+            ` : ''}
+            ${ai.practiceSentenceEn ? `
+              <button onclick="speak('${escapeAttr(ai.practiceSentenceEn)}')" class="w-full text-left bg-white hover:bg-indigo-50 px-3 py-2 rounded-lg border border-indigo-200 text-xs font-semibold text-indigo-900 flex items-center justify-between gap-2 active:scale-[0.99] transition">
+                <span>🗣️ "${escapeHtml(ai.practiceSentenceEn)}"</span>
+                <span class="shrink-0">🔊</span>
+              </button>
+            ` : ''}
+          </div>
+        ` : ''}
+
+        ${item.alternateLink ? `
+          <div class="flex justify-end">
+            <a href="${escapeAttr(item.alternateLink)}" target="_blank" rel="noopener noreferrer" class="text-[11px] font-bold text-emerald-700 hover:underline">
+              Abrir en Google Classroom ↗
+            </a>
+          </div>
+        ` : ''}
+      </article>
+    `;
+  }).join('');
+}
+
+// ============================================================
+// RENDERIZADO: B1 & B2
+// ============================================================
+function renderPronounsTable() {
+  const el = document.getElementById('pronouns-table-body');
+  if (!el) return;
+  el.innerHTML = BASE_DATA.pronouns.map(p => `
+    <tr onclick="speak('${escapeAttr(p.ex)}')" class="hover:bg-indigo-50 cursor-pointer">
+      <td class="p-2 font-black text-indigo-700">${escapeHtml(p.sub)}</td>
+      <td class="p-2 font-semibold">${escapeHtml(p.pos)}</td>
+      <td class="p-2 font-semibold">${escapeHtml(p.obj)}</td>
+      <td class="p-2 font-semibold text-purple-700">${escapeHtml(p.ref)}</td>
+      <td class="p-2 text-center">🔊</td>
+    </tr>
+  `).join('');
+}
+
+function updateAppSteps() {
+  const sel = document.getElementById('app-select');
+  const box = document.getElementById('app-steps-box');
+  if (!sel || !box) return;
+  const app = sel.value;
+  const fullText = `First, unlock the screen of your cell phone and go to the app store. Next, look for ${app} and type its name in the search bar. Then, tap the Install button and wait for it to download. Finally, open ${app}, log in with your account, and catch up on new posts.`;
+  box.innerHTML = `
+    <div class="flex items-center justify-between gap-2">
+      <strong class="text-indigo-800">Pasos para instalar ${escapeHtml(app)}:</strong>
+      <button onclick="speak('${escapeAttr(fullText)}')" class="bg-indigo-600 text-white px-3 py-1.5 rounded-lg font-bold active:scale-95">🔊 Escuchar todo</button>
+    </div>
+    <ol class="list-decimal list-inside space-y-1.5 text-slate-700">
+      <li><strong>First,</strong> unlock the screen and go to the Play Store / App Store. <span class="text-slate-400">(Primero, desbloquea la pantalla y ve a la tienda.)</span></li>
+      <li><strong>Next,</strong> look for <strong>${escapeHtml(app)}</strong> and type its name. <span class="text-slate-400">(Luego, busca ${escapeHtml(app)} y escribe su nombre.)</span></li>
+      <li><strong>Then,</strong> tap "Install" and download it. <span class="text-slate-400">(Después, toca "Instalar" y descárgala.)</span></li>
+      <li><strong>Finally,</strong> open the app, log in, and catch up on new posts. <span class="text-slate-400">(Finalmente, ábrela, inicia sesión y ponte al día.)</span></li>
+    </ol>
+  `;
+}
+
+function renderPrepositions() {
+  const el = document.getElementById('prepositions-grid');
+  if (!el) return;
+  el.innerHTML = BASE_DATA.prepositions.map(p => `
+    <div class="bg-slate-50 rounded-xl border border-slate-200 p-3 space-y-2">
+      <div class="flex items-center gap-3">
+        <svg viewBox="0 0 80 64" class="w-16 h-14 bg-white rounded-lg border border-slate-200 shrink-0">${p.svg}</svg>
+        <div>
+          <div class="font-black text-indigo-700 text-xs">${escapeHtml(p.name)}</div>
+          <div class="text-[11px] font-semibold text-slate-600">${escapeHtml(p.es)}</div>
+        </div>
+      </div>
+      <div class="space-y-1">
+        ${p.examples.map(ex => `
+          <button onclick="speak('${escapeAttr(ex)}')" class="w-full text-left bg-white hover:bg-indigo-50 px-2.5 py-1.5 rounded-lg border border-slate-200 text-[11px] text-slate-700 flex justify-between items-center gap-2">
+            <span>"${escapeHtml(ex)}"</span><span class="shrink-0">🔊</span>
+          </button>
+        `).join('')}
+      </div>
+    </div>
+  `).join('');
+}
+
+function renderExtraIdioms() {
+  const el = document.getElementById('extra-idioms-grid');
+  if (!el) return;
+  el.innerHTML = BASE_DATA.extraIdioms.map(i => `
+    <div class="bg-slate-50 p-3 rounded-xl border border-slate-200 space-y-1">
+      <div class="flex items-center justify-between">
+        <strong class="text-indigo-700 text-xs">${escapeHtml(i.idiom)}</strong>
+        <button onclick="speak('${escapeAttr(i.ex)}')" class="text-indigo-600">🔊</button>
+      </div>
+      <p class="text-[11px] font-semibold text-slate-700">${escapeHtml(i.es)}</p>
+      <p class="text-[11px] italic text-slate-500">"${escapeHtml(i.ex)}"</p>
+    </div>
+  `).join('');
+}
+
+function renderRoutineVerbsAndSongVocab() {
+  const verbsEl = document.getElementById('routine-verbs-grid');
+  if (verbsEl) {
+    verbsEl.innerHTML = BASE_DATA.routineVerbs.map(v => `
+      <button onclick="speak('${escapeAttr(v.en)}')" class="min-h-[48px] text-left bg-slate-50 hover:bg-indigo-50 px-3 py-2 rounded-xl border border-slate-200 flex items-center justify-between gap-2 active:scale-95 transition">
+        <div>
+          <div class="font-extrabold text-indigo-700">${escapeHtml(v.en)}</div>
+          <div class="text-[11px] text-slate-500">${escapeHtml(v.es)}</div>
+        </div>
+        <span class="shrink-0">🔊</span>
+      </button>
+    `).join('');
+  }
+  const songEl = document.getElementById('song-vocab-grid');
+  if (songEl) {
+    songEl.innerHTML = BASE_DATA.songVocab.map(s => `
+      <div class="bg-slate-50 p-3 rounded-xl border border-slate-200 space-y-1.5">
+        <div class="flex items-center justify-between">
+          <strong class="text-purple-700 text-xs sm:text-sm">${escapeHtml(s.word)}</strong>
+          <span class="text-[11px] font-bold text-slate-500">${escapeHtml(s.es)}</span>
+        </div>
+        <button onclick="speak('${escapeAttr(s.word + '. ' + s.ex)}')" class="w-full min-h-[40px] text-left bg-white px-2.5 py-1.5 rounded-lg border border-slate-200 text-[11px] text-slate-700 flex items-center justify-between gap-2">
+          <span class="italic">"${escapeHtml(s.ex)}"</span><span class="shrink-0">🔊</span>
+        </button>
+      </div>
+    `).join('');
+  }
+}
+
+// ============================================================
+// QUESTION BANK + TAREA 45 SEGUNDOS
+// ============================================================
+let keywordsMode = false;
+
+function renderHomeworkScript() {
+  document.getElementById('homework-script-text').textContent = keywordsMode
+    ? BASE_DATA.homework.keywordsScript
+    : BASE_DATA.homework.fullScript;
+  document.getElementById('kw-mode-btn').textContent = keywordsMode ? '📄 Ver guion completo' : '🔑 Solo palabras clave';
+}
+function toggleKeywordsMode() {
+  keywordsMode = !keywordsMode;
+  renderHomeworkScript();
+}
+function speakHomeworkScript() {
+  speak(BASE_DATA.homework.fullScript);
+}
+
+function renderHomeworkAudios() {
+  const el = document.getElementById('homework-audios');
+  if (!el) return;
+  if (!Array.isArray(state.homeworkAudios) || state.homeworkAudios.length !== 5) {
+    state.homeworkAudios = [false, false, false, false, false];
+  }
+  el.innerHTML = state.homeworkAudios.map((done, i) => `
+    <button onclick="toggleHomeworkAudio(${i})" class="min-h-[42px] rounded-xl font-extrabold text-xs border transition active:scale-95 ${done ? 'bg-emerald-500 text-slate-950 border-emerald-400' : 'bg-white/10 text-white border-white/20'}">
+      ${done ? '✓' : '🎙️'} #${i + 1}
+    </button>
+  `).join('');
+}
+function toggleHomeworkAudio(idx) {
+  state.homeworkAudios[idx] = !state.homeworkAudios[idx];
+  saveState();
+  renderHomeworkAudios();
+}
+
+// Cronómetro
+let timerSeconds = 0;
+let timerInterval = null;
+function updateTimerDisplay() {
+  const m = String(Math.floor(timerSeconds / 60)).padStart(2, '0');
+  const s = String(timerSeconds % 60).padStart(2, '0');
+  const disp = document.getElementById('timer-display');
+  const status = document.getElementById('timer-status');
+  disp.textContent = `${m}:${s}`;
+  if (timerSeconds >= 45) {
+    disp.classList.remove('text-white');
+    disp.classList.add('text-emerald-400');
+    status.textContent = '🎉 ¡Meta de 45s alcanzada! Sigue cerrando tu idea.';
+  } else {
+    disp.classList.add('text-white');
+    disp.classList.remove('text-emerald-400');
+    status.textContent = `Faltan ${45 - timerSeconds}s para la meta de 45s`;
+  }
+}
+function toggleTimer() {
+  const btn = document.getElementById('timer-btn');
+  if (timerInterval) {
+    clearInterval(timerInterval);
+    timerInterval = null;
+    btn.textContent = '▶ Continuar';
+    btn.className = 'flex-1 sm:flex-none min-h-[44px] px-4 py-2 rounded-xl bg-emerald-500 hover:bg-emerald-400 text-slate-950 font-black text-xs active:scale-95 transition';
+  } else {
+    btn.textContent = '⏸ Pausar';
+    btn.className = 'flex-1 sm:flex-none min-h-[44px] px-4 py-2 rounded-xl bg-amber-400 hover:bg-amber-300 text-slate-950 font-black text-xs active:scale-95 transition';
+    timerInterval = setInterval(() => {
+      timerSeconds++;
+      updateTimerDisplay();
+      if (timerSeconds === 45 && navigator.vibrate) navigator.vibrate([120, 60, 120]);
+    }, 1000);
+  }
+}
+function resetTimer() {
+  clearInterval(timerInterval);
+  timerInterval = null;
+  timerSeconds = 0;
+  document.getElementById('timer-btn').textContent = '▶ Iniciar';
+  document.getElementById('timer-btn').className = 'flex-1 sm:flex-none min-h-[44px] px-4 py-2 rounded-xl bg-emerald-500 hover:bg-emerald-400 text-slate-950 font-black text-xs active:scale-95 transition';
+  updateTimerDisplay();
+}
+
+function getAllQuestions() {
+  const base = (BASE_DATA.questionBank || []).map(q => ({ ...q, id: String(q.num), fromClassroom: false }));
+  const cr = (CLASSROOM_DATA.generatedQuestions || []).map((q, idx) => ({
+    ...q,
+    num: base.length + idx + 1,
+    id: `cr-${q.sourceId || idx}-${idx}`,
+    fromClassroom: true
+  }));
+  return [...cr, ...base];
+}
+
+function renderQuestionBank() {
+  const list = document.getElementById('qbank-list');
+  if (!list) return;
+  const all = getAllQuestions();
+  const query = (document.getElementById('qbank-search')?.value || '').toLowerCase().trim();
+  const filtered = all.filter(item =>
+    !query ||
+    item.q.toLowerCase().includes(query) ||
+    (item.qEs || '').toLowerCase().includes(query) ||
+    (item.tense || '').toLowerCase().includes(query) ||
+    (item.fromClassroom && 'classroom'.includes(query))
+  );
+
+  const heading = document.getElementById('qbank-heading');
+  if (heading) heading.textContent = `💬 Question Bank (${all.length} Preguntas)`;
+
+  const practicedCount = all.filter(q => state.practicedQuestions[q.id] || state.practicedQuestions[q.num]).length;
+  document.getElementById('qbank-progress-badge').textContent = `${practicedCount}/${all.length}`;
+
+  list.innerHTML = filtered.map(item => {
+    const key = item.id;
+    const done = !!(state.practicedQuestions[key] || (!item.fromClassroom && state.practicedQuestions[item.num]));
+    const myAns = state.userAnswers?.[key] ?? (!item.fromClassroom ? (state.userAnswers?.[item.num] || '') : '');
+    const safeKey = key.replace(/[^a-zA-Z0-9_-]/g, '_');
+
+    return `
+      <div class="bg-white rounded-2xl border ${done ? 'border-emerald-300 bg-emerald-50/20' : 'border-slate-200'} shadow-sm p-4 space-y-3">
+        <div class="flex items-start justify-between gap-2">
+          <div class="space-y-1">
+            <div class="flex flex-wrap items-center gap-1.5">
+              <span class="px-2 py-0.5 rounded-md ${item.fromClassroom ? 'bg-emerald-600' : 'bg-indigo-600'} text-white text-[10px] font-black">${item.fromClassroom ? '📚 Classroom' : '#' + item.num}</span>
+              <span class="px-2 py-0.5 rounded-md bg-purple-100 text-purple-800 text-[10px] font-bold">${escapeHtml(item.tense)}</span>
+            </div>
+            <h4 class="font-extrabold text-sm text-slate-900 leading-snug">${escapeHtml(item.q)}</h4>
+            <p class="text-xs text-slate-500 font-medium">🇪🇸 ${escapeHtml(item.qEs)}</p>
+          </div>
+          <button onclick="speak('${escapeAttr(item.q)}')" class="w-10 h-10 rounded-xl bg-indigo-50 text-indigo-700 flex items-center justify-center shrink-0 active:scale-95" title="Escuchar pregunta">🔊</button>
+        </div>
+
+        <div class="bg-amber-50/80 border border-amber-200 rounded-xl p-2.5 space-y-1.5">
+          <div class="text-[11px] font-extrabold text-amber-800">🧩 Fórmula para armar tu respuesta:</div>
+          <p class="text-xs text-slate-700 font-medium">${escapeHtml(item.formula)}</p>
+          <div class="flex flex-wrap gap-1 pt-0.5">
+            ${(item.keywords || []).map(kw => `
+              <button onclick="speak('${escapeAttr(kw)}')" class="px-2 py-0.5 rounded-md bg-white border border-amber-200 text-[10px] font-bold text-slate-700 hover:bg-amber-100">
+                ${escapeHtml(kw)} 🔊
+              </button>
+            `).join('')}
+          </div>
+        </div>
+
+        <div class="flex flex-wrap items-center justify-between gap-2">
+          <div class="flex flex-wrap gap-2">
+            <button onclick="togglePanel('ans-${safeKey}')" class="min-h-[38px] px-3 py-1.5 rounded-xl bg-indigo-50 text-indigo-700 font-bold text-xs border border-indigo-100">
+              👁️ Respuesta modelo
+            </button>
+            <button onclick="togglePanel('mine-${safeKey}')" class="min-h-[38px] px-3 py-1.5 rounded-xl bg-slate-100 text-slate-700 font-bold text-xs border border-slate-200">
+              ✍️ Mi respuesta ${myAns ? '✓' : ''}
+            </button>
+          </div>
+          <label class="flex items-center gap-1.5 text-xs font-bold text-slate-600 cursor-pointer min-h-[38px]">
+            <input type="checkbox" ${done ? 'checked' : ''} onchange="togglePracticedQuestion('${escapeAttr(key)}')" class="w-4 h-4 accent-emerald-600" />
+            <span>Practicada</span>
+          </label>
+        </div>
+
+        <div id="ans-${safeKey}" class="hidden bg-slate-50 border border-slate-200 rounded-xl p-3 space-y-2 text-xs">
+          <div class="flex items-center justify-between">
+            <span class="font-extrabold text-indigo-700">🇺🇸 Modelo en Inglés</span>
+            <button onclick="speak('${escapeAttr(item.ansEn)}')" class="px-2.5 py-1 rounded-lg bg-indigo-600 text-white font-bold text-[11px]">🔊 Escuchar</button>
+          </div>
+          <p class="text-slate-800 leading-relaxed font-medium">"${escapeHtml(item.ansEn)}"</p>
+          <div class="bg-white border border-slate-200 rounded-lg p-2.5 text-slate-600">
+            <strong class="text-slate-800">🇪🇸 Español:</strong> ${escapeHtml(item.ansEs)}
+          </div>
+          ${item.tip ? `<div class="text-[11px] text-emerald-700 font-semibold">💡 <strong>Tip:</strong> ${escapeHtml(item.tip)}</div>` : ''}
+        </div>
+
+        <div id="mine-${safeKey}" class="hidden bg-indigo-50/50 border border-indigo-200 rounded-xl p-3 space-y-2 text-xs">
+          <div class="font-extrabold text-indigo-800">✍️ Escribe tu propia respuesta en inglés (se guarda sola):</div>
+          <textarea oninput="saveUserAnswer('${escapeAttr(key)}', this.value)" rows="3" placeholder="Usa la fórmula de arriba para escribir tu propia respuesta..." class="w-full p-2.5 rounded-xl border border-indigo-200 bg-white text-xs focus:outline-none focus:ring-2 focus:ring-indigo-500">${escapeHtml(myAns)}</textarea>
+          <div class="flex justify-end">
+            <button onclick="speakUserAnswer('${escapeAttr(key)}')" class="min-h-[38px] px-3 py-1.5 rounded-xl bg-indigo-600 text-white font-bold text-xs">
+              🔊 Escuchar mi respuesta
+            </button>
+          </div>
+        </div>
+      </div>
+    `;
+  }).join('');
+}
+
+function togglePanel(id) {
+  const el = document.getElementById(id);
+  if (el) el.classList.toggle('hidden');
+}
+
+function togglePracticedQuestion(key) {
+  state.practicedQuestions[key] = !state.practicedQuestions[key];
+  saveState();
+  renderQuestionBank();
+}
+
+function saveUserAnswer(key, val) {
+  if (!state.userAnswers) state.userAnswers = {};
+  state.userAnswers[key] = val;
+  saveState();
+}
+
+function speakUserAnswer(key) {
+  const val = (state.userAnswers?.[key] || '').trim();
+  if (!val) {
+    showToast('Escribe primero tu respuesta en inglés para escucharla.');
+    return;
+  }
+  speak(val);
+}
+
+// ============================================================
+// FLASHCARDS (BASE + CLASSROOM IA + PERSONALIZADAS)
+// ============================================================
+let currentVocabCat = 'Todas';
+let currentCardIndex = 0;
+let isFlipped = false;
+
+function getAllFlashcards() {
+  return [
+    ...(CLASSROOM_DATA.generatedFlashcards || []),
+    ...(BASE_DATA.baseFlashcards || []),
+    ...(state.customFlashcards || [])
+  ];
+}
+
+function getFilteredFlashcards() {
+  const all = getAllFlashcards();
+  return currentVocabCat === 'Todas' ? all : all.filter(c => c.cat === currentVocabCat);
+}
+
+function renderVocabCategories() {
+  const all = getAllFlashcards();
+  const cats = ['Todas', ...new Set(all.map(c => c.cat))];
+  const el = document.getElementById('vocab-categories');
+  if (!el) return;
+  el.innerHTML = cats.map(c => `
+    <button onclick="selectVocabCat('${escapeAttr(c)}')" class="shrink-0 min-h-[38px] px-3.5 py-1.5 rounded-xl text-xs font-bold transition ${currentVocabCat === c ? 'bg-indigo-600 text-white shadow-sm' : 'bg-white border border-slate-200 text-slate-600'}">
+      ${escapeHtml(c)}
+    </button>
+  `).join('');
+}
+
+function selectVocabCat(cat) {
+  currentVocabCat = cat;
+  currentCardIndex = 0;
+  isFlipped = false;
+  document.getElementById('flashcard-inner').classList.remove('rotate-y-180');
+  renderVocabCategories();
+  renderVocabContent();
+}
+
+function renderVocabContent() {
+  const cards = getFilteredFlashcards();
+  if (!cards.length) return;
+  if (currentCardIndex >= cards.length) currentCardIndex = 0;
+  const card = cards[currentCardIndex];
+  document.getElementById('fc-cat').textContent = card.cat;
+  document.getElementById('fc-en').textContent = card.en;
+  document.getElementById('fc-pron').textContent = card.pron || '';
+  document.getElementById('fc-es').textContent = card.es;
+  document.getElementById('fc-ex').textContent = card.ex ? `"${card.ex}"` : '';
+  document.getElementById('fc-counter').textContent = `${currentCardIndex + 1} / ${cards.length}`;
+}
+
+function flipCard() {
+  isFlipped = !isFlipped;
+  document.getElementById('flashcard-inner').classList.toggle('rotate-y-180', isFlipped);
+}
+function nextCard() {
+  const cards = getFilteredFlashcards();
+  if (!cards.length) return;
+  currentCardIndex = (currentCardIndex + 1) % cards.length;
+  isFlipped = false;
+  document.getElementById('flashcard-inner').classList.remove('rotate-y-180');
+  renderVocabContent();
+}
+function prevCard() {
+  const cards = getFilteredFlashcards();
+  if (!cards.length) return;
+  currentCardIndex = (currentCardIndex - 1 + cards.length) % cards.length;
+  isFlipped = false;
+  document.getElementById('flashcard-inner').classList.remove('rotate-y-180');
+  renderVocabContent();
+}
+function speakCurrentCard() {
+  const card = getFilteredFlashcards()[currentCardIndex];
+  if (card) speak(card.en);
+}
+function speakCurrentCardExample() {
+  const card = getFilteredFlashcards()[currentCardIndex];
+  if (card && card.ex) speak(card.ex);
+}
+
+// ============================================================
+// QUIZ INTERACTIVO (BASE + CLASSROOM IA)
+// ============================================================
+let currentQuizFilter = 'all';
+let quizList = [];
+let quizIdx = 0;
+let quizScore = 0;
+let quizAnswered = false;
+
+function getAllQuizQuestions() {
+  return [
+    ...(CLASSROOM_DATA.generatedQuiz || []),
+    ...(BASE_DATA.quizBank || [])
+  ];
+}
+
+function startQuiz(filter) {
+  currentQuizFilter = filter;
+  const all = getAllQuizQuestions();
+  const crBtn = document.getElementById('qfilter-classroom-btn');
+  if (crBtn) {
+    const crCount = (CLASSROOM_DATA.generatedQuiz || []).length;
+    crBtn.classList.toggle('hidden', crCount === 0);
+    if (crCount > 0) crBtn.textContent = `📚 Classroom (${crCount})`;
+  }
+
+  quizList = filter === 'all' ? [...all] : all.filter(q => q.level === filter);
+  if (!quizList.length) quizList = [...all];
+  quizIdx = 0;
+  quizScore = 0;
+
+  document.querySelectorAll('.qfilter-btn').forEach(btn => {
+    const active = btn.dataset.qfilter === filter;
+    btn.className = active
+      ? 'qfilter-btn px-3 py-1.5 rounded-xl text-xs font-bold bg-indigo-600 text-white'
+      : 'qfilter-btn px-3 py-1.5 rounded-xl text-xs font-bold bg-white border border-slate-200 text-slate-700';
+  });
+
+  document.getElementById('quiz-result').classList.add('hidden');
+  document.getElementById('quiz-card').classList.remove('hidden');
+  renderQuizQuestion();
+}
+
+function renderQuizQuestion() {
+  if (!quizList.length) return;
+  quizAnswered = false;
+  const item = quizList[quizIdx];
+  document.getElementById('quiz-progress-label').textContent = `Pregunta ${quizIdx + 1} de ${quizList.length}`;
+  document.getElementById('quiz-level-badge').textContent = item.level;
+  document.getElementById('quiz-score-live').textContent = `Aciertos: ${quizScore}`;
+  document.getElementById('quiz-question').textContent = item.q;
+  document.getElementById('quiz-feedback').classList.add('hidden');
+  document.getElementById('quiz-next-btn').classList.add('hidden');
+
+  document.getElementById('quiz-options').innerHTML = item.opts.map((opt, idx) => `
+    <button onclick="selectQuizOption(${idx})" id="qopt-${idx}" class="w-full min-h-[48px] text-left px-4 py-3 rounded-xl border border-slate-200 bg-slate-50 hover:bg-indigo-50 text-xs sm:text-sm font-semibold text-slate-800 transition">
+      ${escapeHtml(opt)}
+    </button>
+  `).join('');
+}
+
+function selectQuizOption(idx) {
+  if (quizAnswered) return;
+  quizAnswered = true;
+  const item = quizList[quizIdx];
+  const correct = idx === item.ans;
+  if (correct) quizScore++;
+
+  item.opts.forEach((_, i) => {
+    const btn = document.getElementById('qopt-' + i);
+    btn.disabled = true;
+    if (i === item.ans) {
+      btn.className = 'w-full min-h-[48px] text-left px-4 py-3 rounded-xl border-2 border-emerald-500 bg-emerald-50 text-xs sm:text-sm font-bold text-emerald-900';
+    } else if (i === idx && !correct) {
+      btn.className = 'w-full min-h-[48px] text-left px-4 py-3 rounded-xl border-2 border-rose-400 bg-rose-50 text-xs sm:text-sm font-bold text-rose-900';
+    }
+  });
+
+  const fb = document.getElementById('quiz-feedback');
+  fb.className = correct
+    ? 'rounded-xl p-3.5 text-xs bg-emerald-50 border border-emerald-200 text-emerald-900'
+    : 'rounded-xl p-3.5 text-xs bg-rose-50 border border-rose-200 text-rose-900';
+  fb.innerHTML = `<strong>${correct ? '✅ ¡Correcto!' : '❌ Casi...'}</strong> ${escapeHtml(item.exp)}`;
+  fb.classList.remove('hidden');
+
+  document.getElementById('quiz-score-live').textContent = `Aciertos: ${quizScore}`;
+  document.getElementById('quiz-next-btn').classList.remove('hidden');
+}
+
+function nextQuizQuestion() {
+  quizIdx++;
+  if (quizIdx >= quizList.length) {
+    document.getElementById('quiz-card').classList.add('hidden');
+    document.getElementById('quiz-result').classList.remove('hidden');
+    const pct = Math.round((quizScore / quizList.length) * 100);
+    document.getElementById('result-score').textContent = `${quizScore} / ${quizList.length} (${pct}%)`;
+    document.getElementById('result-emoji').textContent = pct >= 85 ? '🏆' : pct >= 60 ? '👍' : '📚';
+    document.getElementById('result-msg').textContent = pct >= 85
+      ? '¡Excelente dominio de Inglés B1 & B2 Prácticas!'
+      : '¡Buen avance! Repasa las explicaciones e inténtalo de nuevo.';
+  } else {
+    renderQuizQuestion();
+  }
+}
+
+// ============================================================
+// MODAL: AGREGAR FLASHCARDS, NOTAS Y RESPALDO JSON
+// ============================================================
+function openModal() { document.getElementById('add-modal').classList.remove('hidden'); }
+function closeModal() { document.getElementById('add-modal').classList.add('hidden'); }
+function toggleImportBox() { document.getElementById('import-box').classList.toggle('hidden'); }
+
+function saveCustomFlashcard() {
+  const en = document.getElementById('new-fc-en').value.trim();
+  const es = document.getElementById('new-fc-es').value.trim();
+  const ex = document.getElementById('new-fc-ex').value.trim();
+  if (!en || !es) { showToast('Completa la palabra en inglés y su significado.'); return; }
+  state.customFlashcards.push({ cat: 'Mis Cards', en, es, pron: '', ex: ex || en });
+  saveState();
+  document.getElementById('new-fc-en').value = '';
+  document.getElementById('new-fc-es').value = '';
+  document.getElementById('new-fc-ex').value = '';
+  renderVocabCategories();
+  renderVocabContent();
+  closeModal();
+  showToast('🃏 Flashcard guardada en "Mis Cards"');
+}
+
+function saveCustomNote() {
+  const title = document.getElementById('new-note-title').value.trim();
+  const body = document.getElementById('new-note-body').value.trim();
+  if (!title || !body) { showToast('Escribe un título y el contenido de la nota.'); return; }
+  state.customNotes.unshift({ title, body });
+  saveState();
+  document.getElementById('new-note-title').value = '';
+  document.getElementById('new-note-body').value = '';
+  renderCustomNotes();
+  closeModal();
+  showToast('📝 Nota guardada en Inicio');
+}
+
+function exportData() {
+  const text = JSON.stringify(state);
+  if (navigator.clipboard && navigator.clipboard.writeText) {
+    navigator.clipboard.writeText(text)
+      .then(() => showToast('📋 Respaldo JSON copiado al portapapeles'))
+      .catch(() => fallbackCopy(text));
+  } else {
+    fallbackCopy(text);
+  }
+}
+
+function fallbackCopy(text) {
+  const ta = document.createElement('textarea');
+  ta.value = text;
+  document.body.appendChild(ta);
+  ta.select();
+  try {
+    document.execCommand('copy');
+    showToast('📋 Respaldo JSON copiado al portapapeles');
+  } catch (e) {
+    showToast('No se pudo copiar automáticamente.');
+  }
+  document.body.removeChild(ta);
+}
+
+function importData() {
+  const raw = document.getElementById('import-json-input').value.trim();
+  try {
+    const parsed = JSON.parse(raw);
+    state = { ...state, ...parsed };
+    saveState();
+    renderAllDynamic();
+    closeModal();
+    showToast('✅ Datos importados correctamente');
+  } catch (e) {
+    showToast('❌ JSON inválido. Revisa el texto pegado.');
+  }
+}
+
+// ============================================================
+// ARRANQUE INICIAL
+// ============================================================
+function renderAllDynamic() {
+  renderHomeSummary();
+  renderConnectors();
+  renderChecklists();
+  updateProgressUI();
+  renderCustomNotes();
+  renderClassroom();
+  renderPronounsTable();
+  updateAppSteps();
+  renderPrepositions();
+  renderExtraIdioms();
+  renderRoutineVerbsAndSongVocab();
+  renderHomeworkScript();
+  renderHomeworkAudios();
+  updateTimerDisplay();
+  renderQuestionBank();
+  renderVocabCategories();
+  renderVocabContent();
+  startQuiz(currentQuizFilter);
+}
+
+async function initAll() {
+  await loadAllData();
+  renderAllDynamic();
+  switchTab('home');
+}
+
+window.addEventListener('DOMContentLoaded', initAll);
