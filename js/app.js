@@ -767,15 +767,18 @@ function renderQuestionBank() {
     return `
       <div class="bg-white rounded-2xl border ${done ? 'border-emerald-300 bg-emerald-50/20' : 'border-slate-200'} shadow-sm p-4 space-y-3">
         <div class="flex items-start justify-between gap-2">
-          <div class="space-y-1">
+          <div class="space-y-1 min-w-0">
             <div class="flex flex-wrap items-center gap-1.5">
               <span class="px-2 py-0.5 rounded-md ${item.fromClassroom ? 'bg-emerald-600' : item.level === 'B1' ? 'bg-blue-600' : 'bg-indigo-600'} text-white text-[10px] font-black">${item.fromClassroom ? '📚 Classroom' : item.level + ' #' + item.num}</span>
               <span class="px-2 py-0.5 rounded-md bg-purple-100 text-purple-800 text-[10px] font-bold">${escapeHtml(item.tense)}</span>
             </div>
             <h4 class="font-extrabold text-sm text-slate-900 leading-snug">${escapeHtml(item.q)}</h4>
-            <p class="text-xs text-slate-500 font-medium">🇪🇸 ${escapeHtml(item.qEs)}</p>
+            <p id="qes-${safeKey}" class="hidden text-xs text-amber-900 bg-amber-50 border border-amber-200 rounded-lg px-2.5 py-1.5 font-semibold">🇪🇸 ${escapeHtml(item.qEs)}</p>
           </div>
-          <button onclick="speak('${escapeAttr(item.q)}')" class="w-10 h-10 rounded-xl bg-indigo-50 text-indigo-700 flex items-center justify-center shrink-0 active:scale-95" title="Escuchar pregunta">🔊</button>
+          <div class="flex items-center gap-1.5 shrink-0">
+            <button onclick="togglePanel('qes-${safeKey}')" class="w-10 h-10 rounded-xl bg-amber-50 hover:bg-amber-100 border border-amber-200 text-amber-800 flex items-center justify-center active:scale-95 transition" title="Ver significado en español" aria-label="Ver significado en español">🇪🇸</button>
+            <button onclick="speak('${escapeAttr(item.q)}')" class="w-10 h-10 rounded-xl bg-indigo-50 hover:bg-indigo-100 border border-indigo-200 text-indigo-700 flex items-center justify-center active:scale-95 transition" title="Escuchar pregunta" aria-label="Escuchar pregunta">🔊</button>
+          </div>
         </div>
 
         <div class="bg-amber-50/80 border border-amber-200 rounded-xl p-2.5 space-y-1.5">
@@ -806,13 +809,16 @@ function renderQuestionBank() {
         </div>
 
         <div id="ans-${safeKey}" class="hidden bg-slate-50 border border-slate-200 rounded-xl p-3 space-y-2 text-xs">
-          <div class="flex items-center justify-between">
+          <div class="flex items-center justify-between gap-2">
             <span class="font-extrabold text-indigo-700">🇺🇸 Modelo en Inglés</span>
-            <button onclick="speak('${escapeAttr(item.ansEn)}')" class="px-2.5 py-1 rounded-lg bg-indigo-600 text-white font-bold text-[11px]">🔊 Escuchar</button>
+            <div class="flex items-center gap-1.5">
+              <button onclick="togglePanel('ans-es-${safeKey}')" class="px-2.5 py-1 rounded-lg bg-amber-100 text-amber-900 font-bold text-[11px] active:scale-95 transition" title="Ver traducción al español">🇪🇸 Traducir</button>
+              <button onclick="speak('${escapeAttr(item.ansEn)}')" class="px-2.5 py-1 rounded-lg bg-indigo-600 text-white font-bold text-[11px] active:scale-95 transition">🔊 Escuchar</button>
+            </div>
           </div>
           <p class="text-slate-800 leading-relaxed font-medium">"${escapeHtml(item.ansEn)}"</p>
-          <div class="bg-white border border-slate-200 rounded-lg p-2.5 text-slate-600">
-            <strong class="text-slate-800">🇪🇸 Español:</strong> ${escapeHtml(item.ansEs)}
+          <div id="ans-es-${safeKey}" class="hidden bg-white border border-amber-200 rounded-lg p-2.5 text-slate-700">
+            <strong class="text-amber-900">🇪🇸 Español:</strong> ${escapeHtml(item.ansEs)}
           </div>
           ${item.tip ? `<div class="text-[11px] text-emerald-700 font-semibold">💡 <strong>Tip:</strong> ${escapeHtml(item.tip)}</div>` : ''}
         </div>
