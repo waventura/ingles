@@ -86,7 +86,10 @@ function sincronizarClassroom() {
     items: [],
     generatedFlashcards: [],
     generatedQuiz: [],
-    generatedQuestions: []
+    generatedQuestions: [],
+    generatedFillBlanks: [],
+    generatedMistakes: [],
+    generatedChallenges: []
   };
 
   const existingById = {};
@@ -105,10 +108,13 @@ function sincronizarClassroom() {
   let aiProcessedCount = 0;
   let hasChanges = existingData.courseId !== cfg.courseId || existingData.courseName !== course.name;
 
-  // Mapas para conservar flashcards/quiz/preguntas por sourceId
+  // Mapas para conservar contenido generado por sourceId
   const flashcardsBySource = groupBySourceId_(existingData.generatedFlashcards || []);
   const quizBySource = groupBySourceId_(existingData.generatedQuiz || []);
   const questionsBySource = groupBySourceId_(existingData.generatedQuestions || []);
+  const fillBlanksBySource = groupBySourceId_(existingData.generatedFillBlanks || []);
+  const mistakesBySource = groupBySourceId_(existingData.generatedMistakes || []);
+  const challengesBySource = groupBySourceId_(existingData.generatedChallenges || []);
 
   const finalItems = rawItems.map(item => {
     const prev = existingById[item.id];
@@ -159,6 +165,36 @@ function sincronizarClassroom() {
             ansEs: sq.ansEs || ''
           })).filter(sq => sq.q && sq.ansEn);
 
+          fillBlanksBySource[item.id] = (aiResult.fillBlanks || []).map(fb => ({
+            sourceId: item.id,
+            level: 'Classroom',
+            topic: fb.topic || (aiResult.aiSummary && aiResult.aiSummary.topic) || item.title,
+            sentence: fb.sentence || '',
+            answer: fb.answer || '',
+            options: Array.isArray(fb.options) ? fb.options.slice(0, 4) : [],
+            hint: fb.hint || '',
+            exp: fb.exp || ''
+          })).filter(fb => fb.sentence && fb.answer && fb.options.length >= 2);
+
+          mistakesBySource[item.id] = ((aiResult.aiSummary && aiResult.aiSummary.commonMistakes) || []).map(m => ({
+            sourceId: item.id,
+            level: 'Classroom',
+            topic: (aiResult.aiSummary && aiResult.aiSummary.topic) || item.title,
+            wrong: m.wrong || '',
+            right: m.right || '',
+            why: m.why || ''
+          })).filter(m => m.wrong && m.right);
+
+          const mc = aiResult.aiSummary && aiResult.aiSummary.miniChallenge;
+          challengesBySource[item.id] = mc && mc.promptEs && mc.answerEn ? [{
+            sourceId: item.id,
+            level: 'Classroom',
+            topic: (aiResult.aiSummary && aiResult.aiSummary.topic) || item.title,
+            promptEs: mc.promptEs,
+            hintEn: mc.hintEn || '',
+            answerEn: mc.answerEn
+          }] : [];
+
           aiProcessedCount++;
           Logger.log(`🤖 Procesado con Gemini: ${item.title}`);
         }
@@ -190,10 +226,16 @@ function sincronizarClassroom() {
   const allFlashcards = [];
   const allQuiz = [];
   const allQuestions = [];
+  const allFillBlanks = [];
+  const allMistakes = [];
+  const allChallenges = [];
   finalItems.forEach(it => {
     if (flashcardsBySource[it.id]) allFlashcards.push(...flashcardsBySource[it.id]);
     if (quizBySource[it.id]) allQuiz.push(...quizBySource[it.id]);
     if (questionsBySource[it.id]) allQuestions.push(...questionsBySource[it.id]);
+    if (fillBlanksBySource[it.id]) allFillBlanks.push(...fillBlanksBySource[it.id]);
+    if (mistakesBySource[it.id]) allMistakes.push(...mistakesBySource[it.id]);
+    if (challengesBySource[it.id]) allChallenges.push(...challengesBySource[it.id]);
   });
 
   const payload = {
@@ -203,7 +245,10 @@ function sincronizarClassroom() {
     items: finalItems,
     generatedFlashcards: allFlashcards,
     generatedQuiz: allQuiz,
-    generatedQuestions: allQuestions
+    generatedQuestions: allQuestions,
+    generatedFillBlanks: allFillBlanks,
+    generatedMistakes: allMistakes,
+    generatedChallenges: allChallenges
   };
 
   // 4. Subir a GitHub (esto dispara automáticamente el deploy en Vercel)
@@ -378,13 +423,26 @@ function extractMaterialsText_(materials) {
 function generateStudyContentWithGemini_(apiKey, item, extraText) {
   const prompt = [
     'Eres un profesor de inglés para estudiantes hispanohablantes de nivel B1/B2.',
-    'Analiza el siguiente contenido publicado en Google Classroom y devuelve EXCLUSIVAMENTE un objeto JSON válido con esta estructura exacta:',
+    'Analiza el siguiente contenido publicado en Google Classroom y genera material completo de estudio Y REFUERZO para que el estudiante domine el tema.',
+    'Devuelve EXCLUSIVAMENTE un objeto JSON válido con esta estructura exacta:',
     '{',
     '  "aiSummary": {',
     '    "level": "B1" o "B2",',
     '    "topic": "Nombre corto del tema (máx 5 palabras)",',
     '    "summaryEs": "Resumen claro y práctico en español de qué trata esta publicación y qué aprender (2-3 oraciones)",',
+    '    "grammarRule": "Explicación clara de la regla o estructura clave en español con fórmula (ej. Afirm: Sujeto + verbo... / Neg: ...). Si es vocabulario, explica cuándo y cómo usarlo.",',
     '    "keyPoints": ["Punto clave 1 en español con ejemplo en inglés", "Punto clave 2", "Punto clave 3"],',
+    '    "commonMistakes": [',
+    '      { "wrong": "Oración incorrecta típica de hispanohablantes", "right": "Oración correcta en inglés", "why": "Explicación breve en español" }',
+    '    ],',
+    '    "examples": [',
+    '      { "en": "Oración de ejemplo natural en inglés", "es": "Traducción clara al español" }',
+    '    ],',
+    '    "miniChallenge": {',
+    '      "promptEs": "Reto activo: Di en inglés: \\"<oración práctica en español>\\"",',
+    '      "hintEn": "Pista corta con palabras clave en inglés",',
+    '      "answerEn": "Respuesta correcta en inglés"',
+    '    },',
     '    "practiceSentenceEn": "Una oración modelo útil en inglés para practicar pronunciación relacionada con el tema"',
     '  },',
     '  "flashcards": [',
@@ -393,14 +451,17 @@ function generateStudyContentWithGemini_(apiKey, item, extraText) {
     '  "quiz": [',
     '    { "q": "Pregunta de opción múltiple en español sobre gramática o vocabulario del tema", "opts": ["Opción A", "Opción B", "Opción C"], "ans": 0, "exp": "Explicación corta en español de por qué es correcta" }',
     '  ],',
+    '  "fillBlanks": [',
+    '    { "topic": "<tema corto>", "sentence": "Oración en inglés con ___ donde falta la palabra clave.", "answer": "palabra exacta", "options": ["palabra exacta", "distractor 1", "distractor 2"], "hint": "Pista corta en español", "exp": "Explicación corta en español" }',
+    '  ],',
     '  "speakingQuestions": [',
     '    { "tense": "Tiempo verbal o tema", "q": "Pregunta en inglés si el post incluye práctica oral o tarea", "qEs": "Traducción al español", "formula": "Estructura fácil para responder", "keywords": ["word1", "word2", "word3"], "tip": "Consejo práctico", "ansEn": "Respuesta modelo en inglés (3-5 oraciones)", "ansEs": "Traducción al español" }',
     '  ]',
     '}',
     'Reglas:',
-    '- Genera entre 2 y 5 flashcards útiles si el contenido enseña vocabulario/gramática (si es solo un aviso administrativo como cambio de horario, deja flashcards, quiz y speakingQuestions como arrays vacíos []).',
-    '- Genera entre 1 y 3 preguntas de quiz si hay contenido académico.',
-    '- Genera 0 o 1 speakingQuestion solo si la publicación invita a hablar/responder una pregunta en inglés.',
+    '- Si el contenido es académico (gramática, vocabulario, lectura, tarea), genera: 2-5 flashcards, 1-3 preguntas de quiz, 2-3 ejercicios fillBlanks, 1-2 commonMistakes, 2-3 examples y 1 miniChallenge.',
+    '- Si es solo un aviso administrativo (ej. cambio de horario), deja flashcards, quiz, fillBlanks, commonMistakes, examples y speakingQuestions como arrays vacíos [] y miniChallenge en null.',
+    '- En fillBlanks, asegúrate de que "answer" coincida exactamente con una de las opciones en "options".',
     '- Asegúrate de que "ans" en quiz sea el índice numérico (0, 1 o 2) de la respuesta correcta.',
     '',
     '=== PUBLICACIÓN DE CLASSROOM ===',

@@ -181,15 +181,27 @@ function switchTab(tabId) {
 }
 
 function switchPracticeSub(sub) {
-  const isCards = sub === 'cards';
-  document.getElementById('practice-cards-view').classList.toggle('hidden', !isCards);
-  document.getElementById('practice-quiz-view').classList.toggle('hidden', isCards);
-  document.getElementById('subtab-cards').className = isCards
-    ? 'min-h-[44px] rounded-xl font-extrabold text-xs transition bg-white text-indigo-700 shadow-sm'
-    : 'min-h-[44px] rounded-xl font-extrabold text-xs transition text-slate-600';
-  document.getElementById('subtab-quiz').className = !isCards
-    ? 'min-h-[44px] rounded-xl font-extrabold text-xs transition bg-white text-indigo-700 shadow-sm'
-    : 'min-h-[44px] rounded-xl font-extrabold text-xs transition text-slate-600';
+  const views = {
+    cards: 'practice-cards-view',
+    quiz: 'practice-quiz-view',
+    reinforce: 'practice-reinforce-view'
+  };
+  const btns = {
+    cards: 'subtab-cards',
+    quiz: 'subtab-quiz',
+    reinforce: 'subtab-reinforce'
+  };
+  Object.keys(views).forEach(k => {
+    const active = k === sub;
+    const viewEl = document.getElementById(views[k]);
+    const btnEl = document.getElementById(btns[k]);
+    if (viewEl) viewEl.classList.toggle('hidden', !active);
+    if (btnEl) {
+      btnEl.className = active
+        ? 'min-h-[44px] rounded-xl font-extrabold text-xs transition bg-white text-indigo-700 shadow-sm'
+        : 'min-h-[44px] rounded-xl font-extrabold text-xs transition text-slate-600';
+    }
+  });
 }
 
 // ============================================================
@@ -204,7 +216,7 @@ function renderHomeSummary() {
 
   if (qbankBtn) qbankBtn.textContent = `🎙️ ${totalQ} Preguntas`;
   if (quizBtn) quizBtn.textContent = `🎯 Quiz (${totalQuiz})`;
-  if (subtabQuiz) subtabQuiz.textContent = `🎯 Quiz (${totalQuiz} Preguntas)`;
+  if (subtabQuiz) subtabQuiz.textContent = `🎯 Quiz (${totalQuiz})`;
 
   const crItems = CLASSROOM_DATA.items || [];
   const crCards = CLASSROOM_DATA.generatedFlashcards || [];
@@ -425,17 +437,63 @@ function renderClassroom() {
         ` : ''}
 
         ${ai ? `
-          <div class="bg-gradient-to-br from-indigo-50/80 to-purple-50/70 border border-indigo-100 rounded-xl p-3 space-y-2 text-xs">
+          <div class="bg-gradient-to-br from-indigo-50/80 to-purple-50/70 border border-indigo-100 rounded-xl p-3.5 space-y-2.5 text-xs">
             <div class="flex items-center justify-between gap-2">
-              <span class="font-extrabold text-indigo-800">🤖 Guía de Estudio IA ${ai.topic ? '• ' + escapeHtml(ai.topic) : ''}</span>
+              <span class="font-extrabold text-indigo-800">🤖 Guía de Estudio y Refuerzo IA ${ai.topic ? '• ' + escapeHtml(ai.topic) : ''}</span>
             </div>
             ${ai.summaryEs ? `<p class="text-slate-700 leading-relaxed">${escapeHtml(ai.summaryEs)}</p>` : ''}
+            ${ai.grammarRule ? `
+              <div class="bg-white/90 border border-indigo-200 rounded-lg p-2.5 text-slate-700">
+                <strong class="text-indigo-800">📐 Regla / Estructura:</strong> ${escapeHtml(ai.grammarRule)}
+              </div>
+            ` : ''}
             ${Array.isArray(ai.keyPoints) && ai.keyPoints.length ? `
               <ul class="list-disc list-inside space-y-1 text-slate-700">
                 ${ai.keyPoints.map(kp => `<li>${escapeHtml(kp)}</li>`).join('')}
               </ul>
             ` : ''}
-            ${ai.practiceSentenceEn ? `
+            ${Array.isArray(ai.examples) && ai.examples.length ? `
+              <div class="space-y-1.5">
+                <div class="font-bold text-indigo-800">🎧 Ejemplos para escuchar y repetir:</div>
+                ${ai.examples.map(ex => `
+                  <button onclick="speak('${escapeAttr(ex.en)}')" class="w-full text-left bg-white hover:bg-indigo-50 px-3 py-2 rounded-lg border border-indigo-100 flex items-center justify-between gap-2 transition">
+                    <div>
+                      <div class="font-semibold text-indigo-950">"${escapeHtml(ex.en)}"</div>
+                      ${ex.es ? `<div class="text-[11px] text-slate-500">🇪🇸 ${escapeHtml(ex.es)}</div>` : ''}
+                    </div>
+                    <span class="shrink-0">🔊</span>
+                  </button>
+                `).join('')}
+              </div>
+            ` : ''}
+            ${Array.isArray(ai.commonMistakes) && ai.commonMistakes.length ? `
+              <div class="space-y-1.5">
+                <div class="font-bold text-rose-700">⚠️ Evita estos errores:</div>
+                ${ai.commonMistakes.map(m => `
+                  <div class="bg-white border border-rose-200 rounded-lg p-2.5 space-y-1">
+                    <div class="text-rose-700 line-through font-semibold">❌ ${escapeHtml(m.wrong)}</div>
+                    <button onclick="speak('${escapeAttr(m.right)}')" class="text-left text-emerald-700 font-bold hover:underline">✅ ${escapeHtml(m.right)} 🔊</button>
+                    ${m.why ? `<div class="text-[11px] text-slate-600">${escapeHtml(m.why)}</div>` : ''}
+                  </div>
+                `).join('')}
+              </div>
+            ` : ''}
+            ${ai.miniChallenge && ai.miniChallenge.promptEs && ai.miniChallenge.answerEn ? `
+              <div class="bg-amber-50 border border-amber-200 rounded-lg p-2.5 space-y-1.5">
+                <div class="font-extrabold text-amber-800">🧩 Mini Reto de Refuerzo:</div>
+                <p class="text-slate-800 font-semibold">${escapeHtml(ai.miniChallenge.promptEs)}</p>
+                ${ai.miniChallenge.hintEn ? `<p class="text-[11px] text-amber-800">💡 Pista: ${escapeHtml(ai.miniChallenge.hintEn)}</p>` : ''}
+                <button onclick="togglePanel('cr-mc-${escapeAttr(String(item.id).replace(/[^a-zA-Z0-9_-]/g, '_'))}')" class="px-2.5 py-1 rounded-lg bg-amber-200/70 text-amber-950 font-bold text-[11px]">
+                  👁️ Ver respuesta y escuchar
+                </button>
+                <div id="cr-mc-${escapeAttr(String(item.id).replace(/[^a-zA-Z0-9_-]/g, '_'))}" class="hidden pt-1">
+                  <button onclick="speak('${escapeAttr(ai.miniChallenge.answerEn)}')" class="w-full text-left bg-white px-2.5 py-1.5 rounded-lg border border-amber-200 font-bold text-indigo-900 flex items-center justify-between gap-2">
+                    <span>"${escapeHtml(ai.miniChallenge.answerEn)}"</span><span>🔊</span>
+                  </button>
+                </div>
+              </div>
+            ` : ''}
+            ${ai.practiceSentenceEn && (!ai.examples || !ai.examples.length) ? `
               <button onclick="speak('${escapeAttr(ai.practiceSentenceEn)}')" class="w-full text-left bg-white hover:bg-indigo-50 px-3 py-2 rounded-lg border border-indigo-200 text-xs font-semibold text-indigo-900 flex items-center justify-between gap-2 active:scale-[0.99] transition">
                 <span>🗣️ "${escapeHtml(ai.practiceSentenceEn)}"</span>
                 <span class="shrink-0">🔊</span>
@@ -1035,6 +1093,172 @@ function importData() {
 }
 
 // ============================================================
+// REFUERZO ACTIVO: COMPLETA EL ESPACIO + RETOS + ERRORES COMUNES
+// ============================================================
+let currentFbFilter = 'all';
+let fbList = [];
+let fbIdx = 0;
+let fbAnswered = false;
+
+function getAllFillBlanks() {
+  const cr = CLASSROOM_DATA.generatedFillBlanks || [];
+  const base = (BASE_DATA.reinforcement && BASE_DATA.reinforcement.fillBlanks) || [];
+  return [...cr, ...base];
+}
+
+function startFillBlanks(filter) {
+  currentFbFilter = filter;
+  const all = getAllFillBlanks();
+  const crCount = (CLASSROOM_DATA.generatedFillBlanks || []).length;
+  const crBtn = document.getElementById('fbfilter-classroom-btn');
+  if (crBtn) {
+    crBtn.classList.toggle('hidden', crCount === 0);
+    if (crCount > 0) crBtn.textContent = `📚 Classroom (${crCount})`;
+  }
+
+  fbList = filter === 'all' ? [...all] : all.filter(item => item.level === filter);
+  if (!fbList.length) fbList = [...all];
+  fbIdx = 0;
+
+  document.querySelectorAll('.fbfilter-btn').forEach(btn => {
+    const active = btn.dataset.fbfilter === filter;
+    btn.className = active
+      ? 'fbfilter-btn px-3 py-1 rounded-xl text-xs font-bold bg-indigo-600 text-white'
+      : 'fbfilter-btn px-3 py-1 rounded-xl text-xs font-bold bg-slate-100 text-slate-700';
+  });
+
+  renderFillBlank();
+}
+
+function buildCompletedSentence(sentence, answer) {
+  const parts = String(answer || '').split('/').map(s => s.trim());
+  let idx = 0;
+  return String(sentence || '').replace(/___/g, () => parts[idx++] || answer);
+}
+
+function renderFillBlank() {
+  if (!fbList.length) return;
+  fbAnswered = false;
+  const item = fbList[fbIdx];
+  document.getElementById('fb-progress-label').textContent = `${fbIdx + 1} / ${fbList.length}`;
+  document.getElementById('fb-topic-badge').textContent = `${item.level} • ${item.topic}`;
+  document.getElementById('fb-sentence').innerHTML = escapeHtml(item.sentence).replace(
+    /___/g,
+    '<span class="inline-block px-2 py-0.5 mx-0.5 rounded-md bg-indigo-100 text-indigo-700 font-black">___</span>'
+  );
+  const hintEl = document.getElementById('fb-hint');
+  hintEl.textContent = item.hint ? `💡 ${item.hint}` : '💡 Piensa en el tiempo verbal o estructura clave.';
+  hintEl.classList.add('hidden');
+  document.getElementById('fb-feedback').classList.add('hidden');
+
+  document.getElementById('fb-options').innerHTML = (item.options || []).map((opt, idx) => `
+    <button onclick="selectFillBlankOption(${idx})" id="fbopt-${idx}" class="min-h-[44px] px-3 py-2.5 rounded-xl border border-slate-200 bg-white hover:bg-indigo-50 text-xs font-extrabold text-slate-800 transition active:scale-95">
+      ${escapeHtml(opt)}
+    </button>
+  `).join('');
+}
+
+function toggleFillBlankHint() {
+  const el = document.getElementById('fb-hint');
+  if (el) el.classList.toggle('hidden');
+}
+
+function selectFillBlankOption(idx) {
+  if (fbAnswered || !fbList.length) return;
+  fbAnswered = true;
+  const item = fbList[fbIdx];
+  const chosen = item.options[idx];
+  const correct = chosen === item.answer;
+  const fullSentence = buildCompletedSentence(item.sentence, item.answer);
+
+  item.options.forEach((opt, i) => {
+    const btn = document.getElementById('fbopt-' + i);
+    if (!btn) return;
+    btn.disabled = true;
+    if (opt === item.answer) {
+      btn.className = 'min-h-[44px] px-3 py-2.5 rounded-xl border-2 border-emerald-500 bg-emerald-50 text-xs font-black text-emerald-900';
+    } else if (i === idx && !correct) {
+      btn.className = 'min-h-[44px] px-3 py-2.5 rounded-xl border-2 border-rose-400 bg-rose-50 text-xs font-black text-rose-900';
+    }
+  });
+
+  const fb = document.getElementById('fb-feedback');
+  fb.className = correct
+    ? 'rounded-xl p-3 text-xs space-y-2 bg-emerald-50 border border-emerald-200 text-emerald-900'
+    : 'rounded-xl p-3 text-xs space-y-2 bg-rose-50 border border-rose-200 text-rose-900';
+  fb.innerHTML = `
+    <div><strong>${correct ? '✅ ¡Exacto!' : '❌ Respuesta correcta: ' + escapeHtml(item.answer)}</strong> — ${escapeHtml(item.exp)}</div>
+    <button onclick="speak('${escapeAttr(fullSentence)}')" class="w-full text-left bg-white px-3 py-2 rounded-lg border border-slate-200 text-indigo-900 font-bold flex items-center justify-between gap-2">
+      <span>"${escapeHtml(fullSentence)}"</span><span class="shrink-0">🔊</span>
+    </button>
+  `;
+  fb.classList.remove('hidden');
+}
+
+function nextFillBlank() {
+  if (!fbList.length) return;
+  fbIdx = (fbIdx + 1) % fbList.length;
+  renderFillBlank();
+}
+
+function prevFillBlank() {
+  if (!fbList.length) return;
+  fbIdx = (fbIdx - 1 + fbList.length) % fbList.length;
+  renderFillBlank();
+}
+
+function renderChallenges() {
+  const el = document.getElementById('challenges-list');
+  if (!el) return;
+  const cr = CLASSROOM_DATA.generatedChallenges || [];
+  const base = (BASE_DATA.reinforcement && BASE_DATA.reinforcement.miniChallenges) || [];
+  const all = [...cr, ...base];
+
+  el.innerHTML = all.map((c, idx) => `
+    <div class="bg-slate-50 border border-slate-200 rounded-xl p-3.5 space-y-2 text-xs">
+      <div class="flex flex-wrap items-center gap-1.5">
+        <span class="px-2 py-0.5 rounded-md ${c.level === 'Classroom' ? 'bg-emerald-600 text-white' : c.level === 'B1' ? 'bg-indigo-100 text-indigo-800' : 'bg-purple-100 text-purple-800'} text-[10px] font-black">${escapeHtml(c.level)}</span>
+        <span class="font-bold text-slate-500">${escapeHtml(c.topic)}</span>
+      </div>
+      <p class="font-extrabold text-slate-900 text-xs sm:text-sm">${escapeHtml(c.promptEs)}</p>
+      ${c.hintEn ? `<p class="text-[11px] text-amber-800">💡 Pista: ${escapeHtml(c.hintEn)}</p>` : ''}
+      <button onclick="togglePanel('chal-ans-${idx}')" class="min-h-[36px] px-3 py-1.5 rounded-lg bg-indigo-50 hover:bg-indigo-100 text-indigo-700 font-bold text-[11px] border border-indigo-200">
+        👁️ Revelar respuesta y escuchar
+      </button>
+      <div id="chal-ans-${idx}" class="hidden pt-1">
+        <button onclick="speak('${escapeAttr(c.answerEn)}')" class="w-full text-left bg-white hover:bg-indigo-50 px-3 py-2 rounded-lg border border-indigo-200 font-bold text-indigo-900 flex items-center justify-between gap-2">
+          <span>"${escapeHtml(c.answerEn)}"</span><span class="shrink-0">🔊</span>
+        </button>
+      </div>
+    </div>
+  `).join('');
+}
+
+function renderCommonMistakes() {
+  const el = document.getElementById('mistakes-list');
+  if (!el) return;
+  const cr = CLASSROOM_DATA.generatedMistakes || [];
+  const base = (BASE_DATA.reinforcement && BASE_DATA.reinforcement.commonMistakes) || [];
+  const all = [...cr, ...base];
+
+  el.innerHTML = all.map(m => `
+    <div class="bg-slate-50 border border-slate-200 rounded-xl p-3 space-y-1.5 text-xs">
+      <div class="flex items-center justify-between gap-2">
+        <span class="font-extrabold text-slate-800">${escapeHtml(m.topic)}</span>
+        <span class="px-1.5 py-0.5 rounded text-[10px] font-black ${m.level === 'Classroom' ? 'bg-emerald-100 text-emerald-800' : m.level === 'B1' ? 'bg-indigo-100 text-indigo-700' : 'bg-purple-100 text-purple-700'}">${escapeHtml(m.level)}</span>
+      </div>
+      <div class="bg-rose-50 border border-rose-200 text-rose-800 rounded-lg px-2.5 py-1.5 line-through font-semibold">
+        ❌ ${escapeHtml(m.wrong)}
+      </div>
+      <button onclick="speak('${escapeAttr(m.right)}')" class="w-full text-left bg-emerald-50 hover:bg-emerald-100 border border-emerald-200 text-emerald-900 rounded-lg px-2.5 py-1.5 font-bold flex items-center justify-between gap-2 transition">
+        <span>✅ ${escapeHtml(m.right)}</span><span class="shrink-0">🔊</span>
+      </button>
+      <p class="text-[11px] text-slate-600 leading-relaxed">${escapeHtml(m.why)}</p>
+    </div>
+  `).join('');
+}
+
+// ============================================================
 // ARRANQUE INICIAL
 // ============================================================
 function renderAllDynamic() {
@@ -1056,6 +1280,9 @@ function renderAllDynamic() {
   renderVocabCategories();
   renderVocabContent();
   startQuiz(currentQuizFilter);
+  startFillBlanks(currentFbFilter);
+  renderChallenges();
+  renderCommonMistakes();
 }
 
 async function initAll() {

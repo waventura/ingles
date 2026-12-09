@@ -7,26 +7,52 @@
       "id": "demo-welcome",
       "type": "material",
       "title": "¡Conexión con Google Classroom lista!",
-      "description": "Este es un contenido de ejemplo. Cuando configures scripts/Code.gs en Google Apps Script, cada anuncio, tarea o material que tu profesor publique en Classroom aparecerá aquí automáticamente, junto con resúmenes, flashcards y preguntas de quiz generadas con Gemini AI.",
+      "description": "Este es un contenido de ejemplo. Cuando configures scripts/Code.gs en Google Apps Script, cada anuncio, tarea o material que tu profesor publique en Classroom aparecerá aquí automáticamente con resúmenes, refuerzo gramatical, errores comunes, flashcards y ejercicios generados con Gemini AI.",
       "createdAt": "2026-12-09T22:00:00Z",
       "dueDate": null,
       "alternateLink": "",
       "materials": [],
       "aiSummary": {
         "level": "B2",
-        "topic": "Sincronización Automática",
-        "summaryEs": "Una vez activado el trigger en Google Apps Script, el script revisará tu Classroom cada hora, procesará los nuevos contenidos con Gemini y los publicará en GitHub para que Vercel actualice este sitio automáticamente.",
+        "topic": "Sincronización + Refuerzo IA",
+        "summaryEs": "Cada vez que suban contenido nuevo a tu Classroom, Gemini generará una guía de refuerzo completa adaptada a hispanohablantes: regla gramatical, ejemplos con audio, errores típicos a evitar y ejercicios interactivos.",
+        "grammarRule": "Fórmula de estudio automático: Lee el tema → Escucha los ejemplos (🔊) → Evita errores comunes (❌ vs ✅) → Resuelve el mini reto y los ejercicios en Práctica → Refuerzo.",
         "keyPoints": [
           "Detecta automáticamente anuncios, tareas y materiales nuevos de tu Classroom",
-          "Extrae texto de Google Docs, Slides y archivos adjuntos",
-          "Genera flashcards, preguntas de quiz y ejercicios de speaking con Gemini AI",
+          "Genera reglas claras en español y ejemplos prácticos con pronunciación",
+          "Crea ejercicios de completar espacios, flashcards y quiz automáticamente",
           "Sube los cambios a GitHub y Vercel redespliega en segundos"
         ],
+        "commonMistakes": [
+          {
+            "wrong": "I am agree with the teacher.",
+            "right": "I agree with the teacher.",
+            "why": "\"Agree\" ya es verbo; no lleva am/is/are antes."
+          }
+        ],
+        "examples": [
+          {
+            "en": "Every time my teacher uploads new content, my study site updates automatically.",
+            "es": "Cada vez que mi profesor sube contenido nuevo, mi sitio de estudio se actualiza automáticamente."
+          },
+          {
+            "en": "Practicing ten minutes every day helps me remember new grammar rules.",
+            "es": "Practicar diez minutos cada día me ayuda a recordar las nuevas reglas gramaticales."
+          }
+        ],
+        "miniChallenge": {
+          "promptEs": "Di en inglés: \"Practico mi inglés todos los días porque quiero hablar con fluidez.\"",
+          "hintEn": "Usa: I practice... / every day / because / fluently",
+          "answerEn": "I practice my English every day because I want to speak fluently."
+        },
         "practiceSentenceEn": "Every time my teacher uploads new content to Classroom, my English study site updates automatically."
       }
     }
   ],
   "generatedFlashcards": [],
   "generatedQuiz": [],
-  "generatedQuestions": []
+  "generatedQuestions": [],
+  "generatedFillBlanks": [],
+  "generatedMistakes": [],
+  "generatedChallenges": []
 }

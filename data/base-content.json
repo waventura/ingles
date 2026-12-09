@@ -1203,5 +1203,361 @@
     "goal": "Meta: 5 audios de mínimo 45 segundos.",
     "fullScript": "On Saturdays, my routine is a little different from weekdays because I have more time to relax and organize my things. First, I wake up around 7:30 or 8:00 in the morning. I take a shower, get dressed, and have a delicious breakfast with my family. After that, I usually clean my room and put my clothes away. I leave my shoes under my bed and my books on the shelf above my desk. In the afternoon, I like to go out for a while. Sometimes I go to a cafe next to the park or visit a store opposite the supermarket to buy some snacks. Later, I come back home and practice my English for a little bit so I don't forget my lessons. Finally, at night, I have dinner, watch a movie or listen to music, and go to sleep late. Saturdays are really great because I can rest and enjoy my day.",
     "keywordsScript": "🔑 Palabras clave para hablar sin leer: 1) Relaxed routine → 2) First: wake up 8:00, shower, breakfast with family → 3) After that: clean room (shoes under bed, books above desk) → 4) In the afternoon: cafe next to park / store opposite supermarket → 5) Later: practice English → 6) Finally at night: dinner, movie/music, sleep late."
+  },
+  "reinforcement": {
+    "commonMistakes": [
+      {
+        "level": "B1",
+        "topic": "Edad con To Be",
+        "wrong": "I have 25 years old.",
+        "right": "I am 25 years old.",
+        "why": "En inglés la edad es un estado (verbo To Be: am/is/are), nunca se usa have."
+      },
+      {
+        "level": "B1",
+        "topic": "Go home (sin to)",
+        "wrong": "I go to home at 6:00 PM.",
+        "right": "I go home at 6:00 PM.",
+        "why": "Home funciona como adverbio de dirección: nunca lleva \"to\" antes."
+      },
+      {
+        "level": "B1",
+        "topic": "Artículos A / An",
+        "wrong": "She studies at an university and is a honest person.",
+        "right": "She studies at a university and is an honest person.",
+        "why": "Depende del SONIDO: university suena \"yu\" (consonante → a); honest tiene \"h\" muda (vocal → an)."
+      },
+      {
+        "level": "B1",
+        "topic": "Preposiciones de tiempo",
+        "wrong": "My English class is in Monday at the morning.",
+        "right": "My English class is on Monday in the morning.",
+        "why": "Días y fechas llevan ON; partes del día (morning/afternoon/evening), meses y años llevan IN."
+      },
+      {
+        "level": "B1",
+        "topic": "Listen TO",
+        "wrong": "I like listening music in my free time.",
+        "right": "I like listening to music in my free time.",
+        "why": "El verbo listen siempre necesita la preposición \"to\" cuando dices qué escuchas."
+      },
+      {
+        "level": "B1",
+        "topic": "Futuro con Will",
+        "wrong": "She will goes to the party tomorrow.",
+        "right": "She will go to the party tomorrow.",
+        "why": "Después de will / won't el verbo siempre va en forma base (sin -s ni -ing)."
+      },
+      {
+        "level": "B2",
+        "topic": "3.ª Persona en Preguntas",
+        "wrong": "Does your mother works on Saturdays?",
+        "right": "Does your mother work on Saturdays?",
+        "why": "El auxiliar Does ya lleva la marca de 3.ª persona; el verbo principal queda limpio."
+      },
+      {
+        "level": "B2",
+        "topic": "Preposiciones sin \"of\"",
+        "wrong": "The bank is behind of the school and opposite of the park.",
+        "right": "The bank is behind the school and opposite the park.",
+        "why": "Behind, opposite, under, above y below NUNCA llevan \"of\". Solo \"in front of\" lleva of."
+      },
+      {
+        "level": "B2",
+        "topic": "Work vs. Job",
+        "wrong": "I am looking for a better work.",
+        "right": "I am looking for a better job.",
+        "why": "Job es contable (a job = un empleo). Work es incontable (a lot of work = mucho trabajo)."
+      },
+      {
+        "level": "B2",
+        "topic": "Simple vs. Continuo",
+        "wrong": "Right now, I study English in my room.",
+        "right": "Right now, I am studying English in my room.",
+        "why": "Para acciones que ocurren en este instante (right now) se usa Presente Continuo (am/is/are + -ing)."
+      },
+      {
+        "level": "B2",
+        "topic": "People (siempre plural)",
+        "wrong": "The people in my city is very friendly.",
+        "right": "The people in my city are very friendly.",
+        "why": "People siempre es plural en inglés, por eso lleva are (nunca is)."
+      },
+      {
+        "level": "B2",
+        "topic": "Agree (sin To Be)",
+        "wrong": "I am agree with you.",
+        "right": "I agree with you.",
+        "why": "Agree ya es un verbo (estar de acuerdo); no necesita am/is/are antes."
+      }
+    ],
+    "fillBlanks": [
+      {
+        "level": "B1",
+        "topic": "Verbo To Be (Edad)",
+        "sentence": "My sister ___ 22 years old and she is a student.",
+        "answer": "is",
+        "options": [
+          "is",
+          "has",
+          "have"
+        ],
+        "hint": "Edad en inglés siempre usa To Be.",
+        "exp": "Con she usamos \"is\" para expresar edad: She is 22 years old."
+      },
+      {
+        "level": "B1",
+        "topic": "Artículos A / An",
+        "sentence": "I waited for ___ hour at the bus stop.",
+        "answer": "an",
+        "options": [
+          "a",
+          "an",
+          "the"
+        ],
+        "hint": "La \"h\" de hour es muda.",
+        "exp": "Como \"hour\" inicia con sonido vocal (/áuer/), se usa \"an\"."
+      },
+      {
+        "level": "B1",
+        "topic": "Preposiciones IN / ON / AT",
+        "sentence": "My birthday is ___ October 15th, and the party starts ___ 7:00 PM.",
+        "answer": "on / at",
+        "options": [
+          "in / on",
+          "on / at",
+          "at / in"
+        ],
+        "hint": "Fecha completa = ON; hora exacta = AT.",
+        "exp": "Usamos ON para fechas completas (on October 15th) y AT para horas exactas (at 7:00 PM)."
+      },
+      {
+        "level": "B1",
+        "topic": "Futuro Be Going To",
+        "sentence": "After this course, I ___ going to look for a better job.",
+        "answer": "am",
+        "options": [
+          "am",
+          "will",
+          "do"
+        ],
+        "hint": "Estructura: Sujeto + am/is/are + going to.",
+        "exp": "Be going to requiere el verbo To Be conjugado: I am going to..."
+      },
+      {
+        "level": "B1",
+        "topic": "Pronombres Objeto",
+        "sentence": "My parents are at home. I will call ___ tonight.",
+        "answer": "them",
+        "options": [
+          "they",
+          "their",
+          "them"
+        ],
+        "hint": "Va después del verbo \"call\".",
+        "exp": "Después de un verbo usamos pronombre objeto: they → them."
+      },
+      {
+        "level": "B1",
+        "topic": "Excepción Go Home",
+        "sentence": "After work, I usually go ___ and have dinner.",
+        "answer": "home",
+        "options": [
+          "to home",
+          "home",
+          "at home"
+        ],
+        "hint": "Recuerda la excepción con home.",
+        "exp": "La expresión correcta es \"go home\" (sin preposición)."
+      },
+      {
+        "level": "B2",
+        "topic": "Presente Simple (3.ª persona)",
+        "sentence": "Every morning, my mother ___ breakfast and ___ English videos.",
+        "answer": "prepares / watches",
+        "options": [
+          "prepare / watch",
+          "prepares / watches",
+          "prepares / watchs"
+        ],
+        "hint": "Verbos en -ch agregan -es.",
+        "exp": "Con she: prepare → prepares (+s), watch → watches (+es)."
+      },
+      {
+        "level": "B2",
+        "topic": "Presente Simple (Consonante + Y)",
+        "sentence": "He ___ English every night because he wants to travel.",
+        "answer": "studies",
+        "options": [
+          "studys",
+          "studies",
+          "study"
+        ],
+        "hint": "Consonante + y cambia a -ies.",
+        "exp": "Study termina en consonante + y, así que en 3.ª persona cambia a studies."
+      },
+      {
+        "level": "B2",
+        "topic": "Auxiliar Does",
+        "sentence": "___ your father work on weekends?",
+        "answer": "Does",
+        "options": [
+          "Do",
+          "Does",
+          "Is"
+        ],
+        "hint": "Your father = He.",
+        "exp": "Para preguntas en Presente Simple con he/she/it usamos Does."
+      },
+      {
+        "level": "B2",
+        "topic": "Simple vs. Continuo",
+        "sentence": "Usually Sofia drinks coffee, but right now she ___ tea.",
+        "answer": "is drinking",
+        "options": [
+          "drinks",
+          "is drinking",
+          "drinking"
+        ],
+        "hint": "\"Right now\" indica acción en progreso.",
+        "exp": "Right now activa el Presente Continuo: she is drinking."
+      },
+      {
+        "level": "B2",
+        "topic": "Preposiciones de Lugar",
+        "sentence": "The supermarket is ___ the bank, across the street.",
+        "answer": "opposite",
+        "options": [
+          "opposite",
+          "opposite of",
+          "under"
+        ],
+        "hint": "Frente a frente cruzando la calle, sin \"of\".",
+        "exp": "Opposite indica cara a cara cruzando una calle o pasillo y nunca lleva \"of\"."
+      },
+      {
+        "level": "B2",
+        "topic": "Above vs. On",
+        "sentence": "There is a shelf on the wall ___ my desk.",
+        "answer": "above",
+        "options": [
+          "above",
+          "under",
+          "between"
+        ],
+        "hint": "Más arriba sin tocar el escritorio.",
+        "exp": "Above significa por encima de algo sin contacto directo."
+      },
+      {
+        "level": "B2",
+        "topic": "Work vs. Job",
+        "sentence": "I have a lot of ___ today, so I cannot go out.",
+        "answer": "work",
+        "options": [
+          "work",
+          "job",
+          "a work"
+        ],
+        "hint": "Es incontable (a lot of...).",
+        "exp": "Work es la actividad/carga laboral y es incontable: a lot of work."
+      },
+      {
+        "level": "B2",
+        "topic": "Pronombres Reflexivos",
+        "sentence": "She learned how to speak English by ___.",
+        "answer": "herself",
+        "options": [
+          "her",
+          "she",
+          "herself"
+        ],
+        "hint": "\"Por sí misma / ella sola\".",
+        "exp": "El reflexivo de she es herself (by herself = por su cuenta)."
+      },
+      {
+        "level": "B2",
+        "topic": "Conectores de Secuencia",
+        "sentence": "First, unlock your phone. ___, open the Play Store.",
+        "answer": "Next",
+        "options": [
+          "Next",
+          "Finally",
+          "Because"
+        ],
+        "hint": "Conector para el segundo paso.",
+        "exp": "En instrucciones paso a paso: First → Next / Then → Finally."
+      },
+      {
+        "level": "B2",
+        "topic": "Vocabulario (Canción)",
+        "sentence": "If you practice every day, you will ___ your English goals.",
+        "answer": "reach",
+        "options": [
+          "reach",
+          "heartache",
+          "apart"
+        ],
+        "hint": "Significa \"alcanzar / lograr\".",
+        "exp": "Reach your goals = alcanzar tus metas."
+      }
+    ],
+    "miniChallenges": [
+      {
+        "level": "B1",
+        "topic": "Presentación y Edad",
+        "promptEs": "Di en inglés: \"Tengo 25 años y estudio inglés los lunes a las 8:00 PM.\"",
+        "hintEn": "Usa: I am... / on Mondays / at 8:00 PM",
+        "answerEn": "I am 25 years old, and I study English on Mondays at 8:00 PM."
+      },
+      {
+        "level": "B1",
+        "topic": "Planes Futuros (Going to)",
+        "promptEs": "Di en inglés: \"Después de terminar este curso, voy a buscar un mejor empleo.\"",
+        "hintEn": "Usa: After I finish... / am going to / a better job",
+        "answerEn": "After I finish this course, I am going to look for a better job."
+      },
+      {
+        "level": "B2",
+        "topic": "Rutina de 3.ª Persona",
+        "promptEs": "Di en inglés: \"Cada mañana mi mamá se despierta temprano y prepara el desayuno.\"",
+        "hintEn": "Recuerda la -s en wakes y prepares",
+        "answerEn": "Every morning, my mother wakes up early and prepares breakfast."
+      },
+      {
+        "level": "B2",
+        "topic": "Presente Continuo",
+        "promptEs": "Di en inglés: \"Ahora mismo estoy practicando mi inglés y escuchando la pronunciación.\"",
+        "hintEn": "Usa: Right now, I am + verbo-ing",
+        "answerEn": "Right now, I am practicing my English and listening to the pronunciation."
+      },
+      {
+        "level": "B2",
+        "topic": "Preposiciones de Lugar",
+        "promptEs": "Di en inglés: \"Mis zapatos están debajo de la cama y mi mochila está junto a la puerta.\"",
+        "hintEn": "Usa: under the bed / by the door",
+        "answerEn": "My shoes are under the bed, and my backpack is by the door."
+      },
+      {
+        "level": "B2",
+        "topic": "Idioms de Clase",
+        "promptEs": "Di en inglés: \"¡Mucha suerte en tu presentación de hoy! Ese examen fue pan comido.\"",
+        "hintEn": "Usa: Break a leg / piece of cake",
+        "answerEn": "Break a leg on your presentation today! That test was a piece of cake."
+      },
+      {
+        "level": "B2",
+        "topic": "Conectores (Speaking 45s)",
+        "promptEs": "Di en inglés: \"Primero me ducho, luego desayuno y después de eso voy a trabajar.\"",
+        "hintEn": "Usa: First / Then / After that",
+        "answerEn": "First, I take a shower. Then, I have breakfast. After that, I go to work."
+      },
+      {
+        "level": "B2",
+        "topic": "Simple vs. Continuo",
+        "promptEs": "Di en inglés: \"Normalmente tomo café, pero hoy estoy tomando té.\"",
+        "hintEn": "Usa: Usually I drink... / today I am drinking...",
+        "answerEn": "Usually I drink coffee, but today I am drinking tea."
+      }
+    ]
   }
 }
