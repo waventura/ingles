@@ -463,6 +463,7 @@ function generateStudyContentWithGemini_(apiKey, item, extraText) {
     '- Si es solo un aviso administrativo (ej. cambio de horario), deja flashcards, quiz, fillBlanks, commonMistakes, examples y speakingQuestions como arrays vacíos [] y miniChallenge en null.',
     '- En fillBlanks, asegúrate de que "answer" coincida exactamente con una de las opciones en "options".',
     '- Asegúrate de que "ans" en quiz sea el índice numérico (0, 1 o 2) de la respuesta correcta.',
+    '- No menciones nombres de academias o instituciones (como "EduCourse") en las preguntas, resúmenes o ejemplos generados.',
     '',
     '=== PUBLICACIÓN DE CLASSROOM ===',
     `Tipo: ${item.type}`,

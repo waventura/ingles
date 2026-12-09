@@ -2,9 +2,17 @@
 <html lang="es">
 <head>
   <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
   <title>Inglés B1 &amp; B2 Prácticas</title>
   <meta name="description" content="Guía interactiva de estudio de Inglés B1 &amp; B2 sincronizada automáticamente con Google Classroom." />
+  <meta name="theme-color" content="#4f46e5" />
+  <meta name="mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+  <meta name="apple-mobile-web-app-title" content="Inglés B1/B2" />
+  <link rel="manifest" href="/manifest.json" />
+  <link rel="icon" type="image/svg+xml" href="/icon.svg" />
+  <link rel="apple-touch-icon" href="/icon.svg" />
   <script src="https://cdn.tailwindcss.com"></script>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -14,6 +22,7 @@
       font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
       -webkit-tap-highlight-color: transparent;
       overscroll-behavior-y: none;
+      touch-action: manipulation;
     }
     .no-scrollbar::-webkit-scrollbar { display: none; }
     .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
@@ -27,10 +36,21 @@
     details[open] .chevron { transform: rotate(180deg); }
     .chevron { transition: transform 0.2s ease; }
 
-    .pb-safe { padding-bottom: calc(5.5rem + env(safe-area-inset-bottom)); }
+    /* Safe areas para móviles modernos (iPhone / Android gestos) */
+    .pb-safe { padding-bottom: calc(6.5rem + env(safe-area-inset-bottom)); }
+    .nav-safe { padding-bottom: env(safe-area-inset-bottom); }
+    .fab-safe { bottom: calc(5rem + env(safe-area-inset-bottom)); }
+    @media (min-width: 768px) {
+      .fab-safe { bottom: 1.5rem; }
+    }
+
+    /* Evita el zoom automático en iOS/móvil al tocar inputs */
+    @media (max-width: 640px) {
+      input, textarea, select { font-size: 16px !important; }
+    }
   </style>
 </head>
-<body class="bg-slate-50 text-slate-800 antialiased selection:bg-indigo-100 selection:text-indigo-900">
+<body class="bg-slate-50 text-slate-800 antialiased overflow-x-hidden selection:bg-indigo-100 selection:text-indigo-900">
 
   <!-- ========================================================= -->
   <!-- ENCABEZADO FIJO SUPERIOR                                  -->
@@ -746,7 +766,7 @@
               <button onclick="event.stopPropagation(); speakCurrentCard();" class="min-h-[40px] px-4 py-1.5 rounded-xl bg-indigo-600 text-white text-xs font-bold shadow-sm active:scale-95">
                 🔊 Escuchar
               </button>
-              <p class="text-[11px] text-slate-400">Toca la tarjeta para ver el significado</p>
+              <p class="text-[11px] text-slate-400">Toca para voltear • Desliza ← → para cambiar</p>
             </div>
             <!-- Reverso -->
             <div class="absolute inset-0 backface-hidden rotate-y-180 bg-gradient-to-br from-indigo-600 to-purple-700 text-white rounded-3xl shadow-md p-6 flex flex-col items-center justify-center text-center space-y-3">
@@ -864,14 +884,14 @@
   <!-- ========================================================= -->
   <!-- BOTÓN FLOTANTE (+) PARA NOTAS / FLASHCARDS / JSON         -->
   <!-- ========================================================= -->
-  <button onclick="openModal()" aria-label="Agregar contenido" class="fixed right-4 bottom-20 md:bottom-6 z-40 w-13 h-13 px-4 py-3 rounded-2xl bg-indigo-600 hover:bg-indigo-700 text-white font-black text-lg shadow-xl active:scale-95 transition flex items-center justify-center">
+  <button onclick="openModal()" aria-label="Agregar contenido" class="fixed right-4 fab-safe z-40 w-12 h-12 rounded-2xl bg-indigo-600 hover:bg-indigo-700 text-white font-black text-xl shadow-xl active:scale-95 transition flex items-center justify-center">
     ＋
   </button>
 
   <!-- ========================================================= -->
   <!-- BARRA INFERIOR MÓVIL (APP NATIVA)                         -->
   <!-- ========================================================= -->
-  <nav class="md:hidden fixed bottom-0 inset-x-0 z-40 bg-white/95 backdrop-blur-md border-t border-slate-200 shadow-[0_-4px_16px_rgba(0,0,0,0.05)]">
+  <nav class="md:hidden fixed bottom-0 inset-x-0 z-40 nav-safe bg-white/95 backdrop-blur-md border-t border-slate-200 shadow-[0_-4px_16px_rgba(0,0,0,0.05)]">
     <div class="grid grid-cols-6 h-16 max-w-lg mx-auto">
       <button onclick="switchTab('home')" data-nav="home" class="nav-btn flex flex-col items-center justify-center gap-0.5 text-[10px] font-bold text-slate-500">
         <span class="text-base">🏠</span><span>Inicio</span>

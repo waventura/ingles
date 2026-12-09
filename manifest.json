@@ -1,0 +1,18 @@
+{
+  "name": "Inglés B1 & B2 Prácticas",
+  "short_name": "Inglés B1/B2",
+  "description": "Guía interactiva de estudio de inglés sincronizada con Google Classroom.",
+  "start_url": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#f8fafc",
+  "theme_color": "#4f46e5",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

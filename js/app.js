@@ -1285,9 +1285,43 @@ function renderAllDynamic() {
   renderCommonMistakes();
 }
 
+function initFlashcardSwipe() {
+  const card = document.getElementById('flashcard-inner');
+  if (!card) return;
+  let startX = 0;
+  let startY = 0;
+  let swiped = false;
+
+  card.addEventListener('touchstart', e => {
+    const t = e.changedTouches[0];
+    startX = t.clientX;
+    startY = t.clientY;
+    swiped = false;
+  }, { passive: true });
+
+  card.addEventListener('touchend', e => {
+    const t = e.changedTouches[0];
+    const dx = t.clientX - startX;
+    const dy = t.clientY - startY;
+    if (Math.abs(dx) > 48 && Math.abs(dx) > Math.abs(dy) * 1.2) {
+      swiped = true;
+      if (dx < 0) nextCard();
+      else prevCard();
+    }
+  }, { passive: true });
+
+  card.addEventListener('click', e => {
+    if (swiped) {
+      e.stopImmediatePropagation();
+      swiped = false;
+    }
+  }, true);
+}
+
 async function initAll() {
   await loadAllData();
   renderAllDynamic();
+  initFlashcardSwipe();
   switchTab('home');
 }
 

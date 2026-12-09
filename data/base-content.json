@@ -577,7 +577,7 @@
     {
       "num": 12,
       "tense": "Futuro (Going to / Will)",
-      "q": "What are your plans after you finish your English course at EduCourse?",
+      "q": "What are your plans after you finish your English course?",
       "qEs": "¿Cuáles son tus planes después de terminar tu curso de inglés?",
       "formula": "After I finish my English course, I am going to [plan 1]. I am also going to [plan 2]. In the future, I will probably [meta].",
       "keywords": [
