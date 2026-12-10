@@ -1999,6 +1999,39 @@
       ],
       "ans": 1,
       "exp": "Los números terminados en -teen son del 13 al 19 (Fifteen = 15; Fifty = 50)."
+    },
+    {
+      "level": "B1",
+      "q": "Estados físicos con To Be: ¿Cómo se dice \"Tengo hambre\" en inglés?",
+      "opts": [
+        "I have hungry.",
+        "I am hungry.",
+        "I do hungry."
+      ],
+      "ans": 1,
+      "exp": "Hambre (hungry), sed (thirsty), sueño (sleepy), frío (cold) y calor (hot) se expresan con To Be."
+    },
+    {
+      "level": "B1",
+      "q": "Pasado del verbo To Be: \"Yesterday my parents ___ at home.\"",
+      "opts": [
+        "was",
+        "were",
+        "did be"
+      ],
+      "ans": 1,
+      "exp": "My parents = They, por lo tanto en pasado usamos \"were\" (nunca was ni did be)."
+    },
+    {
+      "level": "B1",
+      "q": "Pregunta con To Be: elige el orden correcto:",
+      "opts": [
+        "You are ready for the class?",
+        "Are you ready for the class?",
+        "Do you are ready for the class?"
+      ],
+      "ans": 1,
+      "exp": "En preguntas con To Be solo invertimos el verbo al inicio (Are you...?), nunca usamos Do."
     }
   ],
   "homework": {
@@ -2487,6 +2520,45 @@
         ],
         "hint": "Pregunta por la razón.",
         "exp": "Why se usa para preguntar (¿Por qué?); Because para responder (Porque)."
+      },
+      {
+        "level": "B1",
+        "topic": "To Be (Estado físico)",
+        "sentence": "I didn't eat lunch, so I ___ very hungry right now.",
+        "answer": "am",
+        "options": [
+          "am",
+          "have",
+          "do"
+        ],
+        "hint": "Estados físicos usan To Be.",
+        "exp": "En inglés decimos \"I am hungry\" (estoy hambriento), nunca \"I have hungry\"."
+      },
+      {
+        "level": "B1",
+        "topic": "To Be (Pasado)",
+        "sentence": "Last night we ___ tired after work.",
+        "answer": "were",
+        "options": [
+          "was",
+          "were",
+          "are"
+        ],
+        "hint": "Pasado de To Be con \"we\".",
+        "exp": "Con You / We / They el pasado de To Be es \"were\"."
+      },
+      {
+        "level": "B1",
+        "topic": "To Be (Futuro)",
+        "sentence": "Don't worry, I ___ be on time tomorrow.",
+        "answer": "will",
+        "options": [
+          "will",
+          "am",
+          "do"
+        ],
+        "hint": "Promesa en futuro con To Be.",
+        "exp": "El futuro de To Be es \"will be\" para todas las personas."
       }
     ],
     "miniChallenges": [
@@ -3775,6 +3847,128 @@
         "w": "One hundred fifty thousand",
         "p": "/uan ján-dred fíf-ti záu-zand/",
         "tip": "150 + thousand"
+      }
+    ]
+  },
+  "toBeGuide": {
+    "tenses": {
+      "present": {
+        "label": "🟢 Presente (Soy / Estoy)",
+        "note": "Usa am (I), is (He/She/It) y are (You/We/They). En preguntas solo invierte el orden: Sujeto + To Be → To Be + Sujeto?",
+        "rows": [
+          {
+            "sub": "I",
+            "aff": "I am (I'm)",
+            "neg": "I am not (I'm not)",
+            "q": "Am I...?",
+            "ex": "I am ready. I am not tired. Am I late?"
+          },
+          {
+            "sub": "You",
+            "aff": "You are (You're)",
+            "neg": "You are not (aren't)",
+            "q": "Are you...?",
+            "ex": "You are smart. You aren't late. Are you happy?"
+          },
+          {
+            "sub": "He / She / It",
+            "aff": "She is (She's)",
+            "neg": "She is not (isn't)",
+            "q": "Is she...?",
+            "ex": "She is a doctor. She isn't at home. Is she busy?"
+          },
+          {
+            "sub": "We / They",
+            "aff": "We are (We're)",
+            "neg": "We are not (aren't)",
+            "q": "Are we...?",
+            "ex": "They are friends. They aren't here. Are they ready?"
+          }
+        ]
+      },
+      "past": {
+        "label": "⏪ Pasado (Era / Estaba)",
+        "note": "Solo hay DOS formas: WAS (I, He, She, It) y WERE (You, We, They). ¡No se usa did con To Be!",
+        "rows": [
+          {
+            "sub": "I / He / She / It",
+            "aff": "I was / She was",
+            "neg": "was not (wasn't)",
+            "q": "Was I / she...?",
+            "ex": "I was at home yesterday. She wasn't sick. Was he at work?"
+          },
+          {
+            "sub": "You / We / They",
+            "aff": "You were / They were",
+            "neg": "were not (weren't)",
+            "q": "Were you / they...?",
+            "ex": "We were very happy. They weren't late. Were you tired?"
+          }
+        ]
+      },
+      "future": {
+        "label": "🚀 Futuro (Seré / Estaré)",
+        "note": "Igual para TODAS las personas: will be / won't be (decisión/predicción) o am/is/are going to be (plan seguro).",
+        "rows": [
+          {
+            "sub": "Todas (Will)",
+            "aff": "I / She will be",
+            "neg": "will not be (won't be)",
+            "q": "Will you be...?",
+            "ex": "I will be there at eight. She won't be late. Will you be free tomorrow?"
+          },
+          {
+            "sub": "Plan (Going to)",
+            "aff": "I am going to be",
+            "neg": "I'm not going to be",
+            "q": "Are you going to be...?",
+            "ex": "I am going to be a great speaker. Are you going to be at home tonight?"
+          }
+        ]
+      }
+    },
+    "states": [
+      {
+        "icon": "🎂",
+        "title": "Edad",
+        "rule": "Nunca uses have para la edad.",
+        "en": "I am 25 years old. My brother is 18.",
+        "es": "Tengo 25 años. Mi hermano tiene 18."
+      },
+      {
+        "icon": "😊",
+        "title": "Emociones y Estados físicos",
+        "rule": "Hambre, sed, sueño, frío, calor y emociones usan To Be (no have).",
+        "en": "I am hungry and tired, but she is very happy.",
+        "es": "Tengo hambre y estoy cansado, pero ella está muy feliz."
+      },
+      {
+        "icon": "💼",
+        "title": "Profesiones e Identidad",
+        "rule": "Siempre lleva a/an antes de la profesión en singular.",
+        "en": "My mother is a nurse, and my uncle is a lawyer.",
+        "es": "Mi madre es enfermera y mi tío es abogado."
+      },
+      {
+        "icon": "🌎",
+        "title": "Origen y Nacionalidad",
+        "rule": "Usa from + país, o el gentilicio directo.",
+        "en": "I am from El Salvador. We are Salvadoran.",
+        "es": "Soy de El Salvador. Somos salvadoreños."
+      },
+      {
+        "icon": "📍",
+        "title": "Ubicación (Dónde estás)",
+        "rule": "Combínalo con at, in, on y preposiciones de lugar.",
+        "en": "Right now I am at home, and my keys are on the table.",
+        "es": "Ahora mismo estoy en casa y mis llaves están sobre la mesa."
+      },
+      {
+        "icon": "☀️",
+        "title": "Clima, Hora y Descripciones",
+        "rule": "Usa \"It is...\" para el clima y la hora.",
+        "en": "It is sunny today, and it is 8:00 PM.",
+        "es": "Está soleado hoy y son las 8:00 PM."
       }
     ]
   }

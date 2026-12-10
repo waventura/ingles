@@ -1759,6 +1759,136 @@ function speakRandomNumber() {
 }
 
 // ============================================================
+// B1 EXTRA: VERBO TO BE A FONDO (TIEMPOS, ESTADOS Y SIMULADOR)
+// ============================================================
+let currentToBeTense = 'present';
+
+function selectToBeTense(tense) {
+  currentToBeTense = tense;
+  document.querySelectorAll('.tobetense-btn').forEach(btn => {
+    const active = btn.dataset.tobetense === tense;
+    btn.className = active
+      ? 'tobetense-btn shrink-0 px-3 py-1.5 rounded-xl text-xs font-bold bg-indigo-600 text-white'
+      : 'tobetense-btn shrink-0 px-3 py-1.5 rounded-xl text-xs font-bold bg-slate-100 text-slate-700';
+  });
+  renderToBeTenseBox();
+}
+
+function renderToBeTenseBox() {
+  const el = document.getElementById('tobe-tense-box');
+  const guide = BASE_DATA.toBeGuide;
+  if (!el || !guide || !guide.tenses) return;
+  const t = guide.tenses[currentToBeTense] || guide.tenses.present;
+
+  el.innerHTML = `
+    <div class="bg-indigo-50/70 border border-indigo-200 rounded-xl p-2.5 text-[11px] text-indigo-900">
+      <strong>${escapeHtml(t.label)}:</strong> ${escapeHtml(t.note)}
+    </div>
+    <div class="overflow-x-auto rounded-xl border border-slate-200">
+      <table class="w-full text-left border-collapse text-xs">
+        <thead class="bg-slate-100 text-slate-600">
+          <tr>
+            <th class="p-2">Sujeto</th>
+            <th class="p-2">✅ Afirm.</th>
+            <th class="p-2">❌ Neg.</th>
+            <th class="p-2">❓ Preg.</th>
+            <th class="p-2 text-center">🔊</th>
+          </tr>
+        </thead>
+        <tbody class="divide-y divide-slate-200 bg-white">
+          ${(t.rows || []).map(r => `
+            <tr onclick="speak('${escapeAttr(r.ex)}')" class="hover:bg-indigo-50 cursor-pointer">
+              <td class="p-2 font-black text-indigo-700">${escapeHtml(r.sub)}</td>
+              <td class="p-2 font-semibold text-emerald-800">${escapeHtml(r.aff)}</td>
+              <td class="p-2 font-semibold text-rose-700">${escapeHtml(r.neg)}</td>
+              <td class="p-2 font-semibold text-blue-700">${escapeHtml(r.q)}</td>
+              <td class="p-2 text-center">🔊</td>
+            </tr>
+          `).join('')}
+        </tbody>
+      </table>
+    </div>
+  `;
+}
+
+function renderToBeStates() {
+  const el = document.getElementById('tobe-states-grid');
+  const states = (BASE_DATA.toBeGuide && BASE_DATA.toBeGuide.states) || [];
+  if (!el || !states.length) return;
+
+  el.innerHTML = states.map(s => `
+    <button onclick="speak('${escapeAttr(s.en)}')" class="text-left bg-slate-50 hover:bg-indigo-50 border border-slate-200 rounded-xl p-3 space-y-1 active:scale-[0.99] transition">
+      <div class="flex items-center justify-between gap-2">
+        <span class="font-extrabold text-indigo-800">${s.icon} ${escapeHtml(s.title)}</span>
+        <span class="shrink-0">🔊</span>
+      </div>
+      <div class="text-[11px] text-slate-500">${escapeHtml(s.rule)}</div>
+      <div class="text-xs font-bold text-slate-900">"${escapeHtml(s.en)}"</div>
+      <div class="text-[11px] text-slate-500">🇪🇸 ${escapeHtml(s.es)}</div>
+    </button>
+  `).join('');
+}
+
+function updateToBeSimulator() {
+  const sub = document.getElementById('tobe-sim-sub')?.value || 'I';
+  const tense = document.getElementById('tobe-sim-tense')?.value || 'present';
+  const form = document.getElementById('tobe-sim-form')?.value || 'aff';
+  const out = document.getElementById('tobe-sim-result');
+  if (!out) return;
+
+  const isSing3 = sub === 'He' || sub === 'She' || sub === 'It';
+  const complementEn = sub === 'It' ? 'sunny today' : 'ready for the class';
+  const complementEs = {
+    I: { present: 'listo para la clase', past: 'listo para la clase', future: 'listo para la clase' },
+    You: { present: 'listo para la clase', past: 'listo para la clase', future: 'listo para la clase' },
+    He: { present: 'listo para la clase', past: 'listo para la clase', future: 'listo para la clase' },
+    She: { present: 'lista para la clase', past: 'lista para la clase', future: 'lista para la clase' },
+    It: { present: 'soleado hoy', past: 'soleado ayer', future: 'soleado mañana' },
+    We: { present: 'listos para la clase', past: 'listos para la clase', future: 'listos para la clase' },
+    They: { present: 'listos para la clase', past: 'listos para la clase', future: 'listos para la clase' }
+  }[sub][tense];
+
+  const compTimeEn = sub === 'It'
+    ? (tense === 'past' ? 'sunny yesterday' : tense === 'future' ? 'sunny tomorrow' : 'sunny today')
+    : complementEn;
+
+  let en = '';
+  let es = '';
+  const esSubj = { I: 'Yo', You: 'Tú', He: 'Él', She: 'Ella', It: 'El día', We: 'Nosotros', They: 'Ellos' }[sub];
+
+  if (tense === 'present') {
+    const v = sub === 'I' ? 'am' : isSing3 ? 'is' : 'are';
+    const neg = sub === 'I' ? "am not (I'm not)" : isSing3 ? "isn't" : "aren't";
+    const esV = { I: 'estoy', You: 'estás', He: 'está', She: 'está', It: 'está', We: 'estamos', They: 'están' }[sub];
+    if (form === 'aff') { en = `${sub} ${v} ${compTimeEn}.`; es = `${esSubj} ${esV} ${complementEs}.`; }
+    else if (form === 'neg') { en = `${sub} ${sub === 'I' ? 'am not' : neg} ${compTimeEn}.`; es = `${esSubj} no ${esV} ${complementEs}.`; }
+    else { en = `${v[0].toUpperCase() + v.slice(1)} ${sub === 'I' ? 'I' : sub.toLowerCase()} ${compTimeEn}?`; es = `¿${esSubj} ${esV} ${complementEs}?`; }
+  } else if (tense === 'past') {
+    const v = (sub === 'I' || isSing3) ? 'was' : 'were';
+    const neg = v === 'was' ? "wasn't" : "weren't";
+    const esV = { I: 'estaba', You: 'estabas', He: 'estaba', She: 'estaba', It: 'estaba', We: 'estábamos', They: 'estaban' }[sub];
+    if (form === 'aff') { en = `${sub} ${v} ${compTimeEn}.`; es = `${esSubj} ${esV} ${complementEs}.`; }
+    else if (form === 'neg') { en = `${sub} ${neg} ${compTimeEn}.`; es = `${esSubj} no ${esV} ${complementEs}.`; }
+    else { en = `${v[0].toUpperCase() + v.slice(1)} ${sub === 'I' ? 'I' : sub.toLowerCase()} ${compTimeEn}?`; es = `¿${esSubj} ${esV} ${complementEs}?`; }
+  } else {
+    const esV = { I: 'estaré', You: 'estarás', He: 'estará', She: 'estará', It: 'estará', We: 'estaremos', They: 'estarán' }[sub];
+    if (form === 'aff') { en = `${sub} will be ${compTimeEn}.`; es = `${esSubj} ${esV} ${complementEs}.`; }
+    else if (form === 'neg') { en = `${sub} won't be ${compTimeEn}.`; es = `${esSubj} no ${esV} ${complementEs}.`; }
+    else { en = `Will ${sub === 'I' ? 'I' : sub.toLowerCase()} be ${compTimeEn}?`; es = `¿${esSubj} ${esV} ${complementEs}?`; }
+  }
+
+  out.innerHTML = `
+    <button onclick="speak('${escapeAttr(en)}')" class="w-full text-left bg-white hover:bg-indigo-50 border border-indigo-200 rounded-xl p-3 flex items-center justify-between gap-2 active:scale-[0.99] transition">
+      <div>
+        <div class="font-black text-indigo-900 text-sm">"${escapeHtml(en)}"</div>
+        <div class="text-[11px] text-slate-500 mt-0.5">🇪🇸 ${escapeHtml(es)}</div>
+      </div>
+      <span class="text-base shrink-0">🔊</span>
+    </button>
+  `;
+}
+
+// ============================================================
 // ARRANQUE INICIAL
 // ============================================================
 function renderAllDynamic() {
@@ -1770,6 +1900,9 @@ function renderAllDynamic() {
   renderClassroom();
   renderAlphabet();
   renderNumbers();
+  renderToBeTenseBox();
+  renderToBeStates();
+  updateToBeSimulator();
   renderPronounsTable();
   renderProfessions();
   renderVocabThemes();

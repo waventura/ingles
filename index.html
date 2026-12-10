@@ -447,23 +447,62 @@
         </div>
       </details>
 
-      <!-- B1 Tema 2 -->
+      <!-- B1 Tema 2: Verbo To Be a Fondo + Artículos -->
       <details class="bg-white rounded-2xl border border-slate-200 shadow-sm overflow-hidden">
         <summary class="p-4 flex items-center justify-between cursor-pointer select-none min-h-[56px]">
-          <span class="font-extrabold text-sm text-slate-900">2. Verbo To Be vs. Have y Artículos (A / An / The)</span>
+          <span class="font-extrabold text-sm text-slate-900">2. Verbo To Be a Fondo (Tiempos y Estados) + Artículos</span>
           <span class="chevron text-slate-400 text-xs">▼</span>
         </summary>
-        <div class="px-4 pb-4 space-y-3 text-xs sm:text-sm border-t border-slate-100 pt-3">
-          <div class="bg-rose-50 border border-rose-200 rounded-xl p-3 space-y-1">
-            <div class="font-extrabold text-rose-700 text-xs">⚠️ Truco de Oro: Edad con TO BE</div>
-            <p class="text-xs text-slate-700">En inglés <strong>NUNCA</strong> uses <em>have</em> para la edad. Usa <strong>am / is / are</strong>.</p>
-            <div class="flex flex-wrap gap-2 pt-1 text-xs">
-              <button onclick="speak('I am twenty-five years old.')" class="bg-emerald-100 text-emerald-800 font-bold px-2.5 py-1 rounded-lg">✅ I am 25 years old. 🔊</button>
-              <span class="bg-rose-100 text-rose-800 font-bold px-2.5 py-1 rounded-lg line-through">❌ I have 25 years.</span>
+        <div class="px-4 pb-4 space-y-4 text-xs border-t border-slate-100 pt-3">
+          <!-- A) Conjugación interactiva por tiempo -->
+          <div class="space-y-2">
+            <div class="font-extrabold text-indigo-800 text-xs sm:text-sm">⚡ Conjugación de To Be por Tiempo (Afirm / Neg / Preg)</div>
+            <div class="flex gap-1.5 overflow-x-auto no-scrollbar pb-0.5">
+              <button onclick="selectToBeTense('present')" data-tobetense="present" class="tobetense-btn shrink-0 px-3 py-1.5 rounded-xl text-xs font-bold bg-indigo-600 text-white">🟢 Presente</button>
+              <button onclick="selectToBeTense('past')" data-tobetense="past" class="tobetense-btn shrink-0 px-3 py-1.5 rounded-xl text-xs font-bold bg-slate-100 text-slate-700">⏪ Pasado</button>
+              <button onclick="selectToBeTense('future')" data-tobetense="future" class="tobetense-btn shrink-0 px-3 py-1.5 rounded-xl text-xs font-bold bg-slate-100 text-slate-700">🚀 Futuro</button>
             </div>
+            <div id="tobe-tense-box" class="space-y-2"></div>
           </div>
 
-          <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
+          <!-- B) Simulador interactivo de To Be -->
+          <div class="bg-gradient-to-br from-indigo-50 to-purple-50 border border-indigo-200 rounded-xl p-3.5 space-y-2.5">
+            <div class="font-extrabold text-indigo-900">🎛️ Simulador de To Be (Combina y escucha)</div>
+            <div class="grid grid-cols-3 gap-2">
+              <select id="tobe-sim-sub" onchange="updateToBeSimulator()" class="min-h-[40px] bg-white border border-indigo-200 rounded-xl px-2 py-1.5 font-bold text-slate-800">
+                <option value="I">I (Yo)</option>
+                <option value="You">You (Tú)</option>
+                <option value="He">He (Él)</option>
+                <option value="She">She (Ella)</option>
+                <option value="It">It (Eso)</option>
+                <option value="We">We (Nos.)</option>
+                <option value="They">They (Ellos)</option>
+              </select>
+              <select id="tobe-sim-tense" onchange="updateToBeSimulator()" class="min-h-[40px] bg-white border border-indigo-200 rounded-xl px-2 py-1.5 font-bold text-slate-800">
+                <option value="present">Presente</option>
+                <option value="past">Pasado</option>
+                <option value="future">Futuro</option>
+              </select>
+              <select id="tobe-sim-form" onchange="updateToBeSimulator()" class="min-h-[40px] bg-white border border-indigo-200 rounded-xl px-2 py-1.5 font-bold text-slate-800">
+                <option value="aff">✅ Afirm.</option>
+                <option value="neg">❌ Neg.</option>
+                <option value="q">❓ Preg.</option>
+              </select>
+            </div>
+            <div id="tobe-sim-result"></div>
+          </div>
+
+          <!-- C) 6 Estados y Usos Clave de To Be -->
+          <div class="space-y-2">
+            <div class="font-extrabold text-slate-900 text-xs sm:text-sm">🧭 ¿Cuándo usar To Be según el estado? (6 Casos Clave)</div>
+            <div class="bg-rose-50 border border-rose-200 rounded-xl p-2.5 text-[11px] text-rose-900">
+              <strong>⚠️ Regla clave para hispanohablantes:</strong> En español decimos <em>"tengo 25 años, tengo hambre, tengo sed, tengo frío, tengo sueño"</em>. En inglés <strong>TODO eso usa To Be</strong> (<em>I am 25, I am hungry, I am thirsty, I am cold, I am sleepy</em>), <strong>NUNCA "have"</strong>.
+            </div>
+            <div id="tobe-states-grid" class="grid grid-cols-1 sm:grid-cols-2 gap-2"></div>
+          </div>
+
+          <!-- D) Artículos A / An / The -->
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5 pt-2 border-t border-slate-100">
             <div class="bg-slate-50 p-3 rounded-xl border border-slate-200 space-y-1">
               <div class="font-extrabold text-indigo-700 text-xs">A vs. AN (por SONIDO inicial)</div>
               <p class="text-xs text-slate-600"><strong>A</strong> antes de sonido consonante: <em>a car, a university</em> (suena "yu").</p>
