@@ -1309,8 +1309,8 @@ function renderProfessions() {
   el.innerHTML = list.map(p => `
     <button onclick="speak('${escapeAttr(p.en + '. ' + p.ex)}')" class="min-h-[54px] text-left bg-slate-50 hover:bg-indigo-50 px-3 py-2 rounded-xl border border-slate-200 flex items-center justify-between gap-2 active:scale-95 transition">
       <div class="min-w-0">
-        <div class="font-extrabold text-indigo-700 truncate">${escapeHtml(p.en)}</div>
-        <div class="text-[11px] text-slate-500 truncate">${escapeHtml(p.es)}</div>
+        <div class="font-extrabold text-indigo-700">${escapeHtml(p.en)}</div>
+        <div class="text-[11px] text-slate-500">${escapeHtml(p.es)}</div>
       </div>
       <span class="shrink-0">🔊</span>
     </button>
@@ -1763,12 +1763,12 @@ function renderNumbers() {
 
   if (currentNumbersTab === 'basic') {
     el.innerHTML = `
-      <div class="grid grid-cols-3 sm:grid-cols-4 gap-1.5">
+      <div class="grid grid-cols-2 sm:grid-cols-4 gap-2">
         ${(nums.basic || []).map(item => `
           <button onclick="speak('${escapeAttr(item.n === '0' ? 'zero' : item.w)}')" class="min-h-[50px] bg-slate-50 hover:bg-purple-50 border border-slate-200 rounded-xl p-2 text-left flex items-center justify-between gap-1 active:scale-95 transition">
             <div class="min-w-0">
               <div class="font-black text-purple-700 text-sm leading-none">${escapeHtml(item.n)}</div>
-              <div class="text-[11px] font-semibold text-slate-600 truncate mt-0.5">${escapeHtml(item.w)}</div>
+              <div class="text-[11px] font-semibold text-slate-600 mt-0.5">${escapeHtml(item.w)}</div>
             </div>
             <span class="text-xs shrink-0">🔊</span>
           </button>
@@ -1782,13 +1782,13 @@ function renderNumbers() {
           <div><strong>⚠️ Truco de oro:</strong> <em>Hundred, Thousand y Million</em> <strong>NUNCA llevan "s"</strong> con un número delante (✅ <em>two hundred, ten thousand</em> • ❌ <em>two hundreds</em>).</div>
           <div><strong>Ojo con 40:</strong> Se escribe <strong>Forty</strong> (sin "u").</div>
         </div>
-        <div class="grid grid-cols-2 sm:grid-cols-3 gap-2">
+        <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-2">
           ${(nums.tensAndBig || []).map(item => `
             <button onclick="speak('${escapeAttr(item.w)}')" class="min-h-[58px] bg-slate-50 hover:bg-purple-50 border border-slate-200 rounded-xl px-3 py-2 text-left flex items-center justify-between gap-2 active:scale-95 transition">
               <div class="min-w-0">
                 <div class="font-black text-purple-700 text-sm leading-none">${escapeHtml(item.n)}</div>
                 <div class="text-[11px] font-bold text-slate-700 mt-0.5">${escapeHtml(item.w)}</div>
-                ${item.p ? `<div class="text-[10px] font-mono text-slate-400 truncate">${escapeHtml(item.p)}</div>` : ''}
+                ${item.p ? `<div class="text-[10px] font-mono text-slate-500">${escapeHtml(item.p)}</div>` : ''}
               </div>
               <span class="shrink-0">🔊</span>
             </button>
@@ -1821,7 +1821,7 @@ function renderNumbers() {
         </div>
         <div class="space-y-1.5">
           ${(nums.teenVsTy || []).map(pair => `
-            <div class="grid grid-cols-2 gap-2">
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-2">
               <button onclick="speak('${escapeAttr(pair.teenW)}')" class="min-h-[46px] bg-indigo-50/70 hover:bg-indigo-100 border border-indigo-200 rounded-xl px-3 py-2 flex items-center justify-between gap-1 active:scale-95 transition">
                 <span><strong class="text-indigo-800">${escapeHtml(pair.teenN)}</strong> ${escapeHtml(pair.teenW)}</span><span>🔊</span>
               </button>
@@ -1835,7 +1835,7 @@ function renderNumbers() {
     `;
   } else if (currentNumbersTab === 'ordinals') {
     el.innerHTML = `
-      <div class="grid grid-cols-2 sm:grid-cols-3 gap-2">
+      <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-2">
         ${(nums.ordinals || []).map(item => `
           <button onclick="speak('${escapeAttr(item.w)}')" class="min-h-[50px] bg-slate-50 hover:bg-indigo-50 border border-slate-200 rounded-xl px-3 py-2 text-left flex items-center justify-between gap-1 active:scale-95 transition">
             <div>

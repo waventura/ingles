@@ -18,6 +18,10 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
   <style>
+    html, body {
+      max-width: 100%;
+      overflow-x: hidden;
+    }
     body {
       font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
       -webkit-tap-highlight-color: transparent;
@@ -36,6 +40,22 @@
     details[open] .chevron { transform: rotate(180deg); }
     .chevron { transition: transform 0.2s ease; }
 
+    /* Prevención global de desbordamiento en flex/grid y textos largos */
+    main * { min-width: 0; }
+    main p, main div, main span, main button, main li, main td, main th, main summary {
+      overflow-wrap: break-word;
+    }
+    main .font-mono {
+      overflow-wrap: anywhere;
+    }
+    main button {
+      max-width: 100%;
+    }
+    main summary {
+      gap: 0.65rem;
+      line-height: 1.35;
+    }
+
     /* Safe areas para móviles modernos (iPhone / Android gestos) */
     .pb-safe { padding-bottom: calc(6.5rem + env(safe-area-inset-bottom)); }
     .nav-safe { padding-bottom: env(safe-area-inset-bottom); }
@@ -44,9 +64,14 @@
       .fab-safe { bottom: 1.5rem; }
     }
 
-    /* Evita el zoom automático en iOS/móvil al tocar inputs */
+    /* Escalado de tipografía cómoda para lectura en móvil + anti-zoom en inputs */
     @media (max-width: 640px) {
       input, textarea, select { font-size: 16px !important; }
+      main .text-\[10px\] { font-size: 0.78rem !important; line-height: 1.38 !important; }
+      main .text-\[11px\] { font-size: 0.85rem !important; line-height: 1.42 !important; }
+      main .text-xs { font-size: 0.93rem !important; line-height: 1.48 !important; }
+      main .text-sm { font-size: 1rem !important; line-height: 1.45 !important; }
+      nav .nav-btn { font-size: 11px !important; }
     }
   </style>
 </head>
@@ -119,7 +144,7 @@
         <div class="w-full h-2.5 bg-white/25 rounded-full overflow-hidden mt-4">
           <div id="progress-bar" class="h-full bg-amber-300 rounded-full transition-all duration-500" style="width: 0%"></div>
         </div>
-        <div class="grid grid-cols-3 gap-2 mt-4">
+        <div class="grid grid-cols-1 sm:grid-cols-3 gap-2 mt-4">
           <button onclick="switchTab('qbank')" id="home-qbank-btn" class="min-h-[44px] bg-white text-indigo-700 font-extrabold text-xs rounded-xl px-2 py-2 shadow-sm active:scale-95 transition">
             🎙️ 36 Preguntas
           </button>
@@ -296,7 +321,7 @@
             <p class="text-xs text-slate-500">Úsalos para unir tus ideas y sonar mucho más fluido.</p>
           </div>
         </div>
-        <div id="connectors-grid" class="grid grid-cols-2 sm:grid-cols-3 gap-2"></div>
+        <div id="connectors-grid" class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-2"></div>
       </div>
 
       <!-- Checklist de Progreso -->
@@ -412,7 +437,7 @@
               <div class="font-extrabold text-indigo-800 text-xs sm:text-sm">🔤 Abecedario en Inglés (Toca cada letra para escuchar)</div>
               <span class="text-[10px] font-bold px-2 py-0.5 rounded-full bg-amber-100 text-amber-800">Vocales resaltadas</span>
             </div>
-            <div id="alphabet-grid" class="grid grid-cols-4 sm:grid-cols-6 gap-1.5"></div>
+            <div id="alphabet-grid" class="grid grid-cols-3 sm:grid-cols-6 gap-2"></div>
 
             <!-- Pares confusos -->
             <div class="bg-rose-50 border border-rose-200 rounded-xl p-2.5 space-y-1">
@@ -553,7 +578,7 @@
           <!-- B) Simulador interactivo de To Be -->
           <div class="bg-gradient-to-br from-indigo-50 to-purple-50 border border-indigo-200 rounded-xl p-3.5 space-y-2.5">
             <div class="font-extrabold text-indigo-900">🎛️ Simulador de To Be (Combina y escucha)</div>
-            <div class="grid grid-cols-3 gap-2">
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-2">
               <select id="tobe-sim-sub" onchange="updateToBeSimulator()" class="min-h-[40px] bg-white border border-indigo-200 rounded-xl px-2 py-1.5 font-bold text-slate-800">
                 <option value="I">I (Yo)</option>
                 <option value="You">You (Tú)</option>
@@ -697,7 +722,7 @@
         <div class="px-4 pb-4 space-y-3 text-xs border-t border-slate-100 pt-3">
           <p class="text-slate-600">Toca cualquier profesión para escuchar su pronunciación y un ejemplo real.</p>
           <input id="professions-search" oninput="renderProfessions()" type="text" placeholder="Buscar profesión (ej. lawyer, plumber, doctor)..." class="w-full min-h-[42px] px-3 py-2 rounded-xl border border-slate-300 text-xs focus:outline-none focus:ring-2 focus:ring-indigo-500" />
-          <div id="professions-grid" class="grid grid-cols-2 sm:grid-cols-3 gap-2"></div>
+          <div id="professions-grid" class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-2"></div>
         </div>
       </details>
 
@@ -818,7 +843,7 @@
           <!-- Simulador Interactivo de Tiempos B2 -->
           <div class="bg-white rounded-xl p-3 border border-purple-200 space-y-2.5 mt-2">
             <div class="font-extrabold text-purple-900">🎛️ Simulador de Tiempos B2 (Combina y entiende el porqué)</div>
-            <div class="grid grid-cols-3 gap-2">
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-2">
               <select id="b2-sim-sub" onchange="updateB2Simulator()" class="min-h-[40px] bg-slate-50 border border-purple-200 rounded-xl px-2 py-1.5 font-bold text-slate-800">
                 <option value="I">I (Yo)</option>
                 <option value="She">She (Ella)</option>
@@ -995,7 +1020,7 @@
 
           <div class="space-y-2">
             <div class="font-extrabold text-slate-800">⏰ 17 Verbos Clave de Rutina Diaria (Toca para escuchar):</div>
-            <div id="routine-verbs-grid" class="grid grid-cols-2 sm:grid-cols-3 gap-2"></div>
+            <div id="routine-verbs-grid" class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-2"></div>
           </div>
         </div>
       </details>
@@ -1207,7 +1232,7 @@
         <!-- Progreso de los 5 audios -->
         <div class="space-y-1.5">
           <div class="text-xs font-bold text-indigo-200">Marca tus 5 audios grabados:</div>
-          <div id="homework-audios" class="grid grid-cols-5 gap-2"></div>
+          <div id="homework-audios" class="grid grid-cols-5 gap-1.5"></div>
         </div>
 
         <!-- Guion modelo con modo palabras clave -->
@@ -1287,7 +1312,7 @@
 
         <!-- Tarjeta volteable -->
         <div class="perspective-1000 max-w-md mx-auto">
-          <div id="flashcard-inner" onclick="flipCard()" class="relative w-full min-h-[230px] cursor-pointer transition-transform duration-500 transform-style-3d">
+          <div id="flashcard-inner" onclick="flipCard()" class="relative w-full min-h-[270px] cursor-pointer transition-transform duration-500 transform-style-3d">
             <!-- Frente -->
             <div class="absolute inset-0 backface-hidden bg-white rounded-3xl border-2 border-indigo-100 shadow-md p-6 flex flex-col items-center justify-center text-center space-y-3">
               <span id="fc-cat" class="px-3 py-0.5 rounded-full bg-indigo-50 text-indigo-700 text-[11px] font-bold">Categoría</span>
