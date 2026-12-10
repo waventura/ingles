@@ -81,7 +81,7 @@
   <!-- ENCABEZADO FIJO SUPERIOR                                  -->
   <!-- ========================================================= -->
   <header class="sticky top-0 z-40 bg-white/95 backdrop-blur-md border-b border-slate-200 shadow-sm">
-    <div class="max-w-4xl mx-auto px-4 h-16 flex items-center justify-between gap-2">
+    <div class="max-w-5xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between gap-2">
       <div class="flex items-center gap-2.5 min-w-0">
         <div class="w-9 h-9 rounded-xl bg-gradient-to-br from-indigo-600 to-purple-600 text-white flex items-center justify-center font-black text-sm shadow-md shrink-0">
           EN
@@ -117,7 +117,7 @@
   <!-- ========================================================= -->
   <!-- CONTENEDOR PRINCIPAL                                      -->
   <!-- ========================================================= -->
-  <main class="max-w-4xl mx-auto px-3.5 sm:px-6 pt-4 pb-safe space-y-5">
+  <main class="max-w-5xl mx-auto px-4 sm:px-6 pt-5 pb-safe space-y-5">
 
     <!-- ======================================================= -->
     <!-- PESTAÑA 1: INICIO & GUÍA PARA RESPONDER                 -->
@@ -234,14 +234,18 @@
       </details>
 
       <!-- FÓRMULA FÁCIL PARA RESPONDER CUALQUIER PREGUNTA -->
-      <div class="bg-white rounded-2xl border border-slate-200 shadow-sm p-4 sm:p-5 space-y-4">
-        <div class="flex items-center gap-2.5">
-          <span class="w-9 h-9 rounded-xl bg-amber-100 text-amber-700 flex items-center justify-center text-lg">💡</span>
-          <div>
-            <h3 class="font-extrabold text-slate-900 text-sm sm:text-base">Fórmula Fácil para Responder (45+ segundos)</h3>
-            <p class="text-xs text-slate-500">Usa siempre estos 4 pasos para nunca quedarte en blanco al hablar o escribir.</p>
+      <details class="bg-white rounded-2xl border border-slate-200 shadow-sm overflow-hidden">
+        <summary class="p-4 flex items-center justify-between cursor-pointer select-none min-h-[56px]">
+          <div class="flex items-center gap-2.5 min-w-0">
+            <span class="w-9 h-9 rounded-xl bg-amber-100 text-amber-700 flex items-center justify-center text-base shrink-0">💡</span>
+            <div class="min-w-0">
+              <div class="font-extrabold text-slate-900 text-sm leading-tight">Fórmula Fácil para Responder (45+ seg)</div>
+              <div class="text-[11px] text-slate-500">4 pasos + mapa rápido de tiempos según la pregunta</div>
+            </div>
           </div>
-        </div>
+          <span class="chevron text-slate-400 text-xs shrink-0 ml-2">▼</span>
+        </summary>
+        <div class="px-4 pb-4 space-y-4 border-t border-slate-100 pt-3">
 
         <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
           <div class="bg-indigo-50/70 border border-indigo-100 rounded-xl p-3">
@@ -311,32 +315,47 @@
             </table>
           </div>
         </div>
-      </div>
+        </div>
+      </details>
 
       <!-- BANCO DE CONECTORES Y FRASES SALVAVIDAS -->
-      <div class="bg-white rounded-2xl border border-slate-200 shadow-sm p-4 sm:p-5 space-y-3">
-        <div class="flex items-center justify-between gap-2">
-          <div>
-            <h3 class="font-extrabold text-slate-900 text-sm sm:text-base">🔗 Conectores Mágicos (Toca para escuchar)</h3>
-            <p class="text-xs text-slate-500">Úsalos para unir tus ideas y sonar mucho más fluido.</p>
+      <details class="bg-white rounded-2xl border border-slate-200 shadow-sm overflow-hidden">
+        <summary class="p-4 flex items-center justify-between cursor-pointer select-none min-h-[56px]">
+          <div class="flex items-center gap-2.5 min-w-0">
+            <span class="w-9 h-9 rounded-xl bg-sky-100 text-sky-700 flex items-center justify-center text-base shrink-0">🔗</span>
+            <div class="min-w-0">
+              <div class="font-extrabold text-slate-900 text-sm leading-tight">Conectores Mágicos (Audio 🔊)</div>
+              <div class="text-[11px] text-slate-500">First, Then, After that, Because, However, Besides...</div>
+            </div>
           </div>
+          <span class="chevron text-slate-400 text-xs shrink-0 ml-2">▼</span>
+        </summary>
+        <div class="px-4 pb-4 border-t border-slate-100 pt-3">
+          <div id="connectors-grid" class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-2"></div>
         </div>
-        <div id="connectors-grid" class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-2"></div>
-      </div>
+      </details>
 
       <!-- Checklist de Progreso -->
-      <div class="bg-white rounded-2xl border border-slate-200 shadow-sm p-4 sm:p-5 space-y-3">
-        <div class="flex items-center justify-between">
-          <div>
-            <h3 class="font-extrabold text-slate-900 text-sm sm:text-base">✅ Tu Lista de Temas (B1 &amp; B2)</h3>
-            <p class="text-xs text-slate-500">Marca cada tema cuando ya lo domines.</p>
+      <details class="bg-white rounded-2xl border border-slate-200 shadow-sm overflow-hidden">
+        <summary class="p-4 flex items-center justify-between cursor-pointer select-none min-h-[56px]">
+          <div class="flex items-center gap-2.5 min-w-0">
+            <span class="w-9 h-9 rounded-xl bg-emerald-100 text-emerald-700 flex items-center justify-center text-base shrink-0">✅</span>
+            <div class="min-w-0">
+              <div class="font-extrabold text-slate-900 text-sm leading-tight">Tu Lista de Temas (B1 &amp; B2)</div>
+              <div class="text-[11px] text-slate-500">Marca cada tema cuando ya lo domines</div>
+            </div>
           </div>
-          <button onclick="openModal()" class="text-xs font-bold text-indigo-600 bg-indigo-50 px-3 py-1.5 rounded-lg border border-indigo-100">
-            ＋ Nota / JSON
-          </button>
+          <span class="chevron text-slate-400 text-xs shrink-0 ml-2">▼</span>
+        </summary>
+        <div class="px-4 pb-4 space-y-3 border-t border-slate-100 pt-3">
+          <div class="flex justify-end">
+            <button onclick="openModal()" class="text-xs font-bold text-indigo-600 bg-indigo-50 px-3 py-1.5 rounded-lg border border-indigo-100">
+              ＋ Nota / Respaldo JSON
+            </button>
+          </div>
+          <div id="checklist-container" class="grid grid-cols-1 sm:grid-cols-2 gap-2"></div>
         </div>
-        <div id="checklist-container" class="grid grid-cols-1 sm:grid-cols-2 gap-2"></div>
-      </div>
+      </details>
 
       <!-- Notas Personalizadas del Usuario -->
       <div id="custom-notes-section" class="hidden bg-white rounded-2xl border border-slate-200 shadow-sm p-4 sm:p-5 space-y-3">
@@ -397,13 +416,20 @@
     <!-- PESTAÑA 3: MÓDULO B1                                    -->
     <!-- ======================================================= -->
     <section id="tab-b1" class="tab-panel hidden space-y-3">
-      <div class="bg-indigo-600 text-white rounded-2xl p-4 shadow-sm">
-        <h2 class="text-lg font-black">📘 Módulo B1 — Bases y Gramática Esencial</h2>
-        <p class="text-xs text-indigo-100 mt-0.5">Toca cada tema para desplegar la explicación, ejemplos con audio y trucos para evitar errores.</p>
+      <div class="bg-indigo-600 text-white rounded-2xl p-4 sm:p-5 shadow-sm">
+        <h2 class="text-lg font-black">📘 Módulo B1</h2>
+        <p class="text-xs text-indigo-100 mt-0.5">Elige entre Bases Esenciales o Ruta Intermedia CEFR y abre solo el tema que quieras practicar.</p>
       </div>
 
+      <div class="grid grid-cols-2 gap-1.5 bg-slate-200/80 p-1 rounded-2xl">
+        <button id="subtab-b1-basic" onclick="switchB1Sub('basic')" class="min-h-[44px] rounded-xl font-extrabold text-xs transition bg-white text-indigo-700 shadow-sm">📘 B1 Esencial</button>
+        <button id="subtab-b1-cefr" onclick="switchB1Sub('cefr')" class="min-h-[44px] rounded-xl font-extrabold text-xs transition text-slate-600">🎯 Intermedio CEFR</button>
+      </div>
+
+      <div id="b1-basic-view" class="space-y-3">
+
       <!-- Masterclass: ¿Cuándo usar qué? -->
-      <details open class="bg-gradient-to-br from-amber-50 to-orange-50 rounded-2xl border border-amber-200 shadow-sm overflow-hidden">
+      <details class="bg-gradient-to-br from-amber-50 to-orange-50 rounded-2xl border border-amber-200 shadow-sm overflow-hidden">
         <summary class="p-4 flex items-center justify-between cursor-pointer select-none min-h-[56px]">
           <span class="font-extrabold text-sm text-amber-950">🎯 Masterclass: ¿Cuándo usar qué? (Reglas de Oro)</span>
           <span class="chevron text-amber-700 text-xs">▼</span>
@@ -425,7 +451,7 @@
       </details>
 
       <!-- B1 Tema 0: Abecedario (A-Z) y Números -->
-      <details open class="bg-white rounded-2xl border border-slate-200 shadow-sm overflow-hidden">
+      <details class="bg-white rounded-2xl border border-slate-200 shadow-sm overflow-hidden">
         <summary class="p-4 flex items-center justify-between cursor-pointer select-none min-h-[56px]">
           <span class="font-extrabold text-sm text-slate-900">0. Abecedario (A–Z) y Números (Cardinales &amp; Ordinales)</span>
           <span class="chevron text-slate-400 text-xs">▼</span>
@@ -758,6 +784,9 @@
         </div>
       </details>
 
+      </div>
+
+      <div id="b1-cefr-view" class="hidden space-y-3">
       <!-- ===================================================== -->
       <!-- RUTA INTERMEDIA CEFR B1 (ESTÁNDAR INTERNACIONAL)      -->
       <!-- ===================================================== -->
@@ -809,19 +838,27 @@
           <div id="cefr-b1-vocab-grid" class="grid grid-cols-1 sm:grid-cols-2 gap-2"></div>
         </div>
       </details>
+      </div>
     </section>
 
     <!-- ======================================================= -->
     <!-- PESTAÑA 4: MÓDULO B2                                    -->
     <!-- ======================================================= -->
     <section id="tab-b2" class="tab-panel hidden space-y-3">
-      <div class="bg-purple-600 text-white rounded-2xl p-4 shadow-sm">
-        <h2 class="text-lg font-black">🚀 Módulo B2 — Fluidez, Tiempos, Modales y Preposiciones</h2>
-        <p class="text-xs text-purple-100 mt-0.5">Todo lo esencial de B2: rutinas, pasado simple, verbos irregulares, modales, comparativos y vocabulario con audio.</p>
+      <div class="bg-purple-600 text-white rounded-2xl p-4 sm:p-5 shadow-sm">
+        <h2 class="text-lg font-black">🚀 Módulo B2</h2>
+        <p class="text-xs text-purple-100 mt-0.5">Elige entre Fluidez Esencial o Ruta Avanzada CEFR y abre solo el tema que estés estudiando.</p>
       </div>
 
+      <div class="grid grid-cols-2 gap-1.5 bg-slate-200/80 p-1 rounded-2xl">
+        <button id="subtab-b2-basic" onclick="switchB2Sub('basic')" class="min-h-[44px] rounded-xl font-extrabold text-xs transition bg-white text-purple-700 shadow-sm">🚀 B2 Esencial</button>
+        <button id="subtab-b2-cefr" onclick="switchB2Sub('cefr')" class="min-h-[44px] rounded-xl font-extrabold text-xs transition text-slate-600">🏆 Avanzado CEFR</button>
+      </div>
+
+      <div id="b2-basic-view" class="space-y-3">
+
       <!-- Masterclass B2: Mapa de Fluidez -->
-      <details open class="bg-gradient-to-br from-purple-50 to-fuchsia-50 rounded-2xl border border-purple-200 shadow-sm overflow-hidden">
+      <details class="bg-gradient-to-br from-purple-50 to-fuchsia-50 rounded-2xl border border-purple-200 shadow-sm overflow-hidden">
         <summary class="p-4 flex items-center justify-between cursor-pointer select-none min-h-[56px]">
           <span class="font-extrabold text-sm text-purple-950">🧠 Masterclass B2: Mapa Rápido para Hablar con Fluidez</span>
           <span class="chevron text-purple-700 text-xs">▼</span>
@@ -1118,6 +1155,9 @@
         </div>
       </details>
 
+      </div>
+
+      <div id="b2-cefr-view" class="hidden space-y-3">
       <!-- ===================================================== -->
       <!-- RUTA INTERMEDIO ALTO CEFR B2 (ESTÁNDAR INTERNACIONAL) -->
       <!-- ===================================================== -->
@@ -1191,6 +1231,7 @@
           </table>
         </div>
       </details>
+      </div>
     </section>
 
     <!-- ======================================================= -->
@@ -1380,10 +1421,17 @@
         </div>
       </div>
 
-      <!-- Sub-vista: Refuerzo Activo (Ordena + Completa + Retos + Errores Comunes) -->
-      <div id="practice-reinforce-view" class="hidden space-y-5">
+      <!-- Sub-vista: Refuerzo Activo (con selector limpio para no saturar) -->
+      <div id="practice-reinforce-view" class="hidden space-y-4">
+        <div class="grid grid-cols-2 sm:grid-cols-4 gap-1.5 bg-slate-200/70 p-1 rounded-2xl">
+          <button id="refbtn-builder" onclick="switchReinforceSub('builder')" class="min-h-[40px] rounded-xl font-extrabold text-xs transition bg-white text-indigo-700 shadow-sm">🧩 Ordenar</button>
+          <button id="refbtn-fill" onclick="switchReinforceSub('fill')" class="min-h-[40px] rounded-xl font-extrabold text-xs transition text-slate-600">✍️ Completar</button>
+          <button id="refbtn-challenges" onclick="switchReinforceSub('challenges')" class="min-h-[40px] rounded-xl font-extrabold text-xs transition text-slate-600">🗣️ Retos</button>
+          <button id="refbtn-mistakes" onclick="switchReinforceSub('mistakes')" class="min-h-[40px] rounded-xl font-extrabold text-xs transition text-slate-600">⚠️ Errores</button>
+        </div>
+
         <!-- 0) Constructor Interactivo de Oraciones (Ordena las palabras) -->
-        <div class="bg-white rounded-2xl border border-slate-200 shadow-sm p-4 sm:p-5 space-y-3.5">
+        <div id="ref-builder-view" class="bg-white rounded-2xl border border-slate-200 shadow-sm p-4 sm:p-5 space-y-3.5">
           <div class="flex flex-wrap items-center justify-between gap-2">
             <div>
               <h3 class="font-extrabold text-sm sm:text-base text-slate-900">🧩 Ordena la Oración (Constructor Interactivo)</h3>
@@ -1419,7 +1467,7 @@
         </div>
 
         <!-- 1) Ejercicios de Completa el Espacio -->
-        <div class="bg-white rounded-2xl border border-slate-200 shadow-sm p-4 sm:p-5 space-y-3.5">
+        <div id="ref-fill-view" class="hidden bg-white rounded-2xl border border-slate-200 shadow-sm p-4 sm:p-5 space-y-3.5">
           <div class="flex flex-wrap items-center justify-between gap-2">
             <div>
               <h3 class="font-extrabold text-sm sm:text-base text-slate-900">✍️ Completa la Oración (Refuerzo Rápido)</h3>
@@ -1452,7 +1500,7 @@
         </div>
 
         <!-- 2) Reto Activo: Traduce y Habla -->
-        <div class="bg-white rounded-2xl border border-slate-200 shadow-sm p-4 sm:p-5 space-y-3">
+        <div id="ref-challenges-view" class="hidden bg-white rounded-2xl border border-slate-200 shadow-sm p-4 sm:p-5 space-y-3">
           <div>
             <h3 class="font-extrabold text-sm sm:text-base text-slate-900">🗣️ Reto Activo: Piensa y Dilo en Inglés</h3>
             <p class="text-xs text-slate-500">Intenta decir la frase en voz alta antes de revelar la respuesta y escucharla.</p>
@@ -1461,7 +1509,7 @@
         </div>
 
         <!-- 3) Errores Comunes (Español -> Inglés) -->
-        <div class="bg-white rounded-2xl border border-slate-200 shadow-sm p-4 sm:p-5 space-y-3">
+        <div id="ref-mistakes-view" class="hidden bg-white rounded-2xl border border-slate-200 shadow-sm p-4 sm:p-5 space-y-3">
           <div>
             <h3 class="font-extrabold text-sm sm:text-base text-slate-900">⚠️ Errores Comunes a Evitar (Español → Inglés)</h3>
             <p class="text-xs text-slate-500">Los fallos más frecuentes de B1/B2 y de tus clases de Classroom. Toca ✅ para escuchar.</p>

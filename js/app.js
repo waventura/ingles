@@ -204,6 +204,59 @@ function switchPracticeSub(sub) {
   });
 }
 
+function switchB1Sub(sub) {
+  const isBasic = sub === 'basic';
+  document.getElementById('b1-basic-view')?.classList.toggle('hidden', !isBasic);
+  document.getElementById('b1-cefr-view')?.classList.toggle('hidden', isBasic);
+  const bBasic = document.getElementById('subtab-b1-basic');
+  const bCefr = document.getElementById('subtab-b1-cefr');
+  if (bBasic) bBasic.className = isBasic
+    ? 'min-h-[44px] rounded-xl font-extrabold text-xs transition bg-white text-indigo-700 shadow-sm'
+    : 'min-h-[44px] rounded-xl font-extrabold text-xs transition text-slate-600';
+  if (bCefr) bCefr.className = !isBasic
+    ? 'min-h-[44px] rounded-xl font-extrabold text-xs transition bg-white text-sky-700 shadow-sm'
+    : 'min-h-[44px] rounded-xl font-extrabold text-xs transition text-slate-600';
+}
+
+function switchB2Sub(sub) {
+  const isBasic = sub === 'basic';
+  document.getElementById('b2-basic-view')?.classList.toggle('hidden', !isBasic);
+  document.getElementById('b2-cefr-view')?.classList.toggle('hidden', isBasic);
+  const bBasic = document.getElementById('subtab-b2-basic');
+  const bCefr = document.getElementById('subtab-b2-cefr');
+  if (bBasic) bBasic.className = isBasic
+    ? 'min-h-[44px] rounded-xl font-extrabold text-xs transition bg-white text-purple-700 shadow-sm'
+    : 'min-h-[44px] rounded-xl font-extrabold text-xs transition text-slate-600';
+  if (bCefr) bCefr.className = !isBasic
+    ? 'min-h-[44px] rounded-xl font-extrabold text-xs transition bg-white text-fuchsia-700 shadow-sm'
+    : 'min-h-[44px] rounded-xl font-extrabold text-xs transition text-slate-600';
+}
+
+function switchReinforceSub(sub) {
+  const views = {
+    builder: 'ref-builder-view',
+    fill: 'ref-fill-view',
+    challenges: 'ref-challenges-view',
+    mistakes: 'ref-mistakes-view'
+  };
+  const btns = {
+    builder: 'refbtn-builder',
+    fill: 'refbtn-fill',
+    challenges: 'refbtn-challenges',
+    mistakes: 'refbtn-mistakes'
+  };
+  Object.keys(views).forEach(k => {
+    const active = k === sub;
+    document.getElementById(views[k])?.classList.toggle('hidden', !active);
+    const btn = document.getElementById(btns[k]);
+    if (btn) {
+      btn.className = active
+        ? 'min-h-[40px] rounded-xl font-extrabold text-xs transition bg-white text-indigo-700 shadow-sm'
+        : 'min-h-[40px] rounded-xl font-extrabold text-xs transition text-slate-600';
+    }
+  });
+}
+
 // ============================================================
 // RENDERIZADO: INICIO (CONECTORES, CHECKLIST, NOTAS, BANNER)
 // ============================================================
