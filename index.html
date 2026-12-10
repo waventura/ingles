@@ -149,6 +149,65 @@
         </button>
       </div>
 
+      <!-- MAPA MENTAL FÁCIL: TO BE + LOS 4 TIEMPOS -->
+      <details class="bg-white rounded-2xl border border-indigo-200 shadow-sm overflow-hidden">
+        <summary class="p-4 flex items-center justify-between cursor-pointer select-none min-h-[56px] bg-gradient-to-r from-indigo-50/80 to-purple-50/70">
+          <div class="flex items-center gap-2.5 min-w-0">
+            <span class="w-9 h-9 rounded-xl bg-indigo-600 text-white flex items-center justify-center text-base shrink-0">🗺️</span>
+            <div class="min-w-0">
+              <div class="font-extrabold text-sm text-indigo-950 leading-tight">Mapa Mental Fácil: To Be + Los 4 Tiempos</div>
+              <div class="text-[11px] text-indigo-700 font-medium">Entiende todo el inglés en 1 minuto (toca para abrir)</div>
+            </div>
+          </div>
+          <span class="chevron text-indigo-500 text-xs shrink-0 ml-2">▼</span>
+        </summary>
+        <div class="p-4 space-y-3 text-xs border-t border-indigo-100">
+          <!-- Regla #1: Estado vs Acción -->
+          <div class="bg-amber-50 border border-amber-200 rounded-xl p-3 space-y-1">
+            <div class="font-black text-amber-900">🔑 Regla #1: ¿Es ESTADO o ACCIÓN?</div>
+            <p class="text-slate-700 leading-relaxed">
+              • <strong>ESTADO</strong> (quién soy, cómo estoy, edad, hambre, dónde estoy) → usa <strong>TO BE</strong> (<em>am/is/are • was/were • will be</em>). Trabaja solo: nunca lleva <em>do/does/did</em>.<br />
+              • <strong>ACCIÓN</strong> (trabajar, comer, estudiar, ir) → usa ese <strong>verbo de acción</strong>.
+            </p>
+          </div>
+
+          <!-- Los 4 Tiempos + Puente Perfecto -->
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-2">
+            <button onclick="speak('She studies English every day. Does she study every day?')" class="text-left bg-blue-50/70 hover:bg-blue-100/70 border border-blue-200 rounded-xl p-3 space-y-1 active:scale-[0.99] transition">
+              <div class="flex items-center justify-between"><strong class="text-blue-800">🔁 1. Presente Simple = RUTINA</strong><span>🔊</span></div>
+              <p class="text-[11px] text-slate-600">Costumbres (<em>every day, usually, always</em>). Auxiliar: <strong>do / does</strong>.</p>
+              <div class="font-bold text-slate-900">"She studies every day." <span class="font-normal text-slate-500">(Ella estudia cada día)</span></div>
+            </button>
+
+            <button onclick="speak('I am studying English right now.')" class="text-left bg-emerald-50/70 hover:bg-emerald-100/70 border border-emerald-200 rounded-xl p-3 space-y-1 active:scale-[0.99] transition">
+              <div class="flex items-center justify-between"><strong class="text-emerald-800">📸 2. Continuo = FOTO DE AHORA</strong><span>🔊</span></div>
+              <p class="text-[11px] text-slate-600">En este instante (<em>right now, today</em>). Fórmula: <strong>To Be + -ing</strong>.</p>
+              <div class="font-bold text-slate-900">"I am studying right now." <span class="font-normal text-slate-500">(Estoy estudiando ahora)</span></div>
+            </button>
+
+            <button onclick="speak('I went to work yesterday. I did not go on Sunday.')" class="text-left bg-rose-50/70 hover:bg-rose-100/70 border border-rose-200 rounded-xl p-3 space-y-1 active:scale-[0.99] transition">
+              <div class="flex items-center justify-between"><strong class="text-rose-800">⏪ 3. Pasado = HISTORIA CERRADA</strong><span>🔊</span></div>
+              <p class="text-[11px] text-slate-600">Ya terminó (<em>yesterday, last week</em>). Neg/Preg: <strong>did / didn't + verbo base</strong>.</p>
+              <div class="font-bold text-slate-900">"I went yesterday / I didn't go." <span class="font-normal text-slate-500">(Fui ayer / No fui)</span></div>
+            </button>
+
+            <button onclick="speak('I will help you! Tomorrow I am going to study English.')" class="text-left bg-purple-50/70 hover:bg-purple-100/70 border border-purple-200 rounded-xl p-3 space-y-1 active:scale-[0.99] transition">
+              <div class="flex items-center justify-between"><strong class="text-purple-800">🚀 4. Futuro = PLAN O DECISIÓN</strong><span>🔊</span></div>
+              <p class="text-[11px] text-slate-600"><strong>Will</strong> = decisión ahorita / promesa. <strong>Going to</strong> = plan ya agendado.</p>
+              <div class="font-bold text-slate-900">"I will help you / I am going to study."</div>
+            </button>
+          </div>
+
+          <button onclick="speak('I have studied English for two years.')" class="w-full text-left bg-sky-50 hover:bg-sky-100/70 border border-sky-200 rounded-xl p-3 flex items-center justify-between gap-2 active:scale-[0.99] transition">
+            <div class="space-y-0.5">
+              <div class="font-black text-sky-800">🌉 Puente a Intermedio — Presente Perfecto (Have / Has + Participio)</div>
+              <div class="text-[11px] text-slate-600">Conecta el pasado con hoy: <strong>"I have studied English for two years."</strong> (He estudiado 2 años y sigo hoy).</div>
+            </div>
+            <span class="shrink-0">🔊</span>
+          </button>
+        </div>
+      </details>
+
       <!-- FÓRMULA FÁCIL PARA RESPONDER CUALQUIER PREGUNTA -->
       <div class="bg-white rounded-2xl border border-slate-200 shadow-sm p-4 sm:p-5 space-y-4">
         <div class="flex items-center gap-2.5">
