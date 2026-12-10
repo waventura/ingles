@@ -654,6 +654,26 @@
         </div>
       </details>
 
+      <!-- B1 Tema Extra: 40 Verbos Más Cotidianos -->
+      <details class="bg-white rounded-2xl border border-slate-200 shadow-sm overflow-hidden">
+        <summary class="p-4 flex items-center justify-between cursor-pointer select-none min-h-[56px]">
+          <span class="font-extrabold text-sm text-slate-900">🗣️ 40 Verbos Más Cotidianos (Presente → Pasado + Audio 🔊)</span>
+          <span class="chevron text-slate-400 text-xs">▼</span>
+        </summary>
+        <div class="px-4 pb-4 space-y-3 text-xs border-t border-slate-100 pt-3">
+          <p class="text-slate-600">Los 40 verbos que más usarás todos los días, con su pasado, pronunciación aproximada y ejemplo real.</p>
+          <div class="flex gap-1.5 overflow-x-auto no-scrollbar pb-0.5">
+            <button onclick="setEverydayVerbCat('all')" data-evcat="all" class="evcat-btn shrink-0 px-3 py-1.5 rounded-xl text-xs font-bold bg-indigo-600 text-white">Todos (40)</button>
+            <button onclick="setEverydayVerbCat('casa')" data-evcat="casa" class="evcat-btn shrink-0 px-3 py-1.5 rounded-xl text-xs font-bold bg-slate-100 text-slate-700">🏠 Casa</button>
+            <button onclick="setEverydayVerbCat('comunicacion')" data-evcat="comunicacion" class="evcat-btn shrink-0 px-3 py-1.5 rounded-xl text-xs font-bold bg-slate-100 text-slate-700">💬 Comunicación</button>
+            <button onclick="setEverydayVerbCat('trabajo')" data-evcat="trabajo" class="evcat-btn shrink-0 px-3 py-1.5 rounded-xl text-xs font-bold bg-slate-100 text-slate-700">💼 Trabajo</button>
+            <button onclick="setEverydayVerbCat('movimiento')" data-evcat="movimiento" class="evcat-btn shrink-0 px-3 py-1.5 rounded-xl text-xs font-bold bg-slate-100 text-slate-700">🏃 Movimiento</button>
+          </div>
+          <input id="everyday-verbs-search" oninput="renderEverydayVerbs()" type="text" placeholder="Buscar verbo (ej. eat, entender, pagar, travel)..." class="w-full min-h-[42px] px-3 py-2 rounded-xl border border-slate-300 text-xs focus:outline-none focus:ring-2 focus:ring-indigo-500" />
+          <div id="everyday-verbs-grid" class="grid grid-cols-1 sm:grid-cols-2 gap-2"></div>
+        </div>
+      </details>
+
       <!-- ===================================================== -->
       <!-- RUTA INTERMEDIA CEFR B1 (ESTÁNDAR INTERNACIONAL)      -->
       <!-- ===================================================== -->

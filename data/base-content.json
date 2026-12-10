@@ -1525,6 +1525,62 @@
       "es": "Cumplir un plazo",
       "pron": "/mit a déd-lain/",
       "ex": "We worked together to meet the deadline."
+    },
+    {
+      "cat": "Verbos Cotidianos",
+      "en": "Understand → Understood",
+      "es": "Entender → Entendí",
+      "pron": "/an-der-stánd → an-der-stúd/",
+      "ex": "Now I understand how it works."
+    },
+    {
+      "cat": "Verbos Cotidianos",
+      "en": "Forget → Forgot",
+      "es": "Olvidar → Olvidé",
+      "pron": "/for-guét → for-gót/",
+      "ex": "I forgot my umbrella at home."
+    },
+    {
+      "cat": "Verbos Cotidianos",
+      "en": "Tell → Told",
+      "es": "Decir / Contar → Dije",
+      "pron": "/tel → tould/",
+      "ex": "She told me a funny story."
+    },
+    {
+      "cat": "Verbos Cotidianos",
+      "en": "Send → Sent",
+      "es": "Enviar → Envié",
+      "pron": "/send → sent/",
+      "ex": "I sent you a message earlier."
+    },
+    {
+      "cat": "Verbos Cotidianos",
+      "en": "Find → Found",
+      "es": "Encontrar → Encontré",
+      "pron": "/faind → faund/",
+      "ex": "He found a great job."
+    },
+    {
+      "cat": "Verbos Cotidianos",
+      "en": "Pay → Paid",
+      "es": "Pagar → Pagué",
+      "pron": "/pei → peid/",
+      "ex": "I paid with my card."
+    },
+    {
+      "cat": "Verbos Cotidianos",
+      "en": "Meet → Met",
+      "es": "Conocer / Reunirse → Conocí",
+      "pron": "/mit → met/",
+      "ex": "We met at the English class."
+    },
+    {
+      "cat": "Verbos Cotidianos",
+      "en": "Try → Tried",
+      "es": "Intentar → Intenté",
+      "pron": "/trai → traid/",
+      "ex": "I tried my best on the exam."
     }
   ],
   "quizBank": [
@@ -4756,5 +4812,367 @@
         "pron": "/strengzs and uík-ne-ses/"
       }
     ]
-  }
+  },
+  "everydayVerbs": [
+    {
+      "cat": "casa",
+      "base": "Eat",
+      "past": "Ate",
+      "es": "Comer",
+      "pron": "/it → eit/",
+      "ex": "I eat breakfast at 7:00 AM.",
+      "exEs": "Desayuno a las 7:00 AM."
+    },
+    {
+      "cat": "casa",
+      "base": "Drink",
+      "past": "Drank",
+      "es": "Beber / Tomar",
+      "pron": "/drink → drank/",
+      "ex": "She drinks water all day.",
+      "exEs": "Ella toma agua todo el día."
+    },
+    {
+      "cat": "casa",
+      "base": "Sleep",
+      "past": "Slept",
+      "es": "Dormir",
+      "pron": "/slip → slept/",
+      "ex": "I usually sleep eight hours.",
+      "exEs": "Normalmente duermo ocho horas."
+    },
+    {
+      "cat": "casa",
+      "base": "Clean",
+      "past": "Cleaned",
+      "es": "Limpiar",
+      "pron": "/klin → klind/",
+      "ex": "I clean my room on Saturdays.",
+      "exEs": "Limpio mi cuarto los sábados."
+    },
+    {
+      "cat": "casa",
+      "base": "Wash",
+      "past": "Washed",
+      "es": "Lavar",
+      "pron": "/uash → uasht/",
+      "ex": "Please wash your hands before eating.",
+      "exEs": "Por favor lávate las manos antes de comer."
+    },
+    {
+      "cat": "casa",
+      "base": "Open",
+      "past": "Opened",
+      "es": "Abrir",
+      "pron": "/óu-pen → óu-pend/",
+      "ex": "Open the window, please.",
+      "exEs": "Abre la ventana, por favor."
+    },
+    {
+      "cat": "casa",
+      "base": "Close",
+      "past": "Closed",
+      "es": "Cerrar",
+      "pron": "/klous → kloust/",
+      "ex": "Don't forget to close the door.",
+      "exEs": "No olvides cerrar la puerta."
+    },
+    {
+      "cat": "casa",
+      "base": "Turn on / off",
+      "past": "Turned on / off",
+      "es": "Encender / Apagar",
+      "pron": "/tern on / of/",
+      "ex": "Turn off the lights before bed.",
+      "exEs": "Apaga las luces antes de dormir."
+    },
+    {
+      "cat": "casa",
+      "base": "Rest",
+      "past": "Rested",
+      "es": "Descansar",
+      "pron": "/rest → rés-ted/",
+      "ex": "I rest on Sunday afternoon.",
+      "exEs": "Descanso el domingo por la tarde."
+    },
+    {
+      "cat": "casa",
+      "base": "Live",
+      "past": "Lived",
+      "es": "Vivir",
+      "pron": "/liv → livd/",
+      "ex": "I live with my family in El Salvador.",
+      "exEs": "Vivo con mi familia en El Salvador."
+    },
+    {
+      "cat": "comunicacion",
+      "base": "Say",
+      "past": "Said",
+      "es": "Decir (algo)",
+      "pron": "/sei → sed/",
+      "ex": "What did you say?",
+      "exEs": "¿Qué dijiste?"
+    },
+    {
+      "cat": "comunicacion",
+      "base": "Tell",
+      "past": "Told",
+      "es": "Contar / Decir (a alguien)",
+      "pron": "/tel → tould/",
+      "ex": "Tell me about your day.",
+      "exEs": "Cuéntame sobre tu día."
+    },
+    {
+      "cat": "comunicacion",
+      "base": "Ask",
+      "past": "Asked",
+      "es": "Preguntar / Pedir",
+      "pron": "/ask → askt/",
+      "ex": "Ask the teacher if you have questions.",
+      "exEs": "Pregúntale al profesor si tienes dudas."
+    },
+    {
+      "cat": "comunicacion",
+      "base": "Answer",
+      "past": "Answered",
+      "es": "Responder",
+      "pron": "/án-ser → án-serd/",
+      "ex": "I can answer that question in English.",
+      "exEs": "Puedo responder esa pregunta en inglés."
+    },
+    {
+      "cat": "comunicacion",
+      "base": "Listen (to)",
+      "past": "Listened",
+      "es": "Escuchar",
+      "pron": "/lí-sen → lí-send/",
+      "ex": "I listen to music every morning.",
+      "exEs": "Escucho música cada mañana."
+    },
+    {
+      "cat": "comunicacion",
+      "base": "Understand",
+      "past": "Understood",
+      "es": "Entender",
+      "pron": "/an-der-stánd → an-der-stúd/",
+      "ex": "Now I understand this rule much better.",
+      "exEs": "Ahora entiendo esta regla mucho mejor."
+    },
+    {
+      "cat": "comunicacion",
+      "base": "Remember",
+      "past": "Remembered",
+      "es": "Recordar",
+      "pron": "/ri-mém-ber → ri-mém-berd/",
+      "ex": "I remember your name.",
+      "exEs": "Recuerdo tu nombre."
+    },
+    {
+      "cat": "comunicacion",
+      "base": "Forget",
+      "past": "Forgot",
+      "es": "Olvidar",
+      "pron": "/for-guét → for-gót/",
+      "ex": "Don't forget to practice today.",
+      "exEs": "No olvides practicar hoy."
+    },
+    {
+      "cat": "comunicacion",
+      "base": "Need",
+      "past": "Needed",
+      "es": "Necesitar",
+      "pron": "/nid → ní-ded/",
+      "ex": "I need more practice with speaking.",
+      "exEs": "Necesito más práctica hablando."
+    },
+    {
+      "cat": "comunicacion",
+      "base": "Want",
+      "past": "Wanted",
+      "es": "Querer",
+      "pron": "/uant → uán-ted/",
+      "ex": "I want to speak English fluently.",
+      "exEs": "Quiero hablar inglés con fluidez."
+    },
+    {
+      "cat": "trabajo",
+      "base": "Learn",
+      "past": "Learned",
+      "es": "Aprender",
+      "pron": "/lern → lernd/",
+      "ex": "I learn new words every week.",
+      "exEs": "Aprendo palabras nuevas cada semana."
+    },
+    {
+      "cat": "trabajo",
+      "base": "Practice",
+      "past": "Practiced",
+      "es": "Practicar",
+      "pron": "/prák-tis → prák-tist/",
+      "ex": "We practice English for 30 minutes.",
+      "exEs": "Practicamos inglés durante 30 minutos."
+    },
+    {
+      "cat": "trabajo",
+      "base": "Read",
+      "past": "Read",
+      "es": "Leer",
+      "pron": "/rid → red/",
+      "ex": "I read a short article every night.",
+      "exEs": "Leo un artículo corto cada noche."
+    },
+    {
+      "cat": "trabajo",
+      "base": "Write",
+      "past": "Wrote",
+      "es": "Escribir",
+      "pron": "/rait → rout/",
+      "ex": "Write your own example in English.",
+      "exEs": "Escribe tu propio ejemplo en inglés."
+    },
+    {
+      "cat": "trabajo",
+      "base": "Send",
+      "past": "Sent",
+      "es": "Enviar",
+      "pron": "/send → sent/",
+      "ex": "I sent my homework on WhatsApp.",
+      "exEs": "Envié mi tarea por WhatsApp."
+    },
+    {
+      "cat": "trabajo",
+      "base": "Call",
+      "past": "Called",
+      "es": "Llamar",
+      "pron": "/kol → kold/",
+      "ex": "I will call you tonight.",
+      "exEs": "Te llamaré esta noche."
+    },
+    {
+      "cat": "trabajo",
+      "base": "Pay",
+      "past": "Paid",
+      "es": "Pagar",
+      "pron": "/pei → peid/",
+      "ex": "I paid the electric bill yesterday.",
+      "exEs": "Pagué el recibo de luz ayer."
+    },
+    {
+      "cat": "trabajo",
+      "base": "Buy",
+      "past": "Bought",
+      "es": "Comprar",
+      "pron": "/bai → bot/",
+      "ex": "We buy fresh fruit at the market.",
+      "exEs": "Compramos fruta fresca en el mercado."
+    },
+    {
+      "cat": "trabajo",
+      "base": "Help",
+      "past": "Helped",
+      "es": "Ayudar",
+      "pron": "/jelp → jelpt/",
+      "ex": "Can you help me with this exercise?",
+      "exEs": "¿Puedes ayudarme con este ejercicio?"
+    },
+    {
+      "cat": "trabajo",
+      "base": "Finish",
+      "past": "Finished",
+      "es": "Terminar",
+      "pron": "/fí-nish → fí-nisht/",
+      "ex": "I finish work at 5:00 PM.",
+      "exEs": "Termino de trabajar a las 5:00 PM."
+    },
+    {
+      "cat": "movimiento",
+      "base": "Walk",
+      "past": "Walked",
+      "es": "Caminar",
+      "pron": "/uok → uokt/",
+      "ex": "I walk to the park in the afternoon.",
+      "exEs": "Camino al parque por la tarde."
+    },
+    {
+      "cat": "movimiento",
+      "base": "Run",
+      "past": "Ran",
+      "es": "Correr",
+      "pron": "/ran → ran/",
+      "ex": "He runs every morning for exercise.",
+      "exEs": "Él corre cada mañana para hacer ejercicio."
+    },
+    {
+      "cat": "movimiento",
+      "base": "Drive",
+      "past": "Drove",
+      "es": "Manejar / Conducir",
+      "pron": "/draiv → drouv/",
+      "ex": "My dad drives to work early.",
+      "exEs": "Mi papá maneja al trabajo temprano."
+    },
+    {
+      "cat": "movimiento",
+      "base": "Wait (for)",
+      "past": "Waited",
+      "es": "Esperar",
+      "pron": "/ueit → uéi-ted/",
+      "ex": "I wait for the bus at the corner.",
+      "exEs": "Espero el bus en la esquina."
+    },
+    {
+      "cat": "movimiento",
+      "base": "Meet",
+      "past": "Met",
+      "es": "Conocer / Reunirse",
+      "pron": "/mit → met/",
+      "ex": "Nice to meet you!",
+      "exEs": "¡Mucho gusto en conocerte!"
+    },
+    {
+      "cat": "movimiento",
+      "base": "Visit",
+      "past": "Visited",
+      "es": "Visitar",
+      "pron": "/ví-zit → ví-zi-ted/",
+      "ex": "We visit my grandparents on Sundays.",
+      "exEs": "Visitamos a mis abuelos los domingos."
+    },
+    {
+      "cat": "movimiento",
+      "base": "Travel",
+      "past": "Traveled",
+      "es": "Viajar",
+      "pron": "/trá-vel → trá-veld/",
+      "ex": "I want to travel to another country.",
+      "exEs": "Quiero viajar a otro país."
+    },
+    {
+      "cat": "movimiento",
+      "base": "Find",
+      "past": "Found",
+      "es": "Encontrar",
+      "pron": "/faind → faund/",
+      "ex": "I finally found my keys!",
+      "exEs": "¡Finalmente encontré mis llaves!"
+    },
+    {
+      "cat": "movimiento",
+      "base": "Use",
+      "past": "Used",
+      "es": "Usar",
+      "pron": "/ius → iust/",
+      "ex": "I use my phone to study English.",
+      "exEs": "Uso mi celular para estudiar inglés."
+    },
+    {
+      "cat": "movimiento",
+      "base": "Try",
+      "past": "Tried",
+      "es": "Intentar / Probar",
+      "pron": "/trai → traid/",
+      "ex": "Always try to speak in full sentences.",
+      "exEs": "Siempre intenta hablar con oraciones completas."
+    }
+  ]
 }

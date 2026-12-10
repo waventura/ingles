@@ -2108,6 +2108,51 @@ function renderCefrModules() {
 }
 
 // ============================================================
+// 40 VERBOS MÁS COTIDIANOS (BUSCABLE Y POR CATEGORÍA)
+// ============================================================
+let currentEverydayVerbCat = 'all';
+
+function setEverydayVerbCat(cat) {
+  currentEverydayVerbCat = cat;
+  document.querySelectorAll('.evcat-btn').forEach(btn => {
+    const active = btn.dataset.evcat === cat;
+    btn.className = active
+      ? 'evcat-btn shrink-0 px-3 py-1.5 rounded-xl text-xs font-bold bg-indigo-600 text-white'
+      : 'evcat-btn shrink-0 px-3 py-1.5 rounded-xl text-xs font-bold bg-slate-100 text-slate-700';
+  });
+  renderEverydayVerbs();
+}
+
+function renderEverydayVerbs() {
+  const el = document.getElementById('everyday-verbs-grid');
+  if (!el) return;
+  const q = (document.getElementById('everyday-verbs-search')?.value || '').toLowerCase().trim();
+  const list = (BASE_DATA.everydayVerbs || []).filter(v => {
+    const matchCat = currentEverydayVerbCat === 'all' || v.cat === currentEverydayVerbCat;
+    if (!matchCat) return false;
+    return !q ||
+      v.base.toLowerCase().includes(q) ||
+      v.past.toLowerCase().includes(q) ||
+      v.es.toLowerCase().includes(q);
+  });
+  if (!list.length) {
+    el.innerHTML = '<p class="col-span-full text-slate-400 text-xs py-2">No se encontraron verbos.</p>';
+    return;
+  }
+  el.innerHTML = list.map(v => `
+    <button onclick="speak('${escapeAttr(v.base.replace(/\s*\(.*?\)/g, '') + '. ' + v.ex)}')" class="min-h-[66px] text-left bg-slate-50 hover:bg-indigo-50 p-3 rounded-xl border border-slate-200 flex items-center justify-between gap-2 active:scale-[0.99] transition">
+      <div class="space-y-0.5 min-w-0">
+        <div class="font-extrabold text-indigo-800">${escapeHtml(v.base)} → <span class="text-purple-700">${escapeHtml(v.past)}</span> <span class="font-semibold text-slate-500">(${escapeHtml(v.es)})</span></div>
+        <div class="text-[10px] font-mono text-purple-700">🗣️ ${escapeHtml(v.pron)}</div>
+        <div class="text-[11px] italic text-slate-700">"${escapeHtml(v.ex)}"</div>
+        <div class="text-[10px] text-slate-500">🇪🇸 ${escapeHtml(v.exEs)}</div>
+      </div>
+      <span class="shrink-0">🔊</span>
+    </button>
+  `).join('');
+}
+
+// ============================================================
 // ARRANQUE INICIAL
 // ============================================================
 function renderAllDynamic() {
@@ -2125,6 +2170,7 @@ function renderAllDynamic() {
   renderPronounsTable();
   renderProfessions();
   renderVocabThemes();
+  renderEverydayVerbs();
   updateAppSteps();
   renderPrepositions();
   renderExtraIdioms();
