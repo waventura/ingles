@@ -1676,12 +1676,30 @@ function renderB2Extra() {
 // ============================================================
 // B1 EXTRA: ABECEDARIO (A-Z), DELETREADOR Y NÚMEROS
 // ============================================================
+const LETTER_TTS = {
+  A: 'ay', B: 'bee', C: 'see', D: 'dee', E: 'ee', F: 'ef', G: 'jee',
+  H: 'aych', I: 'eye', J: 'jay', K: 'kay', L: 'el', M: 'em', N: 'en',
+  O: 'oh', P: 'pee', Q: 'cue', R: 'are', S: 'ess', T: 'tee', U: 'you',
+  V: 'vee', W: 'double you', X: 'ex', Y: 'why', Z: 'zee'
+};
+
+function speakLetter(letter) {
+  const up = String(letter || '').trim().toUpperCase();
+  speak(LETTER_TTS[up] || up.toLowerCase());
+}
+
+function speakLetterPair(l1, l2) {
+  const a = LETTER_TTS[String(l1).toUpperCase()] || l1;
+  const b = LETTER_TTS[String(l2).toUpperCase()] || l2;
+  speak(`${a}. ${b}.`);
+}
+
 function renderAlphabet() {
   const el = document.getElementById('alphabet-grid');
   if (!el) return;
   const letters = BASE_DATA.alphabet || [];
   el.innerHTML = letters.map(item => `
-    <button onclick="speak('${escapeAttr(item.l)}')" class="min-h-[54px] rounded-xl border p-2 text-center flex flex-col items-center justify-center active:scale-95 transition ${item.v ? 'bg-amber-50 border-amber-300 hover:bg-amber-100' : 'bg-slate-50 border-slate-200 hover:bg-indigo-50'}">
+    <button onclick="speakLetter('${escapeAttr(item.l)}')" class="min-h-[54px] rounded-xl border p-2 text-center flex flex-col items-center justify-center active:scale-95 transition ${item.v ? 'bg-amber-50 border-amber-300 hover:bg-amber-100' : 'bg-slate-50 border-slate-200 hover:bg-indigo-50'}">
       <span class="text-base font-black ${item.v ? 'text-amber-800' : 'text-indigo-700'} leading-none">${escapeHtml(item.l)}</span>
       <span class="text-[10px] font-mono text-slate-500 mt-1">${escapeHtml(item.p)}</span>
     </button>
@@ -1710,7 +1728,7 @@ function spellOutWord() {
       spokenParts.push(symbols[ch]);
       displayParts.push(`${ch === ' ' ? '␣' : ch}(${symbols[ch]})`);
     } else if (map[up]) {
-      spokenParts.push(up);
+      spokenParts.push(LETTER_TTS[up] || up.toLowerCase());
       displayParts.push(`${up} ${map[up]}`);
     } else {
       spokenParts.push(ch);
