@@ -3574,43 +3574,63 @@
     "tensAndBig": [
       {
         "n": "30",
-        "w": "Thirty"
+        "w": "Thirty",
+        "p": "/zér-ti/"
       },
       {
         "n": "40",
-        "w": "Forty"
+        "w": "Forty",
+        "p": "/fór-ti/"
       },
       {
         "n": "50",
-        "w": "Fifty"
+        "w": "Fifty",
+        "p": "/fíf-ti/"
       },
       {
         "n": "60",
-        "w": "Sixty"
+        "w": "Sixty",
+        "p": "/síks-ti/"
       },
       {
         "n": "70",
-        "w": "Seventy"
+        "w": "Seventy",
+        "p": "/sé-ven-ti/"
       },
       {
         "n": "80",
-        "w": "Eighty"
+        "w": "Eighty",
+        "p": "/éi-ti/"
       },
       {
         "n": "90",
-        "w": "Ninety"
+        "w": "Ninety",
+        "p": "/náin-ti/"
       },
       {
         "n": "100",
-        "w": "One hundred"
+        "w": "One hundred",
+        "p": "/uan ján-dred/"
       },
       {
         "n": "1,000",
-        "w": "One thousand"
+        "w": "One thousand",
+        "p": "/uan záu-zand/"
+      },
+      {
+        "n": "10,000",
+        "w": "Ten thousand",
+        "p": "/ten záu-zand/"
+      },
+      {
+        "n": "100,000",
+        "w": "One hundred thousand",
+        "p": "/uan ján-dred záu-zand/"
       },
       {
         "n": "1,000,000",
-        "w": "One million"
+        "w": "One million",
+        "p": "/uan mí-lion/"
       }
     ],
     "teenVsTy": [
@@ -3705,6 +3725,56 @@
       {
         "n": "31st",
         "w": "Thirty-first"
+      }
+    ],
+    "bigExamples": [
+      {
+        "n": "105",
+        "w": "One hundred five",
+        "p": "/uan ján-dred fáiv/",
+        "tip": "100 + 5"
+      },
+      {
+        "n": "250",
+        "w": "Two hundred fifty",
+        "p": "/tu ján-dred fíf-ti/",
+        "tip": "200 + 50"
+      },
+      {
+        "n": "580",
+        "w": "Five hundred eighty",
+        "p": "/fáiv ján-dred éi-ti/",
+        "tip": "500 + 80"
+      },
+      {
+        "n": "1,200",
+        "w": "One thousand two hundred",
+        "p": "/uan záu-zand tu ján-dred/",
+        "tip": "1,000 + 200"
+      },
+      {
+        "n": "2,026",
+        "w": "Two thousand twenty-six",
+        "p": "/tu záu-zand tuén-ti siks/",
+        "tip": "En años también: twenty twenty-six"
+      },
+      {
+        "n": "10,500",
+        "w": "Ten thousand five hundred",
+        "p": "/ten záu-zand fáiv ján-dred/",
+        "tip": "10,000 + 500"
+      },
+      {
+        "n": "25,000",
+        "w": "Twenty-five thousand",
+        "p": "/tuén-ti fáiv záu-zand/",
+        "tip": "25 + thousand"
+      },
+      {
+        "n": "150,000",
+        "w": "One hundred fifty thousand",
+        "p": "/uan ján-dred fíf-ti záu-zand/",
+        "tip": "150 + thousand"
       }
     ]
   }

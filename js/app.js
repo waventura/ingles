@@ -1667,21 +1667,40 @@ function renderNumbers() {
     `;
   } else if (currentNumbersTab === 'tens') {
     el.innerHTML = `
-      <div class="space-y-2">
-        <div class="bg-amber-50 border border-amber-200 rounded-xl p-2 text-[11px] text-amber-900">
-          <strong>⚠️ Ojo con 40:</strong> Se escribe <strong>Forty</strong> (sin "u"), a diferencia de <em>Four</em> (4) y <em>Fourteen</em> (14).
+      <div class="space-y-2.5">
+        <div class="bg-amber-50 border border-amber-200 rounded-xl p-2.5 text-[11px] text-amber-900 space-y-1">
+          <div><strong>⚠️ Truco de oro:</strong> <em>Hundred, Thousand y Million</em> <strong>NUNCA llevan "s"</strong> con un número delante (✅ <em>two hundred, ten thousand</em> • ❌ <em>two hundreds</em>).</div>
+          <div><strong>Ojo con 40:</strong> Se escribe <strong>Forty</strong> (sin "u").</div>
         </div>
         <div class="grid grid-cols-2 sm:grid-cols-3 gap-2">
           ${(nums.tensAndBig || []).map(item => `
-            <button onclick="speak('${escapeAttr(item.w)}')" class="min-h-[52px] bg-slate-50 hover:bg-purple-50 border border-slate-200 rounded-xl px-3 py-2 text-left flex items-center justify-between gap-2 active:scale-95 transition">
-              <div>
+            <button onclick="speak('${escapeAttr(item.w)}')" class="min-h-[58px] bg-slate-50 hover:bg-purple-50 border border-slate-200 rounded-xl px-3 py-2 text-left flex items-center justify-between gap-2 active:scale-95 transition">
+              <div class="min-w-0">
                 <div class="font-black text-purple-700 text-sm leading-none">${escapeHtml(item.n)}</div>
-                <div class="text-[11px] font-semibold text-slate-600 mt-0.5">${escapeHtml(item.w)}</div>
+                <div class="text-[11px] font-bold text-slate-700 mt-0.5">${escapeHtml(item.w)}</div>
+                ${item.p ? `<div class="text-[10px] font-mono text-slate-400 truncate">${escapeHtml(item.p)}</div>` : ''}
               </div>
               <span class="shrink-0">🔊</span>
             </button>
           `).join('')}
         </div>
+        ${Array.isArray(nums.bigExamples) && nums.bigExamples.length ? `
+          <div class="space-y-1.5 pt-1">
+            <div class="font-extrabold text-indigo-800 text-xs">🧩 Ejemplos combinados (toca para escuchar):</div>
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-2">
+              ${nums.bigExamples.map(ex => `
+                <button onclick="speak('${escapeAttr(ex.w)}')" class="min-h-[56px] bg-indigo-50/60 hover:bg-indigo-100/70 border border-indigo-200 rounded-xl px-3 py-2 text-left flex items-center justify-between gap-2 active:scale-[0.99] transition">
+                  <div class="min-w-0">
+                    <div class="font-black text-indigo-800 text-xs">${escapeHtml(ex.n)} <span class="font-bold text-slate-800">→ ${escapeHtml(ex.w)}</span></div>
+                    <div class="text-[10px] font-mono text-indigo-700/80">${escapeHtml(ex.p)}</div>
+                    <div class="text-[10px] text-slate-500">${escapeHtml(ex.tip)}</div>
+                  </div>
+                  <span class="shrink-0">🔊</span>
+                </button>
+              `).join('')}
+            </div>
+          </div>
+        ` : ''}
       </div>
     `;
   } else if (currentNumbersTab === 'teenty') {
