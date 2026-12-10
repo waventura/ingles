@@ -3484,56 +3484,72 @@
         "es": "Qué / Cuál",
         "use": "Cosas, acciones, información",
         "q": "What do you do in your free time?",
-        "a": "I listen to music and study English."
+        "a": "I listen to music and study English.",
+        "pron": "/uat du iu du in ior fri taim?/",
+        "aEs": "¿Qué haces en tu tiempo libre? → Escucho música y estudio inglés."
       },
       {
         "wh": "Where",
         "es": "Dónde",
         "use": "Lugares y ubicación",
         "q": "Where does your sister live?",
-        "a": "She lives near the park."
+        "a": "She lives near the park.",
+        "pron": "/uer das ior sís-ter liv?/",
+        "aEs": "¿Dónde vive tu hermana? → Ella vive cerca del parque."
       },
       {
         "wh": "When",
         "es": "Cuándo",
         "use": "Tiempo, días, fechas",
         "q": "When do you start your English class?",
-        "a": "I start at 8:00 PM on Mondays."
+        "a": "I start at 8:00 PM on Mondays.",
+        "pron": "/uen du iu start ior íng-lish klas?/",
+        "aEs": "¿Cuándo empieza tu clase de inglés? → Empiezo a las 8:00 PM los lunes."
       },
       {
         "wh": "Who",
         "es": "Quién",
         "use": "Personas",
         "q": "Who do you live with?",
-        "a": "I live with my parents."
+        "a": "I live with my parents.",
+        "pron": "/ju du iu liv uiz?/",
+        "aEs": "¿Con quién vives? → Vivo con mis padres."
       },
       {
         "wh": "Why",
         "es": "Por qué",
         "use": "Razones (se responde con because)",
         "q": "Why are you learning English?",
-        "a": "Because it opens better job opportunities."
+        "a": "Because it opens better job opportunities.",
+        "pron": "/uai ar iu lér-ning íng-lish?/",
+        "aEs": "¿Por qué estás aprendiendo inglés? → Porque abre mejores oportunidades laborales."
       },
       {
         "wh": "How",
         "es": "Cómo",
         "use": "Manera, estado o pasos",
         "q": "How do you go to work?",
-        "a": "I usually take the bus."
+        "a": "I usually take the bus.",
+        "pron": "/jau du iu gou tu uork?/",
+        "aEs": "¿Cómo vas al trabajo? → Normalmente tomo el bus."
       },
       {
         "wh": "How often",
         "es": "Con qué frecuencia",
         "use": "Hábitos y rutinas",
         "q": "How often do you practice English?",
-        "a": "I practice every day for 20 minutes."
+        "a": "I practice every day for 20 minutes.",
+        "pron": "/jau ó-fen du iu prák-tis íng-lish?/",
+        "aEs": "¿Con qué frecuencia practicas inglés? → Practico todos los días 20 minutos."
       },
       {
         "wh": "How much / many",
         "es": "Cuánto / Cuántos",
         "use": "Cantidad (much = incontable, many = contable)",
         "q": "How many brothers do you have?",
-        "a": "I have two brothers."
+        "a": "I have two brothers.",
+        "pron": "/jau mé-ni brá-ders du iu jav?/",
+        "aEs": "¿Cuántos hermanos tienes? → Tengo dos hermanos."
       }
     ],
     "frequencyAdverbs": [
@@ -3541,37 +3557,49 @@
         "word": "Always",
         "pct": 100,
         "es": "Siempre",
-        "ex": "I always brush my teeth after breakfast."
+        "ex": "I always brush my teeth after breakfast.",
+        "pron": "/ól-ueis/ → /ai ól-ueis brash mai tiz áf-ter brék-fast/",
+        "exEs": "Siempre me cepillo los dientes después de desayunar."
       },
       {
         "word": "Usually",
         "pct": 80,
         "es": "Normalmente",
-        "ex": "She usually wakes up at 6:00 AM."
+        "ex": "She usually wakes up at 6:00 AM.",
+        "pron": "/iú-shua-li/ → /shi iú-shua-li ueiks ap at siks ei-em/",
+        "exEs": "Ella normalmente se despierta a las 6:00 AM."
       },
       {
         "word": "Often",
         "pct": 65,
         "es": "A menudo / Seguido",
-        "ex": "We often eat pupusas on weekends."
+        "ex": "We often eat pupusas on weekends.",
+        "pron": "/ó-fen/ → /ui ó-fen it pu-pú-sas on uík-ends/",
+        "exEs": "A menudo comemos pupusas los fines de semana."
       },
       {
         "word": "Sometimes",
         "pct": 50,
         "es": "A veces",
-        "ex": "Sometimes I watch movies in English."
+        "ex": "Sometimes I watch movies in English.",
+        "pron": "/sám-taims/ → /sám-taims ai uach mú-vis in íng-lish/",
+        "exEs": "A veces veo películas en inglés."
       },
       {
         "word": "Rarely",
         "pct": 15,
         "es": "Rara vez",
-        "ex": "He rarely drinks soda."
+        "ex": "He rarely drinks soda.",
+        "pron": "/rér-li/ → /ji rér-li drinks sóu-da/",
+        "exEs": "Él rara vez toma soda."
       },
       {
         "word": "Never",
         "pct": 0,
         "es": "Nunca",
-        "ex": "They are never late for class."
+        "ex": "They are never late for class.",
+        "pron": "/né-ver/ → /dei ar né-ver leit for klas/",
+        "exEs": "Ellos nunca llegan tarde a clase."
       }
     ],
     "irregularVerbs": [
@@ -3579,121 +3607,161 @@
         "base": "Go",
         "past": "Went",
         "es": "Ir",
-        "ex": "Yesterday I went to the supermarket."
+        "ex": "Yesterday I went to the supermarket.",
+        "pron": "/gou → uent/",
+        "exEs": "Ayer fui al supermercado."
       },
       {
         "base": "Eat",
         "past": "Ate",
         "es": "Comer",
-        "ex": "We ate pizza last night."
+        "ex": "We ate pizza last night.",
+        "pron": "/it → eit/",
+        "exEs": "Comimos pizza anoche."
       },
       {
         "base": "Have",
         "past": "Had",
         "es": "Tener / Comer",
-        "ex": "I had a great weekend with my family."
+        "ex": "I had a great weekend with my family.",
+        "pron": "/jav → jad/",
+        "exEs": "Tuve un gran fin de semana con mi familia."
       },
       {
         "base": "Do",
         "past": "Did",
         "es": "Hacer",
-        "ex": "She did her homework before dinner."
+        "ex": "She did her homework before dinner.",
+        "pron": "/du → did/",
+        "exEs": "Ella hizo su tarea antes de cenar."
       },
       {
         "base": "See",
         "past": "Saw",
         "es": "Ver",
-        "ex": "I saw an amazing movie on Saturday."
+        "ex": "I saw an amazing movie on Saturday.",
+        "pron": "/si → so/",
+        "exEs": "Vi una película increíble el sábado."
       },
       {
         "base": "Make",
         "past": "Made",
         "es": "Hacer / Crear",
-        "ex": "My mom made delicious coffee."
+        "ex": "My mom made delicious coffee.",
+        "pron": "/meik → meid/",
+        "exEs": "Mi mamá hizo un café delicioso."
       },
       {
         "base": "Get",
         "past": "Got",
         "es": "Conseguir / Recibir",
-        "ex": "He got a new job last month."
+        "ex": "He got a new job last month.",
+        "pron": "/get → got/",
+        "exEs": "Él consiguió un nuevo empleo el mes pasado."
       },
       {
         "base": "Take",
         "past": "Took",
         "es": "Tomar / Llevar",
-        "ex": "I took a shower at 6:30 AM."
+        "ex": "I took a shower at 6:30 AM.",
+        "pron": "/teik → tuk/",
+        "exEs": "Me duché a las 6:30 AM."
       },
       {
         "base": "Buy",
         "past": "Bought",
         "es": "Comprar",
-        "ex": "She bought a new notebook."
+        "ex": "She bought a new notebook.",
+        "pron": "/bai → bot/",
+        "exEs": "Ella compró un cuaderno nuevo."
       },
       {
         "base": "Come",
         "past": "Came",
         "es": "Venir",
-        "ex": "My friends came to my house yesterday."
+        "ex": "My friends came to my house yesterday.",
+        "pron": "/kam → keim/",
+        "exEs": "Mis amigos vinieron a mi casa ayer."
       },
       {
         "base": "Give",
         "past": "Gave",
         "es": "Dar",
-        "ex": "The teacher gave us good advice."
+        "ex": "The teacher gave us good advice.",
+        "pron": "/guiv → gueiv/",
+        "exEs": "El profesor nos dio buenos consejos."
       },
       {
         "base": "Know",
         "past": "Knew",
         "es": "Saber / Conocer",
-        "ex": "I knew all the answers on the quiz."
+        "ex": "I knew all the answers on the quiz.",
+        "pron": "/nou → niu/",
+        "exEs": "Sabía todas las respuestas del quiz."
       },
       {
         "base": "Think",
         "past": "Thought",
         "es": "Pensar",
-        "ex": "I thought the exam was easy."
+        "ex": "I thought the exam was easy.",
+        "pron": "/zink → zot/",
+        "exEs": "Pensé que el examen estuvo fácil."
       },
       {
         "base": "Speak",
         "past": "Spoke",
         "es": "Hablar",
-        "ex": "We spoke English for ten minutes."
+        "ex": "We spoke English for ten minutes.",
+        "pron": "/spik → spouk/",
+        "exEs": "Hablamos inglés durante diez minutos."
       },
       {
         "base": "Write",
         "past": "Wrote",
         "es": "Escribir",
-        "ex": "I wrote my own answers in my notebook."
+        "ex": "I wrote my own answers in my notebook.",
+        "pron": "/rait → rout/",
+        "exEs": "Escribí mis propias respuestas en mi cuaderno."
       },
       {
         "base": "Read",
         "past": "Read (/red/)",
         "es": "Leer",
-        "ex": "Yesterday I read a short story in English."
+        "ex": "Yesterday I read a short story in English.",
+        "pron": "/rid → red/",
+        "exEs": "Ayer leí una historia corta en inglés."
       },
       {
         "base": "Sleep",
         "past": "Slept",
         "es": "Dormir",
-        "ex": "I slept eight hours last night."
+        "ex": "I slept eight hours last night.",
+        "pron": "/slip → slept/",
+        "exEs": "Dormí ocho horas anoche."
       },
       {
         "base": "Drink",
         "past": "Drank",
         "es": "Beber / Tomar",
-        "ex": "He drank two glasses of water."
+        "ex": "He drank two glasses of water.",
+        "pron": "/drink → drank/",
+        "exEs": "Él tomó dos vasos de agua."
       },
       {
         "base": "Wake up",
         "past": "Woke up",
         "es": "Despertarse",
-        "ex": "On Sunday I woke up at 8:00 AM."
+        "ex": "On Sunday I woke up at 8:00 AM.",
+        "pron": "/ueik ap → uouk ap/",
+        "exEs": "El domingo me desperté a las 8:00 AM."
       },
       {
         "base": "Feel",
         "past": "Felt",
         "es": "Sentirse",
-        "ex": "I felt very confident during the presentation."
+        "ex": "I felt very confident during the presentation.",
+        "pron": "/fil → felt/",
+        "exEs": "Me sentí muy seguro durante la presentación."
       }
     ],
     "modals": [
@@ -3702,35 +3770,40 @@
         "es": "Poder (Habilidad / Permiso)",
         "rule": "Sujeto + can/can't + verbo base (sin \"to\")",
         "ex": "I can speak English better now. Can you help me?",
-        "exEs": "Ahora puedo hablar mejor inglés. ¿Puedes ayudarme?"
+        "exEs": "Ahora puedo hablar mejor inglés. ¿Puedes ayudarme?",
+        "pron": "/ai kan spik íng-lish bé-ter nau. kan iu jelp mi?/"
       },
       {
         "modal": "COULD",
         "es": "Podría / Pude (Cortesía o pasado)",
         "rule": "Ideal para pedir algo con mucha educación",
         "ex": "Could you repeat that slowly, please?",
-        "exEs": "¿Podrías repetir eso despacio, por favor?"
+        "exEs": "¿Podrías repetir eso despacio, por favor?",
+        "pron": "/kud iu ri-pít dat slóu-li, plis?/"
       },
       {
         "modal": "SHOULD / SHOULDN'T",
         "es": "Debería (Consejo / Recomendación)",
         "rule": "Sujeto + should + verbo base",
         "ex": "You should practice English 15 minutes every day.",
-        "exEs": "Deberías practicar inglés 15 minutos todos los días."
+        "exEs": "Deberías practicar inglés 15 minutos todos los días.",
+        "pron": "/iu shud prák-tis íng-lish fif-tín mí-nits év-ri dei/"
       },
       {
         "modal": "HAVE TO / DON'T HAVE TO",
         "es": "Tener que (Obligación externa)",
         "rule": "Con He/She/It usa \"has to\" / \"doesn't have to\"",
         "ex": "I have to wake up early tomorrow. She has to work on Saturday.",
-        "exEs": "Tengo que despertarme temprano mañana. Ella tiene que trabajar el sábado."
+        "exEs": "Tengo que despertarme temprano mañana. Ella tiene que trabajar el sábado.",
+        "pron": "/ai jav tu ueik ap ér-li tu-mó-rou. shi jas tu uork on sá-ter-dei/"
       },
       {
         "modal": "MUST / MUSTN'T",
         "es": "Deber (Regla fuerte / Prohibición)",
         "rule": "Mustn't = está prohibido",
         "ex": "You must study for the test. You mustn't use your phone during the exam.",
-        "exEs": "Debes estudiar para el examen. No debes usar tu celular durante el examen."
+        "exEs": "Debes estudiar para el examen. No debes usar tu celular durante el examen.",
+        "pron": "/iu mast stá-di for de test. iu má-sent ius ior foun diú-ring di eg-zám/"
       }
     ],
     "comparatives": [
@@ -3739,28 +3812,32 @@
         "comp": "+ er (than)",
         "sup": "the + est",
         "ex": "Today is colder than yesterday. Winter is the coldest season.",
-        "exEs": "Hoy está más frío que ayer. El invierno es la estación más fría."
+        "exEs": "Hoy está más frío que ayer. El invierno es la estación más fría.",
+        "pron": "/tu-déi is kóul-der dan yés-ter-dei. uín-ter is de kóul-dest sí-zon/"
       },
       {
         "rule": "Terminados en -y",
         "comp": "-ier (than)",
         "sup": "the + -iest",
         "ex": "English is easier than before. This is the easiest lesson.",
-        "exEs": "El inglés es más fácil que antes. Esta es la lección más fácil."
+        "exEs": "El inglés es más fácil que antes. Esta es la lección más fácil.",
+        "pron": "/íng-lish is í-zier dan bi-fór. dis is di í-ziest lé-son/"
       },
       {
         "rule": "Adjetivos largos (2+ sílabas)",
         "comp": "more + adj (than)",
         "sup": "the most + adj",
         "ex": "This phone is more expensive than mine. It is the most useful app.",
-        "exEs": "Este celular es más caro que el mío. Es la app más útil."
+        "exEs": "Este celular es más caro que el mío. Es la app más útil.",
+        "pron": "/dis foun is mor eks-pén-siv dan main. it is de moust iús-ful ap/"
       },
       {
         "rule": "Irregulares (¡Memorízalos!)",
         "comp": "good → better • bad → worse",
         "sup": "the best • the worst",
         "ex": "My English is better now. Practice is the best way to learn.",
-        "exEs": "Mi inglés está mejor ahora. Practicar es la mejor manera de aprender."
+        "exEs": "Mi inglés está mejor ahora. Practicar es la mejor manera de aprender.",
+        "pron": "/mai íng-lish is bé-ter nau. prák-tis is de best uei tu lern/"
       }
     ]
   },

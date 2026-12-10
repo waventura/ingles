@@ -1499,18 +1499,96 @@ function renderIrregularVerbs() {
     return;
   }
   el.innerHTML = list.map(v => `
-    <button onclick="speak('${escapeAttr(v.base + '. ' + v.past.replace(/\s*\(.*?\)/g, '') + '. ' + v.ex)}')" class="min-h-[58px] text-left bg-slate-50 hover:bg-purple-50 p-3 rounded-xl border border-slate-200 flex items-center justify-between gap-2 active:scale-[0.99] transition">
+    <button onclick="speak('${escapeAttr(v.base + '. ' + v.past.replace(/\s*\(.*?\)/g, '') + '. ' + v.ex)}')" class="min-h-[64px] text-left bg-slate-50 hover:bg-purple-50 p-3 rounded-xl border border-slate-200 flex items-center justify-between gap-2 active:scale-[0.99] transition">
       <div class="space-y-0.5 min-w-0">
         <div class="font-extrabold text-purple-800">${escapeHtml(v.base)} → <span class="text-indigo-700">${escapeHtml(v.past)}</span> <span class="font-semibold text-slate-500">(${escapeHtml(v.es)})</span></div>
-        <div class="text-[11px] italic text-slate-600">"${escapeHtml(v.ex)}"</div>
+        ${v.pron ? `<div class="text-[10px] font-mono text-purple-700">🗣️ ${escapeHtml(v.pron)}</div>` : ''}
+        <div class="text-[11px] italic text-slate-700">"${escapeHtml(v.ex)}"</div>
+        ${v.exEs ? `<div class="text-[10px] text-slate-500">🇪🇸 ${escapeHtml(v.exEs)}</div>` : ''}
       </div>
       <span class="shrink-0">🔊</span>
     </button>
   `).join('');
 }
 
+function updateB2Simulator() {
+  const sub = document.getElementById('b2-sim-sub')?.value || 'I';
+  const tense = document.getElementById('b2-sim-tense')?.value || 'simple';
+  const form = document.getElementById('b2-sim-form')?.value || 'aff';
+  const out = document.getElementById('b2-sim-result');
+  if (!out) return;
+
+  const is3rd = sub === 'He' || sub === 'She';
+  const esSubj = { I: 'Yo', She: 'Ella', He: 'Él', We: 'Nosotros', They: 'Ellos' }[sub];
+  const lowSub = sub === 'I' ? 'I' : sub.toLowerCase();
+  let en = '';
+  let es = '';
+  let why = '';
+
+  if (tense === 'simple') {
+    const esV = { I: 'estudio', She: 'estudia', He: 'estudia', We: 'estudiamos', They: 'estudian' }[sub];
+    if (form === 'aff') {
+      en = `${sub} ${is3rd ? 'studies' : 'study'} English every day.`;
+      es = `${esSubj} ${esV} inglés todos los días.`;
+      why = is3rd ? 'Con He/She/It en afirmativa: consonante + y → -ies (studies).' : 'Con I/We/They el verbo queda en forma base (study).';
+    } else if (form === 'neg') {
+      en = `${sub} ${is3rd ? "doesn't" : "don't"} study English on Sundays.`;
+      es = `${esSubj} no ${esV} inglés los domingos.`;
+      why = is3rd ? 'Con doesn\'t el verbo principal vuelve limpio (study, sin -ies).' : 'Usamos don\'t + verbo base.';
+    } else {
+      en = `${is3rd ? 'Does' : 'Do'} ${lowSub} study English every day?`;
+      es = `¿${esSubj} ${esV} inglés todos los días?`;
+      why = is3rd ? 'Pregunta en 3.ª persona: Does + sujeto + verbo base limpio.' : 'Pregunta con I/We/They: Do + sujeto + verbo base.';
+    }
+  } else if (tense === 'cont') {
+    const be = sub === 'I' ? 'am' : is3rd ? 'is' : 'are';
+    const beNeg = sub === 'I' ? 'am not' : is3rd ? "isn't" : "aren't";
+    const esBe = { I: 'estoy', She: 'está', He: 'está', We: 'estamos', They: 'están' }[sub];
+    if (form === 'aff') {
+      en = `${sub} ${be} studying English right now.`;
+      es = `${esSubj} ${esBe} estudiando inglés ahora mismo.`;
+      why = 'Acción ocurriendo en este instante: To Be (am/is/are) + verbo-ing.';
+    } else if (form === 'neg') {
+      en = `${sub} ${beNeg} studying right now.`;
+      es = `${esSubj} no ${esBe} estudiando ahora mismo.`;
+      why = 'Solo niega el verbo To Be (am not / isn\'t / aren\'t) + verbo-ing.';
+    } else {
+      en = `${be[0].toUpperCase() + be.slice(1)} ${lowSub} studying English right now?`;
+      es = `¿${esSubj} ${esBe} estudiando inglés ahora mismo?`;
+      why = 'Solo mueve To Be al inicio: Am/Is/Are + sujeto + verbo-ing?';
+    }
+  } else {
+    const esV = { I: 'estudié', She: 'estudió', He: 'estudió', We: 'estudiamos', They: 'estudiaron' }[sub];
+    if (form === 'aff') {
+      en = `${sub} studied English yesterday.`;
+      es = `${esSubj} ${esV} inglés ayer.`;
+      why = 'En Pasado Simple afirmativo, el verbo va en pasado (studied) igual para TODAS las personas.';
+    } else if (form === 'neg') {
+      en = `${sub} didn't study English yesterday.`;
+      es = `${esSubj} no ${esV} inglés ayer.`;
+      why = 'Con didn\'t el verbo vuelve a su forma base (study, ¡nunca didn\'t studied!).';
+    } else {
+      en = `Did ${lowSub} study English yesterday?`;
+      es = `¿${esSubj} ${esV} inglés ayer?`;
+      why = 'Pregunta en pasado: Did + sujeto + verbo en forma base.';
+    }
+  }
+
+  out.innerHTML = `
+    <button onclick="speak('${escapeAttr(en)}')" class="w-full text-left bg-purple-50/70 hover:bg-purple-100/70 border border-purple-200 rounded-xl p-3 flex items-center justify-between gap-2 active:scale-[0.99] transition">
+      <div class="space-y-0.5 min-w-0">
+        <div class="font-black text-purple-950 text-sm">"${escapeHtml(en)}"</div>
+        <div class="text-[11px] text-slate-600">🇪🇸 ${escapeHtml(es)}</div>
+        <div class="text-[10px] font-semibold text-indigo-800">💡 ${escapeHtml(why)}</div>
+      </div>
+      <span class="text-base shrink-0">🔊</span>
+    </button>
+  `;
+}
+
 function renderB2Extra() {
   const extra = BASE_DATA.b2Extra || {};
+  updateB2Simulator();
 
   const whEl = document.getElementById('b2-wh-grid');
   if (whEl && Array.isArray(extra.whQuestions)) {
@@ -1522,7 +1600,9 @@ function renderB2Extra() {
         </div>
         <div class="text-[11px] text-slate-500">${escapeHtml(w.use)}</div>
         <div class="text-xs font-bold text-slate-900">"${escapeHtml(w.q)}"</div>
+        ${w.pron ? `<div class="text-[10px] font-mono text-purple-700 break-words">🗣️ ${escapeHtml(w.pron)}</div>` : ''}
         <div class="text-[11px] text-emerald-700 font-semibold">→ ${escapeHtml(w.a)}</div>
+        ${w.aEs ? `<div class="text-[10px] text-slate-500">🇪🇸 ${escapeHtml(w.aEs)}</div>` : ''}
       </button>
     `).join('');
   }
@@ -1541,7 +1621,9 @@ function renderB2Extra() {
         <div class="w-full h-2 bg-slate-200 rounded-full overflow-hidden">
           <div class="h-full bg-gradient-to-r from-indigo-500 to-purple-600 rounded-full" style="width: ${f.pct}%"></div>
         </div>
-        <div class="text-[11px] italic text-slate-600">"${escapeHtml(f.ex)}"</div>
+        <div class="text-[11px] italic text-slate-700">"${escapeHtml(f.ex)}"</div>
+        ${f.pron ? `<div class="text-[10px] font-mono text-purple-700 break-words">🗣️ ${escapeHtml(f.pron)}</div>` : ''}
+        ${f.exEs ? `<div class="text-[10px] text-slate-500">🇪🇸 ${escapeHtml(f.exEs)}</div>` : ''}
       </button>
     `).join('');
   }
@@ -1560,6 +1642,7 @@ function renderB2Extra() {
         <button onclick="speak('${escapeAttr(m.ex)}')" class="w-full text-left bg-white hover:bg-indigo-50 px-3 py-2 rounded-lg border border-slate-200 text-xs font-semibold text-indigo-900 flex items-center justify-between gap-2">
           <div class="space-y-0.5 min-w-0">
             <div>"${escapeHtml(m.ex)}"</div>
+            ${m.pron ? `<div class="text-[10px] font-mono text-purple-700/90 break-words">🗣️ ${escapeHtml(m.pron)}</div>` : ''}
             ${m.exEs ? `<div class="text-[11px] font-normal text-slate-500">🇪🇸 ${escapeHtml(m.exEs)}</div>` : ''}
           </div>
           <span class="shrink-0">🔊</span>
@@ -1580,6 +1663,7 @@ function renderB2Extra() {
         <button onclick="speak('${escapeAttr(c.ex)}')" class="w-full text-left bg-white hover:bg-purple-50 px-3 py-2 rounded-lg border border-slate-200 text-xs font-semibold text-slate-800 flex items-center justify-between gap-2">
           <div class="space-y-0.5 min-w-0">
             <div>"${escapeHtml(c.ex)}"</div>
+            ${c.pron ? `<div class="text-[10px] font-mono text-purple-700/90 break-words">🗣️ ${escapeHtml(c.pron)}</div>` : ''}
             ${c.exEs ? `<div class="text-[11px] font-normal text-slate-500">🇪🇸 ${escapeHtml(c.exEs)}</div>` : ''}
           </div>
           <span class="shrink-0">🔊</span>

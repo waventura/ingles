@@ -735,6 +735,31 @@
           <div class="bg-white rounded-xl p-2.5 border border-purple-100">
             <strong class="text-amber-700">4. Adverbios de frecuencia:</strong> Van <strong>antes</strong> de verbos normales (<em>I always study</em>), pero <strong>después</strong> de To Be (<em>I am always ready</em>).
           </div>
+
+          <!-- Simulador Interactivo de Tiempos B2 -->
+          <div class="bg-white rounded-xl p-3 border border-purple-200 space-y-2.5 mt-2">
+            <div class="font-extrabold text-purple-900">🎛️ Simulador de Tiempos B2 (Combina y entiende el porqué)</div>
+            <div class="grid grid-cols-3 gap-2">
+              <select id="b2-sim-sub" onchange="updateB2Simulator()" class="min-h-[40px] bg-slate-50 border border-purple-200 rounded-xl px-2 py-1.5 font-bold text-slate-800">
+                <option value="I">I (Yo)</option>
+                <option value="She">She (Ella)</option>
+                <option value="He">He (Él)</option>
+                <option value="We">We (Nos.)</option>
+                <option value="They">They (Ellos)</option>
+              </select>
+              <select id="b2-sim-tense" onchange="updateB2Simulator()" class="min-h-[40px] bg-slate-50 border border-purple-200 rounded-xl px-2 py-1.5 font-bold text-slate-800">
+                <option value="simple">Rutina (Simple)</option>
+                <option value="cont">Ahora (-ing)</option>
+                <option value="past">Ayer (Pasado)</option>
+              </select>
+              <select id="b2-sim-form" onchange="updateB2Simulator()" class="min-h-[40px] bg-slate-50 border border-purple-200 rounded-xl px-2 py-1.5 font-bold text-slate-800">
+                <option value="aff">✅ Afirm.</option>
+                <option value="neg">❌ Neg.</option>
+                <option value="q">❓ Preg.</option>
+              </select>
+            </div>
+            <div id="b2-sim-result"></div>
+          </div>
         </div>
       </details>
 
