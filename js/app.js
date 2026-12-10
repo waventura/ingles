@@ -1889,6 +1889,123 @@ function updateToBeSimulator() {
 }
 
 // ============================================================
+// RUTA CEFR B1 (INTERMEDIO) & B2 (INTERMEDIO ALTO)
+// ============================================================
+let currentCefrB1Vocab = 'travel';
+
+function selectCefrB1Vocab(id) {
+  currentCefrB1Vocab = id;
+  renderCefrB1Vocab();
+}
+
+function renderCefrCardList_(elId, items, accentCls) {
+  const el = document.getElementById(elId);
+  if (!el || !Array.isArray(items)) return;
+  el.innerHTML = items.map(it => `
+    <div class="bg-slate-50 border border-slate-200 rounded-xl p-3 space-y-1.5">
+      <div class="font-extrabold ${accentCls}">${escapeHtml(it.title || it.name)}</div>
+      ${it.formula ? `<div class="text-[11px] font-bold text-slate-700 bg-white px-2.5 py-1 rounded-lg border border-slate-200">📐 ${escapeHtml(it.formula)}</div>` : ''}
+      ${it.use ? `<p class="text-[11px] text-slate-600">${escapeHtml(it.use)}</p>` : ''}
+      ${it.ex ? `
+        <button onclick="speak('${escapeAttr(it.ex)}')" class="w-full text-left bg-white hover:bg-indigo-50 px-3 py-2 rounded-lg border border-slate-200 text-xs font-semibold text-indigo-900 flex items-center justify-between gap-2 active:scale-[0.99] transition">
+          <span>"${escapeHtml(it.ex)}"</span><span class="shrink-0">🔊</span>
+        </button>
+      ` : ''}
+    </div>
+  `).join('');
+}
+
+function renderCefrB1Vocab() {
+  const tabsEl = document.getElementById('cefr-b1-vocab-tabs');
+  const gridEl = document.getElementById('cefr-b1-vocab-grid');
+  const themes = (BASE_DATA.cefrB1 && BASE_DATA.cefrB1.vocabThemes) || [];
+  if (!tabsEl || !gridEl || !themes.length) return;
+
+  if (!themes.some(t => t.id === currentCefrB1Vocab)) currentCefrB1Vocab = themes[0].id;
+  tabsEl.innerHTML = themes.map(t => `
+    <button onclick="selectCefrB1Vocab('${escapeAttr(t.id)}')" class="shrink-0 min-h-[38px] px-3 py-1.5 rounded-xl text-xs font-bold transition ${currentCefrB1Vocab === t.id ? 'bg-sky-600 text-white shadow-sm' : 'bg-slate-100 text-slate-700'}">
+      ${escapeHtml(t.label)}
+    </button>
+  `).join('');
+
+  const active = themes.find(t => t.id === currentCefrB1Vocab) || themes[0];
+  gridEl.innerHTML = (active.items || []).map(it => `
+    <button onclick="speak('${escapeAttr(it.en + '. ' + it.ex)}')" class="min-h-[56px] text-left bg-slate-50 hover:bg-sky-50 p-3 rounded-xl border border-slate-200 flex items-center justify-between gap-2 active:scale-[0.99] transition">
+      <div class="space-y-0.5 min-w-0">
+        <div class="font-extrabold text-sky-800">${escapeHtml(it.en)} <span class="font-semibold text-slate-500">— ${escapeHtml(it.es)}</span></div>
+        <div class="text-[11px] italic text-slate-600">"${escapeHtml(it.ex)}"</div>
+      </div>
+      <span class="shrink-0">🔊</span>
+    </button>
+  `).join('');
+}
+
+function renderCefrModules() {
+  const b1 = BASE_DATA.cefrB1 || {};
+  renderCefrCardList_('cefr-b1-tenses', b1.tenses, 'text-sky-800');
+  renderCefrCardList_('cefr-b1-conditionals', b1.conditionals, 'text-indigo-800');
+  renderCefrCardList_('cefr-b1-passive', b1.passiveAndReported, 'text-purple-800');
+  renderCefrCardList_('cefr-b1-extras', b1.grammarExtras, 'text-emerald-800');
+  renderCefrB1Vocab();
+
+  const b2 = BASE_DATA.cefrB2 || {};
+  renderCefrCardList_('cefr-b2-tenses', b2.advancedTenses, 'text-fuchsia-800');
+  renderCefrCardList_('cefr-b2-conditionals', b2.conditionalsAndWishes, 'text-purple-800');
+  renderCefrCardList_('cefr-b2-modals', b2.modalsAndCausative, 'text-indigo-800');
+
+  const connEl = document.getElementById('cefr-b2-connectors');
+  if (connEl && b2.connectorsAndPhrasals) {
+    const conns = b2.connectorsAndPhrasals.connectors || [];
+    const pvs = b2.connectorsAndPhrasals.phrasalVerbs || [];
+    connEl.innerHTML = `
+      <div class="space-y-2">
+        <div class="font-extrabold text-purple-800">🔗 Conectores Avanzados y Preguntas Indirectas:</div>
+        ${conns.map(c => `
+          <button onclick="speak('${escapeAttr(c.ex)}')" class="w-full text-left bg-slate-50 hover:bg-purple-50 p-2.5 rounded-xl border border-slate-200 flex items-center justify-between gap-2">
+            <div class="space-y-0.5">
+              <div><strong class="text-purple-800">${escapeHtml(c.word)}</strong> <span class="text-slate-500 font-semibold">— ${escapeHtml(c.es)}</span></div>
+              <div class="text-[11px] italic text-slate-700">"${escapeHtml(c.ex)}"</div>
+            </div>
+            <span class="shrink-0">🔊</span>
+          </button>
+        `).join('')}
+      </div>
+      <div class="space-y-2 pt-2 border-t border-slate-100">
+        <div class="font-extrabold text-fuchsia-800">🚀 Phrasal Verbs Clave de B2:</div>
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-2">
+          ${pvs.map(p => `
+            <button onclick="speak('${escapeAttr(p.pv + '. ' + p.ex)}')" class="text-left bg-fuchsia-50/50 hover:bg-fuchsia-50 p-2.5 rounded-xl border border-fuchsia-200 flex items-center justify-between gap-2">
+              <div class="space-y-0.5">
+                <div class="font-extrabold text-fuchsia-800">${escapeHtml(p.pv)} <span class="font-semibold text-slate-500">(${escapeHtml(p.es)})</span></div>
+                <div class="text-[11px] italic text-slate-600">"${escapeHtml(p.ex)}"</div>
+              </div>
+              <span class="shrink-0">🔊</span>
+            </button>
+          `).join('')}
+        </div>
+      </div>
+    `;
+  }
+
+  const workEl = document.getElementById('cefr-b2-work');
+  if (workEl && Array.isArray(b2.workAndDebate)) {
+    workEl.innerHTML = b2.workAndDebate.map(w => `
+      <button onclick="speak('${escapeAttr(w.ex)}')" class="w-full text-left bg-slate-50 hover:bg-indigo-50 p-3 rounded-xl border border-slate-200 flex items-center justify-between gap-2">
+        <div class="space-y-0.5">
+          <div class="flex flex-wrap items-center gap-1.5">
+            <span class="px-2 py-0.5 rounded bg-purple-100 text-purple-800 text-[10px] font-black">${escapeHtml(w.cat)}</span>
+            <strong class="text-indigo-800">${escapeHtml(w.en)}</strong>
+          </div>
+          <div class="text-[11px] text-slate-500 font-semibold">🇪🇸 ${escapeHtml(w.es)}</div>
+          <div class="text-[11px] italic text-slate-700">"${escapeHtml(w.ex)}"</div>
+        </div>
+        <span class="shrink-0">🔊</span>
+      </button>
+    `).join('');
+  }
+}
+
+// ============================================================
 // ARRANQUE INICIAL
 // ============================================================
 function renderAllDynamic() {
@@ -1911,6 +2028,7 @@ function renderAllDynamic() {
   renderExtraIdioms();
   renderRoutineVerbsAndSongVocab();
   renderB2Extra();
+  renderCefrModules();
   renderHomeworkScript();
   renderHomeworkAudios();
   updateTimerDisplay();

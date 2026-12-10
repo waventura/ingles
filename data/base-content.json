@@ -1469,6 +1469,62 @@
       "es": "Duodécimo / Día 12",
       "pron": "/tuélfz/",
       "ex": "My birthday is on May twelfth."
+    },
+    {
+      "cat": "CEFR B1",
+      "en": "Used to",
+      "es": "Solía (hábito pasado)",
+      "pron": "/iust tu/",
+      "ex": "I used to play soccer every afternoon."
+    },
+    {
+      "cat": "CEFR B1",
+      "en": "Boarding pass",
+      "es": "Pase de abordar",
+      "pron": "/bór-ding pas/",
+      "ex": "Have your boarding pass ready at the gate."
+    },
+    {
+      "cat": "CEFR B1",
+      "en": "Balanced diet",
+      "es": "Dieta equilibrada",
+      "pron": "/bá-lanst dái-et/",
+      "ex": "A balanced diet keeps you healthy."
+    },
+    {
+      "cat": "CEFR B2",
+      "en": "Nevertheless",
+      "es": "Sin embargo / No obstante",
+      "pron": "/né-ver-de-les/",
+      "ex": "It was hard; nevertheless, I succeeded."
+    },
+    {
+      "cat": "CEFR B2",
+      "en": "Despite",
+      "es": "A pesar de (+ sustantivo/-ing)",
+      "pron": "/dis-páit/",
+      "ex": "Despite the rain, we went out."
+    },
+    {
+      "cat": "CEFR B2",
+      "en": "Figure out",
+      "es": "Resolver / Entender",
+      "pron": "/fí-guer aut/",
+      "ex": "I figured out how to solve the problem."
+    },
+    {
+      "cat": "CEFR B2",
+      "en": "Put off",
+      "es": "Posponer",
+      "pron": "/put of/",
+      "ex": "Never put off your practice."
+    },
+    {
+      "cat": "CEFR B2",
+      "en": "Meet a deadline",
+      "es": "Cumplir un plazo",
+      "pron": "/mit a déd-lain/",
+      "ex": "We worked together to meet the deadline."
     }
   ],
   "quizBank": [
@@ -2032,6 +2088,116 @@
       ],
       "ans": 1,
       "exp": "En preguntas con To Be solo invertimos el verbo al inicio (Are you...?), nunca usamos Do."
+    },
+    {
+      "level": "B1",
+      "q": "Presente Perfecto vs. Pasado Simple: \"I ___ that movie last weekend.\"",
+      "opts": [
+        "have seen",
+        "saw",
+        "seen"
+      ],
+      "ans": 1,
+      "exp": "\"Last weekend\" es un tiempo pasado ya terminado, por eso se usa Pasado Simple (saw)."
+    },
+    {
+      "level": "B1",
+      "q": "2° Condicional (imaginario): \"If I ___ more money, I would travel to Japan.\"",
+      "opts": [
+        "have",
+        "had",
+        "will have"
+      ],
+      "ans": 1,
+      "exp": "El 2° condicional usa If + Pasado Simple, ... would + verbo base."
+    },
+    {
+      "level": "B1",
+      "q": "Voz Pasiva en pasado: \"This book ___ in 1990.\"",
+      "opts": [
+        "wrote",
+        "was written",
+        "is writing"
+      ],
+      "ans": 1,
+      "exp": "Pasiva en pasado: was/were + participio pasado (was written)."
+    },
+    {
+      "level": "B1",
+      "q": "Hábitos pasados (Used to): \"I ___ live in a small town, but now I live in the city.\"",
+      "opts": [
+        "used to",
+        "use to",
+        "am used"
+      ],
+      "ans": 0,
+      "exp": "Para hábitos o estados del pasado que ya no ocurren se usa \"used to + verbo base\"."
+    },
+    {
+      "level": "B1",
+      "q": "Pronombre relativo para personas: \"She is the teacher ___ helped me.\"",
+      "opts": [
+        "which",
+        "who",
+        "where"
+      ],
+      "ans": 1,
+      "exp": "Usamos \"who\" (o \"that\") para personas; \"which\" es para cosas y \"where\" para lugares."
+    },
+    {
+      "level": "B2",
+      "q": "3° Condicional (pasado imposible): \"If I had known, I ___ earlier.\"",
+      "opts": [
+        "would leave",
+        "would have left",
+        "will have left"
+      ],
+      "ans": 1,
+      "exp": "3° condicional: If + had + participio, ... would have + participio."
+    },
+    {
+      "level": "B2",
+      "q": "Modales perfectos (consejo sobre el pasado): \"You look exhausted. You ___ gone to bed earlier.\"",
+      "opts": [
+        "should have",
+        "must",
+        "would"
+      ],
+      "ans": 0,
+      "exp": "\"Should have + participio\" expresa algo que habría sido buena idea hacer en el pasado."
+    },
+    {
+      "level": "B2",
+      "q": "Causative (alguien lo hizo por ti): \"I ___ my car repaired yesterday.\"",
+      "opts": [
+        "had",
+        "did",
+        "was"
+      ],
+      "ans": 0,
+      "exp": "Estructura Causative: have/get + objeto + participio (I had my car repaired)."
+    },
+    {
+      "level": "B2",
+      "q": "Conectores avanzados: \"___ being tired, I finished my English practice.\"",
+      "opts": [
+        "Although",
+        "Despite",
+        "However"
+      ],
+      "ans": 1,
+      "exp": "Despite va seguido de sustantivo o verbo con -ing (Despite being tired); Although lleva sujeto + verbo."
+    },
+    {
+      "level": "B2",
+      "q": "Pregunta indirecta cortés: \"Could you tell me ___?\"",
+      "opts": [
+        "where is the station",
+        "where the station is",
+        "where does the station is"
+      ],
+      "ans": 1,
+      "exp": "En preguntas indirectas la segunda parte usa orden afirmativo: where the station is."
     }
   ],
   "homework": {
@@ -2559,6 +2725,84 @@
         ],
         "hint": "Promesa en futuro con To Be.",
         "exp": "El futuro de To Be es \"will be\" para todas las personas."
+      },
+      {
+        "level": "B1",
+        "topic": "Presente Perfecto (For/Since)",
+        "sentence": "I have studied English ___ two years.",
+        "answer": "for",
+        "options": [
+          "for",
+          "since",
+          "during"
+        ],
+        "hint": "Duración de tiempo (two years).",
+        "exp": "Usamos FOR para duración (for two years) y SINCE para punto de inicio (since 2024)."
+      },
+      {
+        "level": "B1",
+        "topic": "1° Condicional",
+        "sentence": "If you practice every day, you ___ improve quickly.",
+        "answer": "will",
+        "options": [
+          "will",
+          "would",
+          "did"
+        ],
+        "hint": "Resultado real en el futuro.",
+        "exp": "1° condicional: If + Presente Simple, ... will + verbo base."
+      },
+      {
+        "level": "B1",
+        "topic": "Gerunds vs. Infinitives",
+        "sentence": "I enjoy ___ to English podcasts in the morning.",
+        "answer": "listening",
+        "options": [
+          "listen",
+          "listening",
+          "to listen"
+        ],
+        "hint": "Enjoy siempre va seguido de -ing.",
+        "exp": "Después de enjoy, finish y mind usamos verbo con -ing."
+      },
+      {
+        "level": "B2",
+        "topic": "I wish (Deseo presente)",
+        "sentence": "I wish I ___ more free time to travel.",
+        "answer": "had",
+        "options": [
+          "have",
+          "had",
+          "will have"
+        ],
+        "hint": "Deseo sobre el presente usa pasado simple.",
+        "exp": "I wish + pasado simple expresa un deseo sobre una situación actual."
+      },
+      {
+        "level": "B2",
+        "topic": "Futuro Perfecto",
+        "sentence": "By next year, I will ___ finished the course.",
+        "answer": "have",
+        "options": [
+          "have",
+          "has",
+          "be"
+        ],
+        "hint": "Will + ___ + participio.",
+        "exp": "Futuro Perfecto: will have + participio pasado (will have finished)."
+      },
+      {
+        "level": "B2",
+        "topic": "Phrasal Verbs B2",
+        "sentence": "I look forward to ___ you next week.",
+        "answer": "seeing",
+        "options": [
+          "see",
+          "seeing",
+          "saw"
+        ],
+        "hint": "En \"look forward to\", \"to\" es preposición (lleva -ing).",
+        "exp": "Look forward to siempre va seguido de sustantivo o verbo en -ing."
       }
     ],
     "miniChallenges": [
@@ -2860,6 +3104,72 @@
           "English?"
         ],
         "exp": "Estructura: How often + do/does + sujeto + verbo base?"
+      },
+      {
+        "level": "B1",
+        "topic": "Presente Perfecto",
+        "promptEs": "Ordena: \"He estudiado inglés durante dos años.\"",
+        "words": [
+          "I",
+          "have",
+          "studied",
+          "English",
+          "for",
+          "two",
+          "years."
+        ],
+        "exp": "Presente Perfecto: Sujeto + have/has + participio + for + duración."
+      },
+      {
+        "level": "B1",
+        "topic": "2° Condicional",
+        "promptEs": "Ordena: \"Si tuviera más dinero, viajaría a España.\"",
+        "words": [
+          "If",
+          "I",
+          "had",
+          "more",
+          "money,",
+          "I",
+          "would",
+          "travel",
+          "to",
+          "Spain."
+        ],
+        "exp": "2° Condicional: If + pasado simple, sujeto + would + verbo base."
+      },
+      {
+        "level": "B2",
+        "topic": "Pregunta Indirecta",
+        "promptEs": "Ordena: \"¿Podrías decirme dónde está la estación?\"",
+        "words": [
+          "Could",
+          "you",
+          "tell",
+          "me",
+          "where",
+          "the",
+          "station",
+          "is?"
+        ],
+        "exp": "En preguntas indirectas el verbo (is) va al final en orden afirmativo."
+      },
+      {
+        "level": "B2",
+        "topic": "3° Condicional",
+        "promptEs": "Ordena: \"Si hubiera sabido, habría salido más temprano.\"",
+        "words": [
+          "If",
+          "I",
+          "had",
+          "known,",
+          "I",
+          "would",
+          "have",
+          "left",
+          "earlier."
+        ],
+        "exp": "3° Condicional: If + had + participio, ... would have + participio."
       }
     ]
   },
@@ -3969,6 +4279,317 @@
         "rule": "Usa \"It is...\" para el clima y la hora.",
         "en": "It is sunny today, and it is 8:00 PM.",
         "es": "Está soleado hoy y son las 8:00 PM."
+      }
+    ]
+  },
+  "cefrB1": {
+    "tenses": [
+      {
+        "title": "Presente Perfecto Simple (have/has + participio)",
+        "use": "Experiencias de vida o acciones que empezaron en el pasado y siguen conectadas al presente (ever, never, already, yet, for, since).",
+        "ex": "I have visited Spain twice. She has studied English for two years."
+      },
+      {
+        "title": "Presente Perfecto Continuo (have/has been + -ing)",
+        "use": "Enfatiza la duración de una acción que empezó en el pasado y continúa ahora.",
+        "ex": "I have been practicing my pronunciation all morning."
+      },
+      {
+        "title": "Pasado Continuo (was/were + -ing)",
+        "use": "Acción en progreso en el pasado, a menudo interrumpida por otra en Pasado Simple (when / while).",
+        "ex": "I was cooking dinner when my friend called me."
+      },
+      {
+        "title": "Pasado Perfecto (had + participio)",
+        "use": "El \"pasado del pasado\": una acción que ocurrió ANTES de otro evento pasado.",
+        "ex": "When I arrived at the station, the bus had already left."
+      },
+      {
+        "title": "Contraste: Past Simple vs. Present Perfect",
+        "use": "Past Simple = momento cerrado (yesterday, in 2022). Present Perfect = sin fecha cerrada o resultado presente.",
+        "ex": "I saw that movie last week. / I have already seen that movie."
+      }
+    ],
+    "conditionals": [
+      {
+        "name": "1° Condicional (Real / Probable)",
+        "formula": "If + Presente Simple, ... will + verbo base",
+        "use": "Situaciones reales o muy probables en el futuro.",
+        "ex": "If I study every day, I will pass the exam."
+      },
+      {
+        "name": "2° Condicional (Imaginario / Hipotético)",
+        "formula": "If + Pasado Simple, ... would + verbo base",
+        "use": "Situaciones imaginarias, sueños o consejos en el presente (usa \"were\" con I/he/she: If I were you...).",
+        "ex": "If I had more money, I would travel around the world."
+      }
+    ],
+    "passiveAndReported": [
+      {
+        "name": "Voz Pasiva (Presente y Pasado Simple)",
+        "formula": "am/is/are + participio  |  was/were + participio",
+        "use": "Cuando importa más la acción o el objeto que quién la hizo.",
+        "ex": "English is spoken worldwide. The book was written in 1990."
+      },
+      {
+        "name": "Estilo Indirecto (Reported Speech básico)",
+        "formula": "Presente → Pasado  |  will → would  |  can → could",
+        "use": "Para contar lo que otra persona dijo sin citar textualmente.",
+        "ex": "She said (that) she was tired and would rest early."
+      }
+    ],
+    "grammarExtras": [
+      {
+        "name": "Used to (Hábitos pasados)",
+        "formula": "Sujeto + used to + verbo base (Neg: didn't use to)",
+        "ex": "I used to live in a small town, but now I live in the city."
+      },
+      {
+        "name": "Gerunds (-ing) vs. Infinitives (to + verbo)",
+        "formula": "enjoy/like/finish + -ing  |  want/need/plan/decide + to + verbo",
+        "ex": "I enjoy listening to podcasts, and I want to improve my fluency."
+      },
+      {
+        "name": "Pronombres Relativos (who, which, that, where)",
+        "formula": "who (personas) • which (cosas) • where (lugares) • that (personas/cosas)",
+        "ex": "She is the teacher who helped me. This is the cafe where we met."
+      },
+      {
+        "name": "Modales de Probabilidad (might / may)",
+        "formula": "Sujeto + might / may + verbo base",
+        "ex": "Take an umbrella; it might rain later this afternoon."
+      }
+    ],
+    "vocabThemes": [
+      {
+        "id": "travel",
+        "label": "✈️ Viajes",
+        "items": [
+          {
+            "en": "Boarding pass",
+            "es": "Pase de abordar",
+            "ex": "Please show your passport and boarding pass."
+          },
+          {
+            "en": "Accommodation",
+            "es": "Alojamiento",
+            "ex": "We booked affordable accommodation near the beach."
+          },
+          {
+            "en": "Delayed flight",
+            "es": "Vuelo retrasado",
+            "ex": "Our flight was delayed for two hours."
+          },
+          {
+            "en": "Luggage / Suitcase",
+            "es": "Equipaje / Maleta",
+            "ex": "My luggage did not arrive on time."
+          }
+        ]
+      },
+      {
+        "id": "health",
+        "label": "🩺 Salud",
+        "items": [
+          {
+            "en": "Balanced diet",
+            "es": "Dieta equilibrada",
+            "ex": "Eating a balanced diet gives you more energy."
+          },
+          {
+            "en": "Work out",
+            "es": "Hacer ejercicio",
+            "ex": "I try to work out three times a week."
+          },
+          {
+            "en": "Sore throat",
+            "es": "Dolor de garganta",
+            "ex": "I have a sore throat, so I will drink warm tea."
+          },
+          {
+            "en": "Get enough sleep",
+            "es": "Dormir lo suficiente",
+            "ex": "Getting enough sleep improves your memory."
+          }
+        ]
+      },
+      {
+        "id": "tech_env",
+        "label": "🌍 Tech & Ambiente",
+        "items": [
+          {
+            "en": "Recycle",
+            "es": "Reciclar",
+            "ex": "We should recycle plastic, paper, and glass."
+          },
+          {
+            "en": "Climate change",
+            "es": "Cambio climático",
+            "ex": "Climate change affects weather around the world."
+          },
+          {
+            "en": "Password",
+            "es": "Contraseña",
+            "ex": "Always use a strong password for your accounts."
+          },
+          {
+            "en": "Upload / Download",
+            "es": "Subir / Descargar",
+            "ex": "I uploaded my homework to the platform."
+          }
+        ]
+      }
+    ]
+  },
+  "cefrB2": {
+    "advancedTenses": [
+      {
+        "title": "Futuro Continuo (will be + -ing)",
+        "use": "Acción que estará en progreso en un momento específico del futuro.",
+        "ex": "This time tomorrow, I will be flying to Spain."
+      },
+      {
+        "title": "Futuro Perfecto (will have + participio)",
+        "use": "Acción que ya estará completada antes de un punto futuro (by next year, by 8 PM).",
+        "ex": "By next year, I will have finished my English program."
+      },
+      {
+        "title": "Pasado Perfecto Continuo (had been + -ing)",
+        "use": "Duración de una actividad antes de otro evento en el pasado.",
+        "ex": "She was tired because she had been studying for four hours."
+      }
+    ],
+    "conditionalsAndWishes": [
+      {
+        "name": "3° Condicional (Pasado imposible / Arrepentimiento)",
+        "formula": "If + had + participio, ... would have + participio",
+        "ex": "If I had known about the traffic, I would have left earlier."
+      },
+      {
+        "name": "Condicional Mixto (Pasado → Resultado presente)",
+        "formula": "If + had + participio, ... would + verbo base (now)",
+        "ex": "If I had studied English as a child, I would be fluent now."
+      },
+      {
+        "name": "I wish / If only (Deseos y arrepentimientos)",
+        "formula": "Deseo presente: wish + pasado  |  Arrepentimiento pasado: wish + had + participio",
+        "ex": "I wish I had more free time. / If only I had practiced more yesterday."
+      }
+    ],
+    "modalsAndCausative": [
+      {
+        "name": "Modales Perfectos (Especular sobre el pasado)",
+        "formula": "must have (certeza) • might/could have (posibilidad) • should have (reproche/consejo pasado)",
+        "ex": "He must have forgotten his keys. / You should have called me earlier."
+      },
+      {
+        "name": "Causative: Have / Get something done",
+        "formula": "Sujeto + have/get + objeto + participio",
+        "ex": "I had my car repaired yesterday. / I need to get my hair cut."
+      },
+      {
+        "name": "Voz Pasiva Impersonal (Formal)",
+        "formula": "It is said / believed / known that...",
+        "ex": "It is said that learning a second language keeps the brain young."
+      }
+    ],
+    "connectorsAndPhrasals": {
+      "connectors": [
+        {
+          "word": "Nevertheless",
+          "es": "No obstante / Sin embargo",
+          "ex": "The exam was tough; nevertheless, she passed with honors."
+        },
+        {
+          "word": "Furthermore",
+          "es": "Además (formal)",
+          "ex": "The course is practical; furthermore, it fits my schedule."
+        },
+        {
+          "word": "Despite + sustantivo/-ing",
+          "es": "A pesar de",
+          "ex": "Despite being tired, I finished my English practice."
+        },
+        {
+          "word": "Although + oración",
+          "es": "Aunque",
+          "ex": "Although it rained heavily, we still enjoyed the trip."
+        },
+        {
+          "word": "Preguntas Indirectas",
+          "es": "Más corteses (orden afirmativo)",
+          "ex": "Could you tell me where the nearest station is?"
+        }
+      ],
+      "phrasalVerbs": [
+        {
+          "pv": "Give up",
+          "es": "Rendirse",
+          "ex": "Never give up on your goals."
+        },
+        {
+          "pv": "Figure out",
+          "es": "Descubrir / Resolver",
+          "ex": "I finally figured out how to use this grammar rule."
+        },
+        {
+          "pv": "Put off",
+          "es": "Posponer",
+          "ex": "Don't put off studying until the last minute."
+        },
+        {
+          "pv": "Run out of",
+          "es": "Quedarse sin",
+          "ex": "We ran out of coffee this morning."
+        },
+        {
+          "pv": "Look forward to + -ing",
+          "es": "Esperar con ilusión",
+          "ex": "I look forward to speaking fluently."
+        },
+        {
+          "pv": "Carry on",
+          "es": "Continuar / Seguir",
+          "ex": "Carry on practicing every day."
+        }
+      ]
+    },
+    "workAndDebate": [
+      {
+        "cat": "Debate / Opinión",
+        "en": "From my point of view...",
+        "es": "Desde mi punto de vista...",
+        "ex": "From my point of view, remote work saves a lot of time."
+      },
+      {
+        "cat": "Ventajas / Desventajas",
+        "en": "On the one hand... on the other hand...",
+        "es": "Por un lado... por otro lado...",
+        "ex": "On the one hand it is convenient; on the other hand it can be isolating."
+      },
+      {
+        "cat": "Collocation laboral",
+        "en": "Make a decision",
+        "es": "Tomar una decisión (no \"take\" aquí)",
+        "ex": "We need to make a decision before Friday."
+      },
+      {
+        "cat": "Collocation laboral",
+        "en": "Reach an agreement",
+        "es": "Llegar a un acuerdo",
+        "ex": "Both teams worked hard to reach an agreement."
+      },
+      {
+        "cat": "Collocation laboral",
+        "en": "Meet a deadline",
+        "es": "Cumplir un plazo de entrega",
+        "ex": "Good planning helps us meet every deadline."
+      },
+      {
+        "cat": "Entrevista",
+        "en": "Strengths and weaknesses",
+        "es": "Fortalezas y debilidades",
+        "ex": "One of my main strengths is problem-solving."
       }
     ]
   }
