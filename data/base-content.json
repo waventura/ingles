@@ -4287,27 +4287,32 @@
       {
         "title": "Presente Perfecto Simple (have/has + participio)",
         "use": "Experiencias de vida o acciones que empezaron en el pasado y siguen conectadas al presente (ever, never, already, yet, for, since).",
-        "ex": "I have visited Spain twice. She has studied English for two years."
+        "ex": "I have visited Spain twice. She has studied English for two years.",
+        "pron": "/ai jav ví-si-ted spein tuáis. shi jas stá-did íng-lish for tu yirs/"
       },
       {
         "title": "Presente Perfecto Continuo (have/has been + -ing)",
         "use": "Enfatiza la duración de una acción que empezó en el pasado y continúa ahora.",
-        "ex": "I have been practicing my pronunciation all morning."
+        "ex": "I have been practicing my pronunciation all morning.",
+        "pron": "/ai jav bin prák-ti-sing mai pro-nan-si-éi-shon ol mór-ning/"
       },
       {
         "title": "Pasado Continuo (was/were + -ing)",
         "use": "Acción en progreso en el pasado, a menudo interrumpida por otra en Pasado Simple (when / while).",
-        "ex": "I was cooking dinner when my friend called me."
+        "ex": "I was cooking dinner when my friend called me.",
+        "pron": "/ai uas kú-king dí-ner uen mai frend kold mi/"
       },
       {
         "title": "Pasado Perfecto (had + participio)",
         "use": "El \"pasado del pasado\": una acción que ocurrió ANTES de otro evento pasado.",
-        "ex": "When I arrived at the station, the bus had already left."
+        "ex": "When I arrived at the station, the bus had already left.",
+        "pron": "/uen ai a-ráivd at de stéi-shon, de bas jad ol-ré-di left/"
       },
       {
         "title": "Contraste: Past Simple vs. Present Perfect",
         "use": "Past Simple = momento cerrado (yesterday, in 2022). Present Perfect = sin fecha cerrada o resultado presente.",
-        "ex": "I saw that movie last week. / I have already seen that movie."
+        "ex": "I saw that movie last week. / I have already seen that movie.",
+        "pron": "/ai so dat mú-vi last uík. / ai jav ol-ré-di sin dat mú-vi/"
       }
     ],
     "conditionals": [
@@ -4315,13 +4320,15 @@
         "name": "1° Condicional (Real / Probable)",
         "formula": "If + Presente Simple, ... will + verbo base",
         "use": "Situaciones reales o muy probables en el futuro.",
-        "ex": "If I study every day, I will pass the exam."
+        "ex": "If I study every day, I will pass the exam.",
+        "pron": "/if ai stá-di év-ri dei, ai uil pas di eg-zám/"
       },
       {
         "name": "2° Condicional (Imaginario / Hipotético)",
         "formula": "If + Pasado Simple, ... would + verbo base",
         "use": "Situaciones imaginarias, sueños o consejos en el presente (usa \"were\" con I/he/she: If I were you...).",
-        "ex": "If I had more money, I would travel around the world."
+        "ex": "If I had more money, I would travel around the world.",
+        "pron": "/if ai jad mor má-ni, ai uud trá-vel a-ráund de uórld/"
       }
     ],
     "passiveAndReported": [
@@ -4329,35 +4336,41 @@
         "name": "Voz Pasiva (Presente y Pasado Simple)",
         "formula": "am/is/are + participio  |  was/were + participio",
         "use": "Cuando importa más la acción o el objeto que quién la hizo.",
-        "ex": "English is spoken worldwide. The book was written in 1990."
+        "ex": "English is spoken worldwide. The book was written in 1990.",
+        "pron": "/íng-lish is spóu-ken uórld-uaid. de buk uas rí-ten in náin-tin náin-ti/"
       },
       {
         "name": "Estilo Indirecto (Reported Speech básico)",
         "formula": "Presente → Pasado  |  will → would  |  can → could",
         "use": "Para contar lo que otra persona dijo sin citar textualmente.",
-        "ex": "She said (that) she was tired and would rest early."
+        "ex": "She said (that) she was tired and would rest early.",
+        "pron": "/shi sed dat shi uas táierd and uud rest ér-li/"
       }
     ],
     "grammarExtras": [
       {
         "name": "Used to (Hábitos pasados)",
         "formula": "Sujeto + used to + verbo base (Neg: didn't use to)",
-        "ex": "I used to live in a small town, but now I live in the city."
+        "ex": "I used to live in a small town, but now I live in the city.",
+        "pron": "/ai iust tu liv in a smol taun, bat nau ai liv in de sí-ti/"
       },
       {
         "name": "Gerunds (-ing) vs. Infinitives (to + verbo)",
         "formula": "enjoy/like/finish + -ing  |  want/need/plan/decide + to + verbo",
-        "ex": "I enjoy listening to podcasts, and I want to improve my fluency."
+        "ex": "I enjoy listening to podcasts, and I want to improve my fluency.",
+        "pron": "/ai en-yói lí-se-ning tu pód-kasts, and ai uant tu im-prúv mai flú-en-si/"
       },
       {
         "name": "Pronombres Relativos (who, which, that, where)",
         "formula": "who (personas) • which (cosas) • where (lugares) • that (personas/cosas)",
-        "ex": "She is the teacher who helped me. This is the cafe where we met."
+        "ex": "She is the teacher who helped me. This is the cafe where we met.",
+        "pron": "/shi is de tí-cher ju jelpt mi. dis is de ka-féi uer ui met/"
       },
       {
         "name": "Modales de Probabilidad (might / may)",
         "formula": "Sujeto + might / may + verbo base",
-        "ex": "Take an umbrella; it might rain later this afternoon."
+        "ex": "Take an umbrella; it might rain later this afternoon.",
+        "pron": "/teik an am-bré-la; it mait rein léi-ter dis af-ter-nún/"
       }
     ],
     "vocabThemes": [
@@ -4368,22 +4381,26 @@
           {
             "en": "Boarding pass",
             "es": "Pase de abordar",
-            "ex": "Please show your passport and boarding pass."
+            "ex": "Please show your passport and boarding pass.",
+            "pron": "/bór-ding pas/"
           },
           {
             "en": "Accommodation",
             "es": "Alojamiento",
-            "ex": "We booked affordable accommodation near the beach."
+            "ex": "We booked affordable accommodation near the beach.",
+            "pron": "/a-ko-mo-déi-shon/"
           },
           {
             "en": "Delayed flight",
             "es": "Vuelo retrasado",
-            "ex": "Our flight was delayed for two hours."
+            "ex": "Our flight was delayed for two hours.",
+            "pron": "/di-léid flait/"
           },
           {
             "en": "Luggage / Suitcase",
             "es": "Equipaje / Maleta",
-            "ex": "My luggage did not arrive on time."
+            "ex": "My luggage did not arrive on time.",
+            "pron": "/lá-guich / sút-keis/"
           }
         ]
       },
@@ -4394,22 +4411,26 @@
           {
             "en": "Balanced diet",
             "es": "Dieta equilibrada",
-            "ex": "Eating a balanced diet gives you more energy."
+            "ex": "Eating a balanced diet gives you more energy.",
+            "pron": "/bá-lanst dái-et/"
           },
           {
             "en": "Work out",
             "es": "Hacer ejercicio",
-            "ex": "I try to work out three times a week."
+            "ex": "I try to work out three times a week.",
+            "pron": "/uork aut/"
           },
           {
             "en": "Sore throat",
             "es": "Dolor de garganta",
-            "ex": "I have a sore throat, so I will drink warm tea."
+            "ex": "I have a sore throat, so I will drink warm tea.",
+            "pron": "/sor zrout/"
           },
           {
             "en": "Get enough sleep",
             "es": "Dormir lo suficiente",
-            "ex": "Getting enough sleep improves your memory."
+            "ex": "Getting enough sleep improves your memory.",
+            "pron": "/get i-náf slip/"
           }
         ]
       },
@@ -4420,22 +4441,26 @@
           {
             "en": "Recycle",
             "es": "Reciclar",
-            "ex": "We should recycle plastic, paper, and glass."
+            "ex": "We should recycle plastic, paper, and glass.",
+            "pron": "/ri-sái-kol/"
           },
           {
             "en": "Climate change",
             "es": "Cambio climático",
-            "ex": "Climate change affects weather around the world."
+            "ex": "Climate change affects weather around the world.",
+            "pron": "/klái-met cheinch/"
           },
           {
             "en": "Password",
             "es": "Contraseña",
-            "ex": "Always use a strong password for your accounts."
+            "ex": "Always use a strong password for your accounts.",
+            "pron": "/pás-uord/"
           },
           {
             "en": "Upload / Download",
             "es": "Subir / Descargar",
-            "ex": "I uploaded my homework to the platform."
+            "ex": "I uploaded my homework to the platform.",
+            "pron": "/ap-lóud / daun-lóud/"
           }
         ]
       }
@@ -4446,51 +4471,60 @@
       {
         "title": "Futuro Continuo (will be + -ing)",
         "use": "Acción que estará en progreso en un momento específico del futuro.",
-        "ex": "This time tomorrow, I will be flying to Spain."
+        "ex": "This time tomorrow, I will be flying to Spain.",
+        "pron": "/dis taim tu-mó-rou, ai uil bi flái-ing tu spein/"
       },
       {
         "title": "Futuro Perfecto (will have + participio)",
         "use": "Acción que ya estará completada antes de un punto futuro (by next year, by 8 PM).",
-        "ex": "By next year, I will have finished my English program."
+        "ex": "By next year, I will have finished my English program.",
+        "pron": "/bai nekst yir, ai uil jav fí-nisht mai íng-lish próu-gram/"
       },
       {
         "title": "Pasado Perfecto Continuo (had been + -ing)",
         "use": "Duración de una actividad antes de otro evento en el pasado.",
-        "ex": "She was tired because she had been studying for four hours."
+        "ex": "She was tired because she had been studying for four hours.",
+        "pron": "/shi uas táierd bi-kóz shi jad bin stá-di-ing for for áuers/"
       }
     ],
     "conditionalsAndWishes": [
       {
         "name": "3° Condicional (Pasado imposible / Arrepentimiento)",
         "formula": "If + had + participio, ... would have + participio",
-        "ex": "If I had known about the traffic, I would have left earlier."
+        "ex": "If I had known about the traffic, I would have left earlier.",
+        "pron": "/if ai jad noun a-báut de trá-fik, ai uud jav left ér-lier/"
       },
       {
         "name": "Condicional Mixto (Pasado → Resultado presente)",
         "formula": "If + had + participio, ... would + verbo base (now)",
-        "ex": "If I had studied English as a child, I would be fluent now."
+        "ex": "If I had studied English as a child, I would be fluent now.",
+        "pron": "/if ai jad stá-did íng-lish as a chaild, ai uud bi flú-ent nau/"
       },
       {
         "name": "I wish / If only (Deseos y arrepentimientos)",
         "formula": "Deseo presente: wish + pasado  |  Arrepentimiento pasado: wish + had + participio",
-        "ex": "I wish I had more free time. / If only I had practiced more yesterday."
+        "ex": "I wish I had more free time. / If only I had practiced more yesterday.",
+        "pron": "/ai uish ai jad mor fri taim. / if óun-li ai jad prák-tist mor yés-ter-dei/"
       }
     ],
     "modalsAndCausative": [
       {
         "name": "Modales Perfectos (Especular sobre el pasado)",
         "formula": "must have (certeza) • might/could have (posibilidad) • should have (reproche/consejo pasado)",
-        "ex": "He must have forgotten his keys. / You should have called me earlier."
+        "ex": "He must have forgotten his keys. / You should have called me earlier.",
+        "pron": "/ji mast jav for-gó-ten jis kis. / iu shud jav kold mi ér-lier/"
       },
       {
         "name": "Causative: Have / Get something done",
         "formula": "Sujeto + have/get + objeto + participio",
-        "ex": "I had my car repaired yesterday. / I need to get my hair cut."
+        "ex": "I had my car repaired yesterday. / I need to get my hair cut.",
+        "pron": "/ai jad mai kar ri-pérd yés-ter-dei. / ai nid tu get mai jer kat/"
       },
       {
         "name": "Voz Pasiva Impersonal (Formal)",
         "formula": "It is said / believed / known that...",
-        "ex": "It is said that learning a second language keeps the brain young."
+        "ex": "It is said that learning a second language keeps the brain young.",
+        "pron": "/it is sed dat lér-ning a sé-kond láng-guich kips de brein yang/"
       }
     ],
     "connectorsAndPhrasals": {
@@ -4498,59 +4532,70 @@
         {
           "word": "Nevertheless",
           "es": "No obstante / Sin embargo",
-          "ex": "The exam was tough; nevertheless, she passed with honors."
+          "ex": "The exam was tough; nevertheless, she passed with honors.",
+          "pron": "/né-ver-de-les/ → /di eg-zám uas taf; né-ver-de-les, shi past uiz ó-nors/"
         },
         {
           "word": "Furthermore",
           "es": "Además (formal)",
-          "ex": "The course is practical; furthermore, it fits my schedule."
+          "ex": "The course is practical; furthermore, it fits my schedule.",
+          "pron": "/fér-der-mor/ → /de kors is prák-ti-kol; fér-der-mor, it fits mai ské-yul/"
         },
         {
           "word": "Despite + sustantivo/-ing",
           "es": "A pesar de",
-          "ex": "Despite being tired, I finished my English practice."
+          "ex": "Despite being tired, I finished my English practice.",
+          "pron": "/dis-páit/ → /dis-páit bí-ing táierd, ai fí-nisht mai íng-lish prák-tis/"
         },
         {
           "word": "Although + oración",
           "es": "Aunque",
-          "ex": "Although it rained heavily, we still enjoyed the trip."
+          "ex": "Although it rained heavily, we still enjoyed the trip.",
+          "pron": "/ol-dóu/ → /ol-dóu it reind jé-vi-li, ui stil en-yóid de trip/"
         },
         {
           "word": "Preguntas Indirectas",
           "es": "Más corteses (orden afirmativo)",
-          "ex": "Could you tell me where the nearest station is?"
+          "ex": "Could you tell me where the nearest station is?",
+          "pron": "/kud iu tel mi uer de ní-rest stéi-shon is?/"
         }
       ],
       "phrasalVerbs": [
         {
           "pv": "Give up",
           "es": "Rendirse",
-          "ex": "Never give up on your goals."
+          "ex": "Never give up on your goals.",
+          "pron": "/guiv ap/"
         },
         {
           "pv": "Figure out",
           "es": "Descubrir / Resolver",
-          "ex": "I finally figured out how to use this grammar rule."
+          "ex": "I finally figured out how to use this grammar rule.",
+          "pron": "/fí-guer aut/"
         },
         {
           "pv": "Put off",
           "es": "Posponer",
-          "ex": "Don't put off studying until the last minute."
+          "ex": "Don't put off studying until the last minute.",
+          "pron": "/put of/"
         },
         {
           "pv": "Run out of",
           "es": "Quedarse sin",
-          "ex": "We ran out of coffee this morning."
+          "ex": "We ran out of coffee this morning.",
+          "pron": "/ran aut ov/"
         },
         {
           "pv": "Look forward to + -ing",
           "es": "Esperar con ilusión",
-          "ex": "I look forward to speaking fluently."
+          "ex": "I look forward to speaking fluently.",
+          "pron": "/luk fór-uard tu/"
         },
         {
           "pv": "Carry on",
           "es": "Continuar / Seguir",
-          "ex": "Carry on practicing every day."
+          "ex": "Carry on practicing every day.",
+          "pron": "/ké-ri on/"
         }
       ]
     },
@@ -4559,37 +4604,43 @@
         "cat": "Debate / Opinión",
         "en": "From my point of view...",
         "es": "Desde mi punto de vista...",
-        "ex": "From my point of view, remote work saves a lot of time."
+        "ex": "From my point of view, remote work saves a lot of time.",
+        "pron": "/from mai point ov viu/"
       },
       {
         "cat": "Ventajas / Desventajas",
         "en": "On the one hand... on the other hand...",
         "es": "Por un lado... por otro lado...",
-        "ex": "On the one hand it is convenient; on the other hand it can be isolating."
+        "ex": "On the one hand it is convenient; on the other hand it can be isolating.",
+        "pron": "/on de uan jand... on di ó-der jand.../"
       },
       {
         "cat": "Collocation laboral",
         "en": "Make a decision",
         "es": "Tomar una decisión (no \"take\" aquí)",
-        "ex": "We need to make a decision before Friday."
+        "ex": "We need to make a decision before Friday.",
+        "pron": "/meik a di-sí-shon/"
       },
       {
         "cat": "Collocation laboral",
         "en": "Reach an agreement",
         "es": "Llegar a un acuerdo",
-        "ex": "Both teams worked hard to reach an agreement."
+        "ex": "Both teams worked hard to reach an agreement.",
+        "pron": "/rich an a-grí-ment/"
       },
       {
         "cat": "Collocation laboral",
         "en": "Meet a deadline",
         "es": "Cumplir un plazo de entrega",
-        "ex": "Good planning helps us meet every deadline."
+        "ex": "Good planning helps us meet every deadline.",
+        "pron": "/mit a déd-lain/"
       },
       {
         "cat": "Entrevista",
         "en": "Strengths and weaknesses",
         "es": "Fortalezas y debilidades",
-        "ex": "One of my main strengths is problem-solving."
+        "ex": "One of my main strengths is problem-solving.",
+        "pron": "/strengzs and uík-ne-ses/"
       }
     ]
   }

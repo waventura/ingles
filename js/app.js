@@ -1908,7 +1908,11 @@ function renderCefrCardList_(elId, items, accentCls) {
       ${it.use ? `<p class="text-[11px] text-slate-600">${escapeHtml(it.use)}</p>` : ''}
       ${it.ex ? `
         <button onclick="speak('${escapeAttr(it.ex)}')" class="w-full text-left bg-white hover:bg-indigo-50 px-3 py-2 rounded-lg border border-slate-200 text-xs font-semibold text-indigo-900 flex items-center justify-between gap-2 active:scale-[0.99] transition">
-          <span>"${escapeHtml(it.ex)}"</span><span class="shrink-0">🔊</span>
+          <div class="space-y-0.5 min-w-0">
+            <div>"${escapeHtml(it.ex)}"</div>
+            ${it.pron ? `<div class="text-[10px] font-mono text-purple-700/90 break-words">🗣️ ${escapeHtml(it.pron)}</div>` : ''}
+          </div>
+          <span class="shrink-0">🔊</span>
         </button>
       ` : ''}
     </div>
@@ -1930,9 +1934,10 @@ function renderCefrB1Vocab() {
 
   const active = themes.find(t => t.id === currentCefrB1Vocab) || themes[0];
   gridEl.innerHTML = (active.items || []).map(it => `
-    <button onclick="speak('${escapeAttr(it.en + '. ' + it.ex)}')" class="min-h-[56px] text-left bg-slate-50 hover:bg-sky-50 p-3 rounded-xl border border-slate-200 flex items-center justify-between gap-2 active:scale-[0.99] transition">
+    <button onclick="speak('${escapeAttr(it.en + '. ' + it.ex)}')" class="min-h-[60px] text-left bg-slate-50 hover:bg-sky-50 p-3 rounded-xl border border-slate-200 flex items-center justify-between gap-2 active:scale-[0.99] transition">
       <div class="space-y-0.5 min-w-0">
         <div class="font-extrabold text-sky-800">${escapeHtml(it.en)} <span class="font-semibold text-slate-500">— ${escapeHtml(it.es)}</span></div>
+        ${it.pron ? `<div class="text-[10px] font-mono text-purple-700">🗣️ ${escapeHtml(it.pron)}</div>` : ''}
         <div class="text-[11px] italic text-slate-600">"${escapeHtml(it.ex)}"</div>
       </div>
       <span class="shrink-0">🔊</span>
@@ -1962,9 +1967,10 @@ function renderCefrModules() {
         <div class="font-extrabold text-purple-800">🔗 Conectores Avanzados y Preguntas Indirectas:</div>
         ${conns.map(c => `
           <button onclick="speak('${escapeAttr(c.ex)}')" class="w-full text-left bg-slate-50 hover:bg-purple-50 p-2.5 rounded-xl border border-slate-200 flex items-center justify-between gap-2">
-            <div class="space-y-0.5">
+            <div class="space-y-0.5 min-w-0">
               <div><strong class="text-purple-800">${escapeHtml(c.word)}</strong> <span class="text-slate-500 font-semibold">— ${escapeHtml(c.es)}</span></div>
               <div class="text-[11px] italic text-slate-700">"${escapeHtml(c.ex)}"</div>
+              ${c.pron ? `<div class="text-[10px] font-mono text-purple-700/90 break-words">🗣️ ${escapeHtml(c.pron)}</div>` : ''}
             </div>
             <span class="shrink-0">🔊</span>
           </button>
@@ -1975,8 +1981,9 @@ function renderCefrModules() {
         <div class="grid grid-cols-1 sm:grid-cols-2 gap-2">
           ${pvs.map(p => `
             <button onclick="speak('${escapeAttr(p.pv + '. ' + p.ex)}')" class="text-left bg-fuchsia-50/50 hover:bg-fuchsia-50 p-2.5 rounded-xl border border-fuchsia-200 flex items-center justify-between gap-2">
-              <div class="space-y-0.5">
+              <div class="space-y-0.5 min-w-0">
                 <div class="font-extrabold text-fuchsia-800">${escapeHtml(p.pv)} <span class="font-semibold text-slate-500">(${escapeHtml(p.es)})</span></div>
+                ${p.pron ? `<div class="text-[10px] font-mono text-purple-700">🗣️ ${escapeHtml(p.pron)}</div>` : ''}
                 <div class="text-[11px] italic text-slate-600">"${escapeHtml(p.ex)}"</div>
               </div>
               <span class="shrink-0">🔊</span>
@@ -1991,11 +1998,12 @@ function renderCefrModules() {
   if (workEl && Array.isArray(b2.workAndDebate)) {
     workEl.innerHTML = b2.workAndDebate.map(w => `
       <button onclick="speak('${escapeAttr(w.ex)}')" class="w-full text-left bg-slate-50 hover:bg-indigo-50 p-3 rounded-xl border border-slate-200 flex items-center justify-between gap-2">
-        <div class="space-y-0.5">
+        <div class="space-y-0.5 min-w-0">
           <div class="flex flex-wrap items-center gap-1.5">
             <span class="px-2 py-0.5 rounded bg-purple-100 text-purple-800 text-[10px] font-black">${escapeHtml(w.cat)}</span>
             <strong class="text-indigo-800">${escapeHtml(w.en)}</strong>
           </div>
+          ${w.pron ? `<div class="text-[10px] font-mono text-purple-700">🗣️ ${escapeHtml(w.pron)}</div>` : ''}
           <div class="text-[11px] text-slate-500 font-semibold">🇪🇸 ${escapeHtml(w.es)}</div>
           <div class="text-[11px] italic text-slate-700">"${escapeHtml(w.ex)}"</div>
         </div>
