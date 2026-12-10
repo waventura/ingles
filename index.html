@@ -340,6 +340,70 @@
         </div>
       </details>
 
+      <!-- B1 Tema 0: Abecedario (A-Z) y Números -->
+      <details open class="bg-white rounded-2xl border border-slate-200 shadow-sm overflow-hidden">
+        <summary class="p-4 flex items-center justify-between cursor-pointer select-none min-h-[56px]">
+          <span class="font-extrabold text-sm text-slate-900">0. Abecedario (A–Z) y Números (Cardinales &amp; Ordinales)</span>
+          <span class="chevron text-slate-400 text-xs">▼</span>
+        </summary>
+        <div class="px-4 pb-4 space-y-4 text-xs border-t border-slate-100 pt-3">
+          <!-- Abecedario A-Z -->
+          <div class="space-y-2">
+            <div class="flex flex-wrap items-center justify-between gap-2">
+              <div class="font-extrabold text-indigo-800 text-xs sm:text-sm">🔤 Abecedario en Inglés (Toca cada letra para escuchar)</div>
+              <span class="text-[10px] font-bold px-2 py-0.5 rounded-full bg-amber-100 text-amber-800">Vocales resaltadas</span>
+            </div>
+            <div id="alphabet-grid" class="grid grid-cols-4 sm:grid-cols-6 gap-1.5"></div>
+
+            <!-- Pares confusos -->
+            <div class="bg-rose-50 border border-rose-200 rounded-xl p-2.5 space-y-1">
+              <div class="font-extrabold text-rose-800">⚠️ Pares que más se confunden:</div>
+              <div class="flex flex-wrap gap-1.5">
+                <button onclick="speak('G. J.')" class="bg-white px-2.5 py-1 rounded-lg border border-rose-200 font-bold text-slate-800">G (/yi/) vs J (/yei/) 🔊</button>
+                <button onclick="speak('B. V.')" class="bg-white px-2.5 py-1 rounded-lg border border-rose-200 font-bold text-slate-800">B (/bi/) vs V (/vi/) 🔊</button>
+                <button onclick="speak('K. Q.')" class="bg-white px-2.5 py-1 rounded-lg border border-rose-200 font-bold text-slate-800">K (/kei/) vs Q (/kiu/) 🔊</button>
+                <button onclick="speak('C. Z.')" class="bg-white px-2.5 py-1 rounded-lg border border-rose-200 font-bold text-slate-800">C (/si/) vs Z (/zi/) 🔊</button>
+              </div>
+            </div>
+
+            <!-- Deletreador interactivo -->
+            <div class="bg-indigo-50/70 border border-indigo-200 rounded-xl p-3 space-y-2">
+              <div class="font-extrabold text-indigo-800">🎙️ Practica deletreando tu nombre o cualquier palabra:</div>
+              <div class="flex gap-2">
+                <input id="spell-input" type="text" placeholder="Ej. Wilber o gmail.com" class="flex-1 min-h-[42px] px-3 py-2 rounded-xl border border-indigo-200 bg-white text-xs focus:outline-none focus:ring-2 focus:ring-indigo-500" />
+                <button onclick="spellOutWord()" class="min-h-[42px] px-3.5 py-2 rounded-xl bg-indigo-600 text-white font-extrabold text-xs shrink-0 active:scale-95 transition">🔊 Deletrear</button>
+              </div>
+              <div id="spell-output" class="hidden text-xs font-mono text-indigo-900 bg-white rounded-lg p-2 border border-indigo-100"></div>
+            </div>
+          </div>
+
+          <!-- Números -->
+          <div class="space-y-2.5 pt-2 border-t border-slate-100">
+            <div class="font-extrabold text-purple-800 text-xs sm:text-sm">🔢 Números en Inglés (Toca para escuchar)</div>
+
+            <!-- Sub-filtros de Números -->
+            <div class="flex gap-1.5 overflow-x-auto no-scrollbar pb-0.5">
+              <button onclick="selectNumbersTab('basic')" data-numtab="basic" class="numtab-btn shrink-0 px-3 py-1.5 rounded-xl text-xs font-bold bg-purple-600 text-white">0 al 20</button>
+              <button onclick="selectNumbersTab('tens')" data-numtab="tens" class="numtab-btn shrink-0 px-3 py-1.5 rounded-xl text-xs font-bold bg-slate-100 text-slate-700">30 a 1,000,000</button>
+              <button onclick="selectNumbersTab('teenty')" data-numtab="teenty" class="numtab-btn shrink-0 px-3 py-1.5 rounded-xl text-xs font-bold bg-slate-100 text-slate-700">⚠️ -teen vs -ty</button>
+              <button onclick="selectNumbersTab('ordinals')" data-numtab="ordinals" class="numtab-btn shrink-0 px-3 py-1.5 rounded-xl text-xs font-bold bg-slate-100 text-slate-700">Ordinales (1st–31st)</button>
+            </div>
+
+            <div id="numbers-container"></div>
+
+            <!-- Escucha cualquier número -->
+            <div class="bg-purple-50/70 border border-purple-200 rounded-xl p-3 space-y-2">
+              <div class="font-extrabold text-purple-800">🎲 Escucha cualquier número en inglés:</div>
+              <div class="flex gap-2">
+                <input id="number-speak-input" type="number" inputmode="numeric" placeholder="Escribe un número (ej. 1995)" class="flex-1 min-h-[42px] px-3 py-2 rounded-xl border border-purple-200 bg-white text-xs focus:outline-none focus:ring-2 focus:ring-purple-500" />
+                <button onclick="speakCustomNumber()" class="min-h-[42px] px-3 py-2 rounded-xl bg-purple-600 text-white font-extrabold text-xs shrink-0 active:scale-95 transition">🔊 Oír</button>
+                <button onclick="speakRandomNumber()" class="min-h-[42px] px-3 py-2 rounded-xl bg-white border border-purple-200 text-purple-700 font-extrabold text-xs shrink-0 active:scale-95 transition" title="Número al azar">🎲</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </details>
+
       <!-- B1 Tema 1 -->
       <details class="bg-white rounded-2xl border border-slate-200 shadow-sm overflow-hidden">
         <summary class="p-4 flex items-center justify-between cursor-pointer select-none min-h-[56px]">

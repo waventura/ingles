@@ -1582,6 +1582,164 @@ function renderB2Extra() {
 }
 
 // ============================================================
+// B1 EXTRA: ABECEDARIO (A-Z), DELETREADOR Y NÚMEROS
+// ============================================================
+function renderAlphabet() {
+  const el = document.getElementById('alphabet-grid');
+  if (!el) return;
+  const letters = BASE_DATA.alphabet || [];
+  el.innerHTML = letters.map(item => `
+    <button onclick="speak('${escapeAttr(item.l)}')" class="min-h-[54px] rounded-xl border p-2 text-center flex flex-col items-center justify-center active:scale-95 transition ${item.v ? 'bg-amber-50 border-amber-300 hover:bg-amber-100' : 'bg-slate-50 border-slate-200 hover:bg-indigo-50'}">
+      <span class="text-base font-black ${item.v ? 'text-amber-800' : 'text-indigo-700'} leading-none">${escapeHtml(item.l)}</span>
+      <span class="text-[10px] font-mono text-slate-500 mt-1">${escapeHtml(item.p)}</span>
+    </button>
+  `).join('');
+}
+
+function spellOutWord() {
+  const input = document.getElementById('spell-input');
+  const out = document.getElementById('spell-output');
+  const raw = (input?.value || '').trim();
+  if (!raw) {
+    showToast('Escribe un nombre, palabra o correo para deletrear.');
+    return;
+  }
+  const map = {};
+  (BASE_DATA.alphabet || []).forEach(a => { map[a.l] = a.p; });
+  const symbols = { '@': 'at', '.': 'dot', '_': 'underscore', '-': 'hyphen', '/': 'slash', ' ': 'space' };
+
+  const chars = Array.from(raw);
+  const spokenParts = [];
+  const displayParts = [];
+
+  chars.forEach(ch => {
+    const up = ch.toUpperCase();
+    if (symbols[ch]) {
+      spokenParts.push(symbols[ch]);
+      displayParts.push(`${ch === ' ' ? '␣' : ch}(${symbols[ch]})`);
+    } else if (map[up]) {
+      spokenParts.push(up);
+      displayParts.push(`${up} ${map[up]}`);
+    } else {
+      spokenParts.push(ch);
+      displayParts.push(ch);
+    }
+  });
+
+  if (out) {
+    out.textContent = displayParts.join(' • ');
+    out.classList.remove('hidden');
+  }
+  speak(spokenParts.join(', '));
+}
+
+let currentNumbersTab = 'basic';
+
+function selectNumbersTab(tab) {
+  currentNumbersTab = tab;
+  document.querySelectorAll('.numtab-btn').forEach(btn => {
+    const active = btn.dataset.numtab === tab;
+    btn.className = active
+      ? 'numtab-btn shrink-0 px-3 py-1.5 rounded-xl text-xs font-bold bg-purple-600 text-white'
+      : 'numtab-btn shrink-0 px-3 py-1.5 rounded-xl text-xs font-bold bg-slate-100 text-slate-700';
+  });
+  renderNumbers();
+}
+
+function renderNumbers() {
+  const el = document.getElementById('numbers-container');
+  const nums = BASE_DATA.numbers;
+  if (!el || !nums) return;
+
+  if (currentNumbersTab === 'basic') {
+    el.innerHTML = `
+      <div class="grid grid-cols-3 sm:grid-cols-4 gap-1.5">
+        ${(nums.basic || []).map(item => `
+          <button onclick="speak('${escapeAttr(item.n === '0' ? 'zero' : item.w)}')" class="min-h-[50px] bg-slate-50 hover:bg-purple-50 border border-slate-200 rounded-xl p-2 text-left flex items-center justify-between gap-1 active:scale-95 transition">
+            <div class="min-w-0">
+              <div class="font-black text-purple-700 text-sm leading-none">${escapeHtml(item.n)}</div>
+              <div class="text-[11px] font-semibold text-slate-600 truncate mt-0.5">${escapeHtml(item.w)}</div>
+            </div>
+            <span class="text-xs shrink-0">🔊</span>
+          </button>
+        `).join('')}
+      </div>
+    `;
+  } else if (currentNumbersTab === 'tens') {
+    el.innerHTML = `
+      <div class="space-y-2">
+        <div class="bg-amber-50 border border-amber-200 rounded-xl p-2 text-[11px] text-amber-900">
+          <strong>⚠️ Ojo con 40:</strong> Se escribe <strong>Forty</strong> (sin "u"), a diferencia de <em>Four</em> (4) y <em>Fourteen</em> (14).
+        </div>
+        <div class="grid grid-cols-2 sm:grid-cols-3 gap-2">
+          ${(nums.tensAndBig || []).map(item => `
+            <button onclick="speak('${escapeAttr(item.w)}')" class="min-h-[52px] bg-slate-50 hover:bg-purple-50 border border-slate-200 rounded-xl px-3 py-2 text-left flex items-center justify-between gap-2 active:scale-95 transition">
+              <div>
+                <div class="font-black text-purple-700 text-sm leading-none">${escapeHtml(item.n)}</div>
+                <div class="text-[11px] font-semibold text-slate-600 mt-0.5">${escapeHtml(item.w)}</div>
+              </div>
+              <span class="shrink-0">🔊</span>
+            </button>
+          `).join('')}
+        </div>
+      </div>
+    `;
+  } else if (currentNumbersTab === 'teenty') {
+    el.innerHTML = `
+      <div class="space-y-2">
+        <div class="bg-rose-50 border border-rose-200 rounded-xl p-2 text-[11px] text-rose-900">
+          <strong>🎧 Entrena el oído:</strong> En <strong>-teen</strong> (13–19) la fuerza va al final (<em>fif-<strong>TEEN</strong></em>). En <strong>-ty</strong> (30–90) la fuerza va al inicio (<em><strong>FIF</strong>-ty</em>).
+        </div>
+        <div class="space-y-1.5">
+          ${(nums.teenVsTy || []).map(pair => `
+            <div class="grid grid-cols-2 gap-2">
+              <button onclick="speak('${escapeAttr(pair.teenW)}')" class="min-h-[46px] bg-indigo-50/70 hover:bg-indigo-100 border border-indigo-200 rounded-xl px-3 py-2 flex items-center justify-between gap-1 active:scale-95 transition">
+                <span><strong class="text-indigo-800">${escapeHtml(pair.teenN)}</strong> ${escapeHtml(pair.teenW)}</span><span>🔊</span>
+              </button>
+              <button onclick="speak('${escapeAttr(pair.tyW)}')" class="min-h-[46px] bg-purple-50/70 hover:bg-purple-100 border border-purple-200 rounded-xl px-3 py-2 flex items-center justify-between gap-1 active:scale-95 transition">
+                <span><strong class="text-purple-800">${escapeHtml(pair.tyN)}</strong> ${escapeHtml(pair.tyW)}</span><span>🔊</span>
+              </button>
+            </div>
+          `).join('')}
+        </div>
+      </div>
+    `;
+  } else if (currentNumbersTab === 'ordinals') {
+    el.innerHTML = `
+      <div class="grid grid-cols-2 sm:grid-cols-3 gap-2">
+        ${(nums.ordinals || []).map(item => `
+          <button onclick="speak('${escapeAttr(item.w)}')" class="min-h-[50px] bg-slate-50 hover:bg-indigo-50 border border-slate-200 rounded-xl px-3 py-2 text-left flex items-center justify-between gap-1 active:scale-95 transition">
+            <div>
+              <div class="font-black text-indigo-700 text-sm leading-none">${escapeHtml(item.n)}</div>
+              <div class="text-[11px] font-semibold text-slate-600 mt-0.5">${escapeHtml(item.w)}</div>
+            </div>
+            <span class="shrink-0">🔊</span>
+          </button>
+        `).join('')}
+      </div>
+    `;
+  }
+}
+
+function speakCustomNumber() {
+  const input = document.getElementById('number-speak-input');
+  const val = (input?.value || '').trim();
+  if (!val) {
+    showToast('Escribe un número primero.');
+    return;
+  }
+  speak(val);
+}
+
+function speakRandomNumber() {
+  const n = Math.floor(Math.random() * 1000);
+  const input = document.getElementById('number-speak-input');
+  if (input) input.value = String(n);
+  speak(String(n));
+  showToast(`🎲 Escuchando: ${n}`);
+}
+
+// ============================================================
 // ARRANQUE INICIAL
 // ============================================================
 function renderAllDynamic() {
@@ -1591,6 +1749,8 @@ function renderAllDynamic() {
   updateProgressUI();
   renderCustomNotes();
   renderClassroom();
+  renderAlphabet();
+  renderNumbers();
   renderPronounsTable();
   renderProfessions();
   renderVocabThemes();

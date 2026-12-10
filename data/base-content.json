@@ -1,6 +1,11 @@
 {
   "topics": [
     {
+      "id": "b1_0",
+      "level": "B1",
+      "title": "0. Abecedario (A–Z) y Números"
+    },
+    {
       "id": "b1_1",
       "level": "B1",
       "title": "1. Deletreo, Correos y Fechas"
@@ -1429,6 +1434,41 @@
       "es": "Sin embargo",
       "pron": "/jau-é-ver/",
       "ex": "It was difficult; however, I did it."
+    },
+    {
+      "cat": "Números y ABC (B1)",
+      "en": "G (/yi/) vs. J (/yei/)",
+      "es": "Letras G y J (¡no confundir!)",
+      "pron": "/yi/ vs /yei/",
+      "ex": "G as in green, J as in July."
+    },
+    {
+      "cat": "Números y ABC (B1)",
+      "en": "A, E, I",
+      "es": "Vocales clave al deletrear",
+      "pron": "/ei/, /i/, /ai/",
+      "ex": "My name is spelled with A, E, and I."
+    },
+    {
+      "cat": "Números y ABC (B1)",
+      "en": "Forty (40)",
+      "es": "Cuarenta (se escribe SIN u)",
+      "pron": "/fór-ti/",
+      "ex": "My father is forty years old."
+    },
+    {
+      "cat": "Números y ABC (B1)",
+      "en": "Fifteen (15) vs. Fifty (50)",
+      "es": "Quince vs. Cincuenta",
+      "pron": "/fif-tín/ vs /fíf-ti/",
+      "ex": "The class starts in fifteen minutes."
+    },
+    {
+      "cat": "Números y ABC (B1)",
+      "en": "Twelfth (12th)",
+      "es": "Duodécimo / Día 12",
+      "pron": "/tuélfz/",
+      "ex": "My birthday is on May twelfth."
     }
   ],
   "quizBank": [
@@ -1915,6 +1955,50 @@
       ],
       "ans": 1,
       "exp": "How often pregunta con qué frecuencia realizas una actividad."
+    },
+    {
+      "level": "B1",
+      "q": "Abecedario: ¿Cómo se pronuncian las letras \"G\" y \"J\" en inglés?",
+      "opts": [
+        "G = /yei/ y J = /yi/",
+        "G = /yi/ y J = /yei/",
+        "Ambas suenan igual"
+      ],
+      "ans": 1,
+      "exp": "G suena /yi/ y J suena /yei/. ¡Es uno de los pares que más se confunden al deletrear!"
+    },
+    {
+      "level": "B1",
+      "q": "Abecedario: ¿Cómo se pronuncia la vocal \"I\" al deletrear un nombre?",
+      "opts": [
+        "/i/",
+        "/ai/",
+        "/ei/"
+      ],
+      "ans": 1,
+      "exp": "En inglés: A = /ei/, E = /i/, I = /ai/."
+    },
+    {
+      "level": "B1",
+      "q": "Números (spelling): ¿Cómo se escribe correctamente el número 40?",
+      "opts": [
+        "Fourty",
+        "Forty",
+        "Forteen"
+      ],
+      "ans": 1,
+      "exp": "40 se escribe \"Forty\" (sin la \"u\"), a diferencia de \"Four\" (4) y \"Fourteen\" (14)."
+    },
+    {
+      "level": "B1",
+      "q": "Números (-teen vs -ty): ¿Qué número es \"Fifteen\"?",
+      "opts": [
+        "50",
+        "15",
+        "5"
+      ],
+      "ans": 1,
+      "exp": "Los números terminados en -teen son del 13 al 19 (Fifteen = 15; Fifty = 50)."
     }
   ],
   "homework": {
@@ -3286,6 +3370,341 @@
         "comp": "good → better • bad → worse",
         "sup": "the best • the worst",
         "ex": "My English is better now. Practice is the best way to learn."
+      }
+    ]
+  },
+  "alphabet": [
+    {
+      "l": "A",
+      "p": "/ei/",
+      "v": true
+    },
+    {
+      "l": "B",
+      "p": "/bi/"
+    },
+    {
+      "l": "C",
+      "p": "/si/"
+    },
+    {
+      "l": "D",
+      "p": "/di/"
+    },
+    {
+      "l": "E",
+      "p": "/i/",
+      "v": true
+    },
+    {
+      "l": "F",
+      "p": "/ef/"
+    },
+    {
+      "l": "G",
+      "p": "/yi/"
+    },
+    {
+      "l": "H",
+      "p": "/eich/"
+    },
+    {
+      "l": "I",
+      "p": "/ai/",
+      "v": true
+    },
+    {
+      "l": "J",
+      "p": "/yei/"
+    },
+    {
+      "l": "K",
+      "p": "/kei/"
+    },
+    {
+      "l": "L",
+      "p": "/el/"
+    },
+    {
+      "l": "M",
+      "p": "/em/"
+    },
+    {
+      "l": "N",
+      "p": "/en/"
+    },
+    {
+      "l": "O",
+      "p": "/ou/",
+      "v": true
+    },
+    {
+      "l": "P",
+      "p": "/pi/"
+    },
+    {
+      "l": "Q",
+      "p": "/kiu/"
+    },
+    {
+      "l": "R",
+      "p": "/ar/"
+    },
+    {
+      "l": "S",
+      "p": "/es/"
+    },
+    {
+      "l": "T",
+      "p": "/ti/"
+    },
+    {
+      "l": "U",
+      "p": "/iu/",
+      "v": true
+    },
+    {
+      "l": "V",
+      "p": "/vi/"
+    },
+    {
+      "l": "W",
+      "p": "/dábol-iu/"
+    },
+    {
+      "l": "X",
+      "p": "/eks/"
+    },
+    {
+      "l": "Y",
+      "p": "/uai/"
+    },
+    {
+      "l": "Z",
+      "p": "/zi/"
+    }
+  ],
+  "numbers": {
+    "basic": [
+      {
+        "n": "0",
+        "w": "Zero / Oh"
+      },
+      {
+        "n": "1",
+        "w": "One"
+      },
+      {
+        "n": "2",
+        "w": "Two"
+      },
+      {
+        "n": "3",
+        "w": "Three"
+      },
+      {
+        "n": "4",
+        "w": "Four"
+      },
+      {
+        "n": "5",
+        "w": "Five"
+      },
+      {
+        "n": "6",
+        "w": "Six"
+      },
+      {
+        "n": "7",
+        "w": "Seven"
+      },
+      {
+        "n": "8",
+        "w": "Eight"
+      },
+      {
+        "n": "9",
+        "w": "Nine"
+      },
+      {
+        "n": "10",
+        "w": "Ten"
+      },
+      {
+        "n": "11",
+        "w": "Eleven"
+      },
+      {
+        "n": "12",
+        "w": "Twelve"
+      },
+      {
+        "n": "13",
+        "w": "Thirteen"
+      },
+      {
+        "n": "14",
+        "w": "Fourteen"
+      },
+      {
+        "n": "15",
+        "w": "Fifteen"
+      },
+      {
+        "n": "16",
+        "w": "Sixteen"
+      },
+      {
+        "n": "17",
+        "w": "Seventeen"
+      },
+      {
+        "n": "18",
+        "w": "Eighteen"
+      },
+      {
+        "n": "19",
+        "w": "Nineteen"
+      },
+      {
+        "n": "20",
+        "w": "Twenty"
+      }
+    ],
+    "tensAndBig": [
+      {
+        "n": "30",
+        "w": "Thirty"
+      },
+      {
+        "n": "40",
+        "w": "Forty"
+      },
+      {
+        "n": "50",
+        "w": "Fifty"
+      },
+      {
+        "n": "60",
+        "w": "Sixty"
+      },
+      {
+        "n": "70",
+        "w": "Seventy"
+      },
+      {
+        "n": "80",
+        "w": "Eighty"
+      },
+      {
+        "n": "90",
+        "w": "Ninety"
+      },
+      {
+        "n": "100",
+        "w": "One hundred"
+      },
+      {
+        "n": "1,000",
+        "w": "One thousand"
+      },
+      {
+        "n": "1,000,000",
+        "w": "One million"
+      }
+    ],
+    "teenVsTy": [
+      {
+        "teenN": "13",
+        "teenW": "Thirteen",
+        "tyN": "30",
+        "tyW": "Thirty"
+      },
+      {
+        "teenN": "14",
+        "teenW": "Fourteen",
+        "tyN": "40",
+        "tyW": "Forty"
+      },
+      {
+        "teenN": "15",
+        "teenW": "Fifteen",
+        "tyN": "50",
+        "tyW": "Fifty"
+      },
+      {
+        "teenN": "16",
+        "teenW": "Sixteen",
+        "tyN": "60",
+        "tyW": "Sixty"
+      },
+      {
+        "teenN": "17",
+        "teenW": "Seventeen",
+        "tyN": "70",
+        "tyW": "Seventy"
+      },
+      {
+        "teenN": "18",
+        "teenW": "Eighteen",
+        "tyN": "80",
+        "tyW": "Eighty"
+      },
+      {
+        "teenN": "19",
+        "teenW": "Nineteen",
+        "tyN": "90",
+        "tyW": "Ninety"
+      }
+    ],
+    "ordinals": [
+      {
+        "n": "1st",
+        "w": "First"
+      },
+      {
+        "n": "2nd",
+        "w": "Second"
+      },
+      {
+        "n": "3rd",
+        "w": "Third"
+      },
+      {
+        "n": "4th",
+        "w": "Fourth"
+      },
+      {
+        "n": "5th",
+        "w": "Fifth"
+      },
+      {
+        "n": "8th",
+        "w": "Eighth"
+      },
+      {
+        "n": "9th",
+        "w": "Ninth"
+      },
+      {
+        "n": "12th",
+        "w": "Twelfth"
+      },
+      {
+        "n": "20th",
+        "w": "Twentieth"
+      },
+      {
+        "n": "21st",
+        "w": "Twenty-first"
+      },
+      {
+        "n": "22nd",
+        "w": "Twenty-second"
+      },
+      {
+        "n": "31st",
+        "w": "Thirty-first"
       }
     ]
   }
