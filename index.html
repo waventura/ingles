@@ -66,7 +66,7 @@
             Inglés B1 &amp; B2 Prácticas
           </h1>
           <p class="text-[11px] text-slate-500 font-medium truncate">
-            Guía Interactiva • Classroom Sync
+            Guía Interactiva • Speaking &amp; Gramática
           </p>
         </div>
       </div>
@@ -74,7 +74,7 @@
       <!-- Navegación Desktop -->
       <nav class="hidden md:flex items-center gap-1 bg-slate-100 p-1 rounded-xl">
         <button onclick="switchTab('home')" data-nav="home" class="nav-btn px-2.5 py-1.5 rounded-lg text-xs font-bold transition">🏠 Inicio</button>
-        <button onclick="switchTab('classroom')" data-nav="classroom" class="nav-btn px-2.5 py-1.5 rounded-lg text-xs font-bold transition">📚 Classroom</button>
+        <button onclick="switchTab('classroom')" data-nav="classroom" class="hidden px-2.5 py-1.5 rounded-lg text-xs font-bold transition">📚 Classroom</button>
         <button onclick="switchTab('b1')" data-nav="b1" class="nav-btn px-2.5 py-1.5 rounded-lg text-xs font-bold transition">📘 B1</button>
         <button onclick="switchTab('b2')" data-nav="b2" class="nav-btn px-2.5 py-1.5 rounded-lg text-xs font-bold transition">🚀 B2</button>
         <button onclick="switchTab('qbank')" data-nav="qbank" class="nav-btn px-2.5 py-1.5 rounded-lg text-xs font-bold transition">🎙️ Q-Bank</button>
@@ -120,20 +120,20 @@
           <div id="progress-bar" class="h-full bg-amber-300 rounded-full transition-all duration-500" style="width: 0%"></div>
         </div>
         <div class="grid grid-cols-3 gap-2 mt-4">
-          <button onclick="switchTab('classroom')" class="min-h-[44px] bg-white text-indigo-700 font-extrabold text-xs rounded-xl px-2 py-2 shadow-sm active:scale-95 transition">
-            📚 Classroom
+          <button onclick="switchTab('qbank')" id="home-qbank-btn" class="min-h-[44px] bg-white text-indigo-700 font-extrabold text-xs rounded-xl px-2 py-2 shadow-sm active:scale-95 transition">
+            🎙️ 36 Preguntas
           </button>
-          <button onclick="switchTab('qbank')" id="home-qbank-btn" class="min-h-[44px] bg-white/15 hover:bg-white/25 text-white font-bold text-xs rounded-xl px-2 py-2 border border-white/25 active:scale-95 transition">
-            🎙️ 20 Preguntas
+          <button onclick="switchTab('b2')" class="min-h-[44px] bg-white/15 hover:bg-white/25 text-white font-bold text-xs rounded-xl px-2 py-2 border border-white/25 active:scale-95 transition">
+            🚀 Ver B2
           </button>
           <button onclick="switchTab('practice')" id="home-quiz-btn" class="min-h-[44px] bg-white/15 hover:bg-white/25 text-white font-bold text-xs rounded-xl px-2 py-2 border border-white/25 active:scale-95 transition">
-            🎯 Quiz (28)
+            🎯 Quiz (61)
           </button>
         </div>
       </div>
 
-      <!-- Resumen rápido de Classroom Sync -->
-      <div id="home-classroom-banner" class="bg-white rounded-2xl border border-emerald-200 shadow-sm p-4 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+      <!-- Resumen rápido de Classroom Sync (oculto por defecto) -->
+      <div id="home-classroom-banner" class="hidden bg-white rounded-2xl border border-emerald-200 shadow-sm p-4 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
         <div class="flex items-start gap-3">
           <div class="w-10 h-10 rounded-xl bg-emerald-100 text-emerald-700 flex items-center justify-center text-lg shrink-0">📚</div>
           <div class="space-y-0.5">
@@ -1458,11 +1458,11 @@
   <!-- BARRA INFERIOR MÓVIL (APP NATIVA)                         -->
   <!-- ========================================================= -->
   <nav class="md:hidden fixed bottom-0 inset-x-0 z-40 nav-safe bg-white/95 backdrop-blur-md border-t border-slate-200 shadow-[0_-4px_16px_rgba(0,0,0,0.05)]">
-    <div class="grid grid-cols-6 h-16 max-w-lg mx-auto">
+    <div class="grid grid-cols-5 h-16 max-w-lg mx-auto">
       <button onclick="switchTab('home')" data-nav="home" class="nav-btn flex flex-col items-center justify-center gap-0.5 text-[10px] font-bold text-slate-500">
         <span class="text-base">🏠</span><span>Inicio</span>
       </button>
-      <button onclick="switchTab('classroom')" data-nav="classroom" class="nav-btn flex flex-col items-center justify-center gap-0.5 text-[10px] font-bold text-slate-500">
+      <button onclick="switchTab('classroom')" data-nav="classroom" class="hidden flex-col items-center justify-center gap-0.5 text-[10px] font-bold text-slate-500">
         <span class="text-base">📚</span><span>Class</span>
       </button>
       <button onclick="switchTab('b1')" data-nav="b1" class="nav-btn flex flex-col items-center justify-center gap-0.5 text-[10px] font-bold text-slate-500">
