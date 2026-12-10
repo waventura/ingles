@@ -1558,7 +1558,11 @@ function renderB2Extra() {
         </div>
         <div class="text-[11px] text-slate-600">📐 ${escapeHtml(m.rule)}</div>
         <button onclick="speak('${escapeAttr(m.ex)}')" class="w-full text-left bg-white hover:bg-indigo-50 px-3 py-2 rounded-lg border border-slate-200 text-xs font-semibold text-indigo-900 flex items-center justify-between gap-2">
-          <span>"${escapeHtml(m.ex)}"</span><span class="shrink-0">🔊</span>
+          <div class="space-y-0.5 min-w-0">
+            <div>"${escapeHtml(m.ex)}"</div>
+            ${m.exEs ? `<div class="text-[11px] font-normal text-slate-500">🇪🇸 ${escapeHtml(m.exEs)}</div>` : ''}
+          </div>
+          <span class="shrink-0">🔊</span>
         </button>
       </div>
     `).join('');
@@ -1574,7 +1578,11 @@ function renderB2Extra() {
           <span class="px-2 py-0.5 rounded-md bg-purple-100 text-purple-800 font-bold">Sup: ${escapeHtml(c.sup)}</span>
         </div>
         <button onclick="speak('${escapeAttr(c.ex)}')" class="w-full text-left bg-white hover:bg-purple-50 px-3 py-2 rounded-lg border border-slate-200 text-xs font-semibold text-slate-800 flex items-center justify-between gap-2">
-          <span>"${escapeHtml(c.ex)}"</span><span class="shrink-0">🔊</span>
+          <div class="space-y-0.5 min-w-0">
+            <div>"${escapeHtml(c.ex)}"</div>
+            ${c.exEs ? `<div class="text-[11px] font-normal text-slate-500">🇪🇸 ${escapeHtml(c.exEs)}</div>` : ''}
+          </div>
+          <span class="shrink-0">🔊</span>
         </button>
       </div>
     `).join('');
@@ -1911,6 +1919,7 @@ function renderCefrCardList_(elId, items, accentCls) {
           <div class="space-y-0.5 min-w-0">
             <div>"${escapeHtml(it.ex)}"</div>
             ${it.pron ? `<div class="text-[10px] font-mono text-purple-700/90 break-words">🗣️ ${escapeHtml(it.pron)}</div>` : ''}
+            ${it.exEs ? `<div class="text-[11px] font-normal text-slate-600">🇪🇸 ${escapeHtml(it.exEs)}</div>` : ''}
           </div>
           <span class="shrink-0">🔊</span>
         </button>
@@ -1971,6 +1980,7 @@ function renderCefrModules() {
               <div><strong class="text-purple-800">${escapeHtml(c.word)}</strong> <span class="text-slate-500 font-semibold">— ${escapeHtml(c.es)}</span></div>
               <div class="text-[11px] italic text-slate-700">"${escapeHtml(c.ex)}"</div>
               ${c.pron ? `<div class="text-[10px] font-mono text-purple-700/90 break-words">🗣️ ${escapeHtml(c.pron)}</div>` : ''}
+              ${c.exEs ? `<div class="text-[11px] text-slate-600">🇪🇸 ${escapeHtml(c.exEs)}</div>` : ''}
             </div>
             <span class="shrink-0">🔊</span>
           </button>

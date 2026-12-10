@@ -3701,31 +3701,36 @@
         "modal": "CAN / CAN'T",
         "es": "Poder (Habilidad / Permiso)",
         "rule": "Sujeto + can/can't + verbo base (sin \"to\")",
-        "ex": "I can speak English better now. Can you help me?"
+        "ex": "I can speak English better now. Can you help me?",
+        "exEs": "Ahora puedo hablar mejor inglés. ¿Puedes ayudarme?"
       },
       {
         "modal": "COULD",
         "es": "Podría / Pude (Cortesía o pasado)",
         "rule": "Ideal para pedir algo con mucha educación",
-        "ex": "Could you repeat that slowly, please?"
+        "ex": "Could you repeat that slowly, please?",
+        "exEs": "¿Podrías repetir eso despacio, por favor?"
       },
       {
         "modal": "SHOULD / SHOULDN'T",
         "es": "Debería (Consejo / Recomendación)",
         "rule": "Sujeto + should + verbo base",
-        "ex": "You should practice English 15 minutes every day."
+        "ex": "You should practice English 15 minutes every day.",
+        "exEs": "Deberías practicar inglés 15 minutos todos los días."
       },
       {
         "modal": "HAVE TO / DON'T HAVE TO",
         "es": "Tener que (Obligación externa)",
         "rule": "Con He/She/It usa \"has to\" / \"doesn't have to\"",
-        "ex": "I have to wake up early tomorrow. She has to work on Saturday."
+        "ex": "I have to wake up early tomorrow. She has to work on Saturday.",
+        "exEs": "Tengo que despertarme temprano mañana. Ella tiene que trabajar el sábado."
       },
       {
         "modal": "MUST / MUSTN'T",
         "es": "Deber (Regla fuerte / Prohibición)",
         "rule": "Mustn't = está prohibido",
-        "ex": "You must study for the test. You mustn't use your phone during the exam."
+        "ex": "You must study for the test. You mustn't use your phone during the exam.",
+        "exEs": "Debes estudiar para el examen. No debes usar tu celular durante el examen."
       }
     ],
     "comparatives": [
@@ -3733,25 +3738,29 @@
         "rule": "Adjetivos cortos (1 sílaba)",
         "comp": "+ er (than)",
         "sup": "the + est",
-        "ex": "Today is colder than yesterday. Winter is the coldest season."
+        "ex": "Today is colder than yesterday. Winter is the coldest season.",
+        "exEs": "Hoy está más frío que ayer. El invierno es la estación más fría."
       },
       {
         "rule": "Terminados en -y",
         "comp": "-ier (than)",
         "sup": "the + -iest",
-        "ex": "English is easier than before. This is the easiest lesson."
+        "ex": "English is easier than before. This is the easiest lesson.",
+        "exEs": "El inglés es más fácil que antes. Esta es la lección más fácil."
       },
       {
         "rule": "Adjetivos largos (2+ sílabas)",
         "comp": "more + adj (than)",
         "sup": "the most + adj",
-        "ex": "This phone is more expensive than mine. It is the most useful app."
+        "ex": "This phone is more expensive than mine. It is the most useful app.",
+        "exEs": "Este celular es más caro que el mío. Es la app más útil."
       },
       {
         "rule": "Irregulares (¡Memorízalos!)",
         "comp": "good → better • bad → worse",
         "sup": "the best • the worst",
-        "ex": "My English is better now. Practice is the best way to learn."
+        "ex": "My English is better now. Practice is the best way to learn.",
+        "exEs": "Mi inglés está mejor ahora. Practicar es la mejor manera de aprender."
       }
     ]
   },
@@ -4288,31 +4297,36 @@
         "title": "Presente Perfecto Simple (have/has + participio)",
         "use": "Experiencias de vida o acciones que empezaron en el pasado y siguen conectadas al presente (ever, never, already, yet, for, since).",
         "ex": "I have visited Spain twice. She has studied English for two years.",
-        "pron": "/ai jav ví-si-ted spein tuáis. shi jas stá-did íng-lish for tu yirs/"
+        "pron": "/ai jav ví-si-ted spein tuáis. shi jas stá-did íng-lish for tu yirs/",
+        "exEs": "He visitado España dos veces. Ella ha estudiado inglés durante dos años."
       },
       {
         "title": "Presente Perfecto Continuo (have/has been + -ing)",
         "use": "Enfatiza la duración de una acción que empezó en el pasado y continúa ahora.",
         "ex": "I have been practicing my pronunciation all morning.",
-        "pron": "/ai jav bin prák-ti-sing mai pro-nan-si-éi-shon ol mór-ning/"
+        "pron": "/ai jav bin prák-ti-sing mai pro-nan-si-éi-shon ol mór-ning/",
+        "exEs": "He estado practicando mi pronunciación toda la mañana."
       },
       {
         "title": "Pasado Continuo (was/were + -ing)",
         "use": "Acción en progreso en el pasado, a menudo interrumpida por otra en Pasado Simple (when / while).",
         "ex": "I was cooking dinner when my friend called me.",
-        "pron": "/ai uas kú-king dí-ner uen mai frend kold mi/"
+        "pron": "/ai uas kú-king dí-ner uen mai frend kold mi/",
+        "exEs": "Estaba cocinando la cena cuando mi amigo me llamó."
       },
       {
         "title": "Pasado Perfecto (had + participio)",
         "use": "El \"pasado del pasado\": una acción que ocurrió ANTES de otro evento pasado.",
         "ex": "When I arrived at the station, the bus had already left.",
-        "pron": "/uen ai a-ráivd at de stéi-shon, de bas jad ol-ré-di left/"
+        "pron": "/uen ai a-ráivd at de stéi-shon, de bas jad ol-ré-di left/",
+        "exEs": "Cuando llegué a la estación, el bus ya se había ido."
       },
       {
         "title": "Contraste: Past Simple vs. Present Perfect",
         "use": "Past Simple = momento cerrado (yesterday, in 2022). Present Perfect = sin fecha cerrada o resultado presente.",
         "ex": "I saw that movie last week. / I have already seen that movie.",
-        "pron": "/ai so dat mú-vi last uík. / ai jav ol-ré-di sin dat mú-vi/"
+        "pron": "/ai so dat mú-vi last uík. / ai jav ol-ré-di sin dat mú-vi/",
+        "exEs": "Vi esa película la semana pasada. / Ya he visto esa película."
       }
     ],
     "conditionals": [
@@ -4321,14 +4335,16 @@
         "formula": "If + Presente Simple, ... will + verbo base",
         "use": "Situaciones reales o muy probables en el futuro.",
         "ex": "If I study every day, I will pass the exam.",
-        "pron": "/if ai stá-di év-ri dei, ai uil pas di eg-zám/"
+        "pron": "/if ai stá-di év-ri dei, ai uil pas di eg-zám/",
+        "exEs": "Si estudio todos los días, aprobaré el examen."
       },
       {
         "name": "2° Condicional (Imaginario / Hipotético)",
         "formula": "If + Pasado Simple, ... would + verbo base",
         "use": "Situaciones imaginarias, sueños o consejos en el presente (usa \"were\" con I/he/she: If I were you...).",
         "ex": "If I had more money, I would travel around the world.",
-        "pron": "/if ai jad mor má-ni, ai uud trá-vel a-ráund de uórld/"
+        "pron": "/if ai jad mor má-ni, ai uud trá-vel a-ráund de uórld/",
+        "exEs": "Si tuviera más dinero, viajaría alrededor del mundo."
       }
     ],
     "passiveAndReported": [
@@ -4337,14 +4353,16 @@
         "formula": "am/is/are + participio  |  was/were + participio",
         "use": "Cuando importa más la acción o el objeto que quién la hizo.",
         "ex": "English is spoken worldwide. The book was written in 1990.",
-        "pron": "/íng-lish is spóu-ken uórld-uaid. de buk uas rí-ten in náin-tin náin-ti/"
+        "pron": "/íng-lish is spóu-ken uórld-uaid. de buk uas rí-ten in náin-tin náin-ti/",
+        "exEs": "El inglés se habla en todo el mundo. El libro fue escrito en 1990."
       },
       {
         "name": "Estilo Indirecto (Reported Speech básico)",
         "formula": "Presente → Pasado  |  will → would  |  can → could",
         "use": "Para contar lo que otra persona dijo sin citar textualmente.",
         "ex": "She said (that) she was tired and would rest early.",
-        "pron": "/shi sed dat shi uas táierd and uud rest ér-li/"
+        "pron": "/shi sed dat shi uas táierd and uud rest ér-li/",
+        "exEs": "Ella dijo que estaba cansada y que descansaría temprano."
       }
     ],
     "grammarExtras": [
@@ -4352,25 +4370,29 @@
         "name": "Used to (Hábitos pasados)",
         "formula": "Sujeto + used to + verbo base (Neg: didn't use to)",
         "ex": "I used to live in a small town, but now I live in the city.",
-        "pron": "/ai iust tu liv in a smol taun, bat nau ai liv in de sí-ti/"
+        "pron": "/ai iust tu liv in a smol taun, bat nau ai liv in de sí-ti/",
+        "exEs": "Solía vivir en un pueblo pequeño, pero ahora vivo en la ciudad."
       },
       {
         "name": "Gerunds (-ing) vs. Infinitives (to + verbo)",
         "formula": "enjoy/like/finish + -ing  |  want/need/plan/decide + to + verbo",
         "ex": "I enjoy listening to podcasts, and I want to improve my fluency.",
-        "pron": "/ai en-yói lí-se-ning tu pód-kasts, and ai uant tu im-prúv mai flú-en-si/"
+        "pron": "/ai en-yói lí-se-ning tu pód-kasts, and ai uant tu im-prúv mai flú-en-si/",
+        "exEs": "Disfruto escuchar podcasts y quiero mejorar mi fluidez."
       },
       {
         "name": "Pronombres Relativos (who, which, that, where)",
         "formula": "who (personas) • which (cosas) • where (lugares) • that (personas/cosas)",
         "ex": "She is the teacher who helped me. This is the cafe where we met.",
-        "pron": "/shi is de tí-cher ju jelpt mi. dis is de ka-féi uer ui met/"
+        "pron": "/shi is de tí-cher ju jelpt mi. dis is de ka-féi uer ui met/",
+        "exEs": "Ella es la profesora que me ayudó. Este es el café donde nos conocimos."
       },
       {
         "name": "Modales de Probabilidad (might / may)",
         "formula": "Sujeto + might / may + verbo base",
         "ex": "Take an umbrella; it might rain later this afternoon.",
-        "pron": "/teik an am-bré-la; it mait rein léi-ter dis af-ter-nún/"
+        "pron": "/teik an am-bré-la; it mait rein léi-ter dis af-ter-nún/",
+        "exEs": "Lleva paraguas; podría llover más tarde esta tarde."
       }
     ],
     "vocabThemes": [
@@ -4472,19 +4494,22 @@
         "title": "Futuro Continuo (will be + -ing)",
         "use": "Acción que estará en progreso en un momento específico del futuro.",
         "ex": "This time tomorrow, I will be flying to Spain.",
-        "pron": "/dis taim tu-mó-rou, ai uil bi flái-ing tu spein/"
+        "pron": "/dis taim tu-mó-rou, ai uil bi flái-ing tu spein/",
+        "exEs": "Mañana a esta hora estaré volando hacia España."
       },
       {
         "title": "Futuro Perfecto (will have + participio)",
         "use": "Acción que ya estará completada antes de un punto futuro (by next year, by 8 PM).",
         "ex": "By next year, I will have finished my English program.",
-        "pron": "/bai nekst yir, ai uil jav fí-nisht mai íng-lish próu-gram/"
+        "pron": "/bai nekst yir, ai uil jav fí-nisht mai íng-lish próu-gram/",
+        "exEs": "Para el próximo año, habré terminado mi programa de inglés."
       },
       {
         "title": "Pasado Perfecto Continuo (had been + -ing)",
         "use": "Duración de una actividad antes de otro evento en el pasado.",
         "ex": "She was tired because she had been studying for four hours.",
-        "pron": "/shi uas táierd bi-kóz shi jad bin stá-di-ing for for áuers/"
+        "pron": "/shi uas táierd bi-kóz shi jad bin stá-di-ing for for áuers/",
+        "exEs": "Ella estaba cansada porque había estado estudiando durante cuatro horas."
       }
     ],
     "conditionalsAndWishes": [
@@ -4492,19 +4517,22 @@
         "name": "3° Condicional (Pasado imposible / Arrepentimiento)",
         "formula": "If + had + participio, ... would have + participio",
         "ex": "If I had known about the traffic, I would have left earlier.",
-        "pron": "/if ai jad noun a-báut de trá-fik, ai uud jav left ér-lier/"
+        "pron": "/if ai jad noun a-báut de trá-fik, ai uud jav left ér-lier/",
+        "exEs": "Si hubiera sabido sobre el tráfico, habría salido más temprano."
       },
       {
         "name": "Condicional Mixto (Pasado → Resultado presente)",
         "formula": "If + had + participio, ... would + verbo base (now)",
         "ex": "If I had studied English as a child, I would be fluent now.",
-        "pron": "/if ai jad stá-did íng-lish as a chaild, ai uud bi flú-ent nau/"
+        "pron": "/if ai jad stá-did íng-lish as a chaild, ai uud bi flú-ent nau/",
+        "exEs": "Si hubiera estudiado inglés de niño, hablaría con fluidez ahora."
       },
       {
         "name": "I wish / If only (Deseos y arrepentimientos)",
         "formula": "Deseo presente: wish + pasado  |  Arrepentimiento pasado: wish + had + participio",
         "ex": "I wish I had more free time. / If only I had practiced more yesterday.",
-        "pron": "/ai uish ai jad mor fri taim. / if óun-li ai jad prák-tist mor yés-ter-dei/"
+        "pron": "/ai uish ai jad mor fri taim. / if óun-li ai jad prák-tist mor yés-ter-dei/",
+        "exEs": "Ojalá tuviera más tiempo libre. / Si tan solo hubiera practicado más ayer."
       }
     ],
     "modalsAndCausative": [
@@ -4512,19 +4540,22 @@
         "name": "Modales Perfectos (Especular sobre el pasado)",
         "formula": "must have (certeza) • might/could have (posibilidad) • should have (reproche/consejo pasado)",
         "ex": "He must have forgotten his keys. / You should have called me earlier.",
-        "pron": "/ji mast jav for-gó-ten jis kis. / iu shud jav kold mi ér-lier/"
+        "pron": "/ji mast jav for-gó-ten jis kis. / iu shud jav kold mi ér-lier/",
+        "exEs": "Él debe haber olvidado sus llaves. / Deberías haberme llamado antes."
       },
       {
         "name": "Causative: Have / Get something done",
         "formula": "Sujeto + have/get + objeto + participio",
         "ex": "I had my car repaired yesterday. / I need to get my hair cut.",
-        "pron": "/ai jad mai kar ri-pérd yés-ter-dei. / ai nid tu get mai jer kat/"
+        "pron": "/ai jad mai kar ri-pérd yés-ter-dei. / ai nid tu get mai jer kat/",
+        "exEs": "Mandé a reparar mi carro ayer. / Necesito cortarme el cabello."
       },
       {
         "name": "Voz Pasiva Impersonal (Formal)",
         "formula": "It is said / believed / known that...",
         "ex": "It is said that learning a second language keeps the brain young.",
-        "pron": "/it is sed dat lér-ning a sé-kond láng-guich kips de brein yang/"
+        "pron": "/it is sed dat lér-ning a sé-kond láng-guich kips de brein yang/",
+        "exEs": "Se dice que aprender un segundo idioma mantiene joven al cerebro."
       }
     ],
     "connectorsAndPhrasals": {
@@ -4533,31 +4564,36 @@
           "word": "Nevertheless",
           "es": "No obstante / Sin embargo",
           "ex": "The exam was tough; nevertheless, she passed with honors.",
-          "pron": "/né-ver-de-les/ → /di eg-zám uas taf; né-ver-de-les, shi past uiz ó-nors/"
+          "pron": "/né-ver-de-les/ → /di eg-zám uas taf; né-ver-de-les, shi past uiz ó-nors/",
+          "exEs": "El examen estuvo difícil; sin embargo, ella aprobó con honores."
         },
         {
           "word": "Furthermore",
           "es": "Además (formal)",
           "ex": "The course is practical; furthermore, it fits my schedule.",
-          "pron": "/fér-der-mor/ → /de kors is prák-ti-kol; fér-der-mor, it fits mai ské-yul/"
+          "pron": "/fér-der-mor/ → /de kors is prák-ti-kol; fér-der-mor, it fits mai ské-yul/",
+          "exEs": "El curso es práctico; además, se ajusta a mi horario."
         },
         {
           "word": "Despite + sustantivo/-ing",
           "es": "A pesar de",
           "ex": "Despite being tired, I finished my English practice.",
-          "pron": "/dis-páit/ → /dis-páit bí-ing táierd, ai fí-nisht mai íng-lish prák-tis/"
+          "pron": "/dis-páit/ → /dis-páit bí-ing táierd, ai fí-nisht mai íng-lish prák-tis/",
+          "exEs": "A pesar de estar cansado, terminé mi práctica de inglés."
         },
         {
           "word": "Although + oración",
           "es": "Aunque",
           "ex": "Although it rained heavily, we still enjoyed the trip.",
-          "pron": "/ol-dóu/ → /ol-dóu it reind jé-vi-li, ui stil en-yóid de trip/"
+          "pron": "/ol-dóu/ → /ol-dóu it reind jé-vi-li, ui stil en-yóid de trip/",
+          "exEs": "Aunque llovió fuerte, igual disfrutamos el viaje."
         },
         {
           "word": "Preguntas Indirectas",
           "es": "Más corteses (orden afirmativo)",
           "ex": "Could you tell me where the nearest station is?",
-          "pron": "/kud iu tel mi uer de ní-rest stéi-shon is?/"
+          "pron": "/kud iu tel mi uer de ní-rest stéi-shon is?/",
+          "exEs": "¿Podrías decirme dónde está la estación más cercana?"
         }
       ],
       "phrasalVerbs": [
