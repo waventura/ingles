@@ -33,6 +33,8 @@
     .backface-hidden { backface-visibility: hidden; -webkit-backface-visibility: hidden; }
     .rotate-y-0 { transform: rotateY(0deg); }
     .rotate-y-180 { transform: rotateY(180deg); }
+    #tab-practice { overflow-anchor: none; }
+    #flashcard-inner { touch-action: pan-y; }
 
     details summary::-webkit-details-marker { display: none; }
     details[open] .chevron { transform: rotate(180deg); }
@@ -1362,31 +1364,35 @@
     <!-- ======================================================= -->
     <!-- PESTAÑA 6: PRÁCTICA (LECCIÓN DUO + CARDS + QUIZ + REF)  -->
     <!-- ======================================================= -->
-    <section id="tab-practice" class="tab-panel hidden space-y-4">
-      <!-- Sub-navegación Práctica -->
-      <div class="grid grid-cols-2 sm:grid-cols-4 gap-1.5 bg-slate-200/80 p-1 rounded-2xl">
-        <button id="subtab-lesson" onclick="switchPracticeSub('lesson')" class="min-h-[44px] rounded-xl font-extrabold text-xs transition bg-white text-emerald-700 shadow-sm">
-          ⚡ Lección
+    <section id="tab-practice" class="tab-panel hidden space-y-3.5">
+      <!-- Sub-navegación Práctica (1 sola fila compacta en móvil y PC) -->
+      <div class="grid grid-cols-4 gap-1 bg-slate-200/80 p-1 rounded-2xl">
+        <button id="subtab-lesson" onclick="switchPracticeSub('lesson')" class="flex flex-col sm:flex-row items-center justify-center gap-0.5 sm:gap-1.5 min-h-[48px] sm:min-h-[42px] px-1 rounded-xl font-extrabold transition bg-white text-emerald-700 shadow-sm">
+          <span class="text-base sm:text-sm leading-none">⚡</span>
+          <span class="text-[11px] sm:text-xs leading-tight truncate">Lección</span>
         </button>
-        <button id="subtab-cards" onclick="switchPracticeSub('cards')" class="min-h-[44px] rounded-xl font-extrabold text-xs transition text-slate-600">
-          🃏 Flashcards
+        <button id="subtab-cards" onclick="switchPracticeSub('cards')" class="flex flex-col sm:flex-row items-center justify-center gap-0.5 sm:gap-1.5 min-h-[48px] sm:min-h-[42px] px-1 rounded-xl font-extrabold transition text-slate-600">
+          <span class="text-base sm:text-sm leading-none">🃏</span>
+          <span class="text-[11px] sm:text-xs leading-tight truncate">Cards</span>
         </button>
-        <button id="subtab-quiz" onclick="switchPracticeSub('quiz')" class="min-h-[44px] rounded-xl font-extrabold text-xs transition text-slate-600">
-          🎯 Quiz (61)
+        <button id="subtab-quiz" onclick="switchPracticeSub('quiz')" class="flex flex-col sm:flex-row items-center justify-center gap-0.5 sm:gap-1.5 min-h-[48px] sm:min-h-[42px] px-1 rounded-xl font-extrabold transition text-slate-600">
+          <span class="text-base sm:text-sm leading-none">🎯</span>
+          <span class="text-[11px] sm:text-xs leading-tight truncate">Quiz</span>
         </button>
-        <button id="subtab-reinforce" onclick="switchPracticeSub('reinforce')" class="min-h-[44px] rounded-xl font-extrabold text-xs transition text-slate-600">
-          💪 Refuerzo
+        <button id="subtab-reinforce" onclick="switchPracticeSub('reinforce')" class="flex flex-col sm:flex-row items-center justify-center gap-0.5 sm:gap-1.5 min-h-[48px] sm:min-h-[42px] px-1 rounded-xl font-extrabold transition text-slate-600">
+          <span class="text-base sm:text-sm leading-none">💪</span>
+          <span class="text-[11px] sm:text-xs leading-tight truncate">Refuerzo</span>
         </button>
       </div>
 
       <!-- Sub-vista: Lección Diaria Interactiva -->
-      <div id="practice-lesson-view" class="space-y-4">
+      <div id="practice-lesson-view" class="space-y-3.5">
         <!-- Selector de nivel de lección -->
         <div class="flex flex-wrap items-center justify-between gap-2">
-          <div class="flex flex-wrap gap-1.5">
-            <button onclick="startDuoLesson('all')" data-duofilter="all" class="duofilter-btn px-3 py-1.5 rounded-xl text-xs font-bold bg-emerald-600 text-white">Mixto (B1+B2)</button>
-            <button onclick="startDuoLesson('B1')" data-duofilter="B1" class="duofilter-btn px-3 py-1.5 rounded-xl text-xs font-bold bg-white border border-slate-200 text-slate-700">Solo B1</button>
-            <button onclick="startDuoLesson('B2')" data-duofilter="B2" class="duofilter-btn px-3 py-1.5 rounded-xl text-xs font-bold bg-white border border-slate-200 text-slate-700">Solo B2</button>
+          <div class="inline-flex bg-white border border-slate-200 p-0.5 rounded-xl gap-0.5">
+            <button onclick="startDuoLesson('all')" data-duofilter="all" class="duofilter-btn px-2.5 py-1.5 rounded-lg text-xs font-bold bg-emerald-600 text-white">Mixto</button>
+            <button onclick="startDuoLesson('B1')" data-duofilter="B1" class="duofilter-btn px-2.5 py-1.5 rounded-lg text-xs font-bold bg-white text-slate-700">B1</button>
+            <button onclick="startDuoLesson('B2')" data-duofilter="B2" class="duofilter-btn px-2.5 py-1.5 rounded-lg text-xs font-bold bg-white text-slate-700">B2</button>
           </div>
           <div class="flex items-center gap-2 text-xs font-black">
             <span id="duo-hearts" class="text-rose-500">❤️❤️❤️</span>
@@ -1464,8 +1470,17 @@
       </div>
 
       <!-- Sub-vista: Flashcards -->
-      <div id="practice-cards-view" class="hidden space-y-4">
-        <div id="vocab-categories" class="flex gap-2 overflow-x-auto no-scrollbar pb-1"></div>
+      <div id="practice-cards-view" class="hidden space-y-3">
+        <!-- Controles fijos arriba de la tarjeta (nunca saltan ni hacen scroll al cambiar de tarjeta) -->
+        <div class="max-w-lg mx-auto space-y-2.5">
+          <div id="vocab-categories"></div>
+
+          <div class="flex items-center justify-between gap-2.5">
+            <button onclick="prevCard()" class="flex-1 min-h-[44px] bg-white border border-slate-200 rounded-xl font-bold text-xs shadow-sm active:scale-95 transition">← Anterior</button>
+            <span id="fc-counter" class="px-2.5 py-1 rounded-lg bg-slate-100 text-xs font-extrabold text-slate-600 shrink-0">1 / 10</span>
+            <button onclick="nextCard()" class="flex-1 min-h-[44px] bg-indigo-600 text-white rounded-xl font-bold text-xs shadow-sm active:scale-95 transition">Siguiente →</button>
+          </div>
+        </div>
 
         <!-- Tarjeta volteable -->
         <div class="perspective-1000 max-w-lg mx-auto">
@@ -1497,12 +1512,6 @@
               </button>
             </div>
           </div>
-        </div>
-
-        <div class="flex items-center justify-between max-w-lg mx-auto gap-3">
-          <button onclick="prevCard()" class="flex-1 min-h-[46px] bg-white border border-slate-200 rounded-xl font-bold text-xs shadow-sm active:scale-95">← Anterior</button>
-          <span id="fc-counter" class="text-xs font-extrabold text-slate-500">1 / 10</span>
-          <button onclick="nextCard()" class="flex-1 min-h-[46px] bg-indigo-600 text-white rounded-xl font-bold text-xs shadow-sm active:scale-95">Siguiente →</button>
         </div>
       </div>
 
@@ -1545,13 +1554,25 @@
         </div>
       </div>
 
-      <!-- Sub-vista: Refuerzo Activo (con selector limpio para no saturar) -->
-      <div id="practice-reinforce-view" class="hidden space-y-4">
-        <div class="grid grid-cols-2 sm:grid-cols-4 gap-1.5 bg-slate-200/70 p-1 rounded-2xl">
-          <button id="refbtn-builder" onclick="switchReinforceSub('builder')" class="min-h-[40px] rounded-xl font-extrabold text-xs transition bg-white text-indigo-700 shadow-sm">🧩 Ordenar</button>
-          <button id="refbtn-fill" onclick="switchReinforceSub('fill')" class="min-h-[40px] rounded-xl font-extrabold text-xs transition text-slate-600">✍️ Completar</button>
-          <button id="refbtn-challenges" onclick="switchReinforceSub('challenges')" class="min-h-[40px] rounded-xl font-extrabold text-xs transition text-slate-600">🗣️ Retos</button>
-          <button id="refbtn-mistakes" onclick="switchReinforceSub('mistakes')" class="min-h-[40px] rounded-xl font-extrabold text-xs transition text-slate-600">⚠️ Errores</button>
+      <!-- Sub-vista: Refuerzo Activo (1 sola fila compacta en móvil) -->
+      <div id="practice-reinforce-view" class="hidden space-y-3.5">
+        <div class="grid grid-cols-4 gap-1 bg-slate-200/70 p-1 rounded-2xl">
+          <button id="refbtn-builder" onclick="switchReinforceSub('builder')" class="flex flex-col sm:flex-row items-center justify-center gap-0.5 sm:gap-1 min-h-[44px] sm:min-h-[40px] px-1 rounded-xl font-extrabold transition bg-white text-indigo-700 shadow-sm">
+            <span class="text-sm leading-none">🧩</span>
+            <span class="text-[10px] sm:text-xs leading-tight truncate">Ordenar</span>
+          </button>
+          <button id="refbtn-fill" onclick="switchReinforceSub('fill')" class="flex flex-col sm:flex-row items-center justify-center gap-0.5 sm:gap-1 min-h-[44px] sm:min-h-[40px] px-1 rounded-xl font-extrabold transition text-slate-600">
+            <span class="text-sm leading-none">✍️</span>
+            <span class="text-[10px] sm:text-xs leading-tight truncate">Completar</span>
+          </button>
+          <button id="refbtn-challenges" onclick="switchReinforceSub('challenges')" class="flex flex-col sm:flex-row items-center justify-center gap-0.5 sm:gap-1 min-h-[44px] sm:min-h-[40px] px-1 rounded-xl font-extrabold transition text-slate-600">
+            <span class="text-sm leading-none">🗣️</span>
+            <span class="text-[10px] sm:text-xs leading-tight truncate">Retos</span>
+          </button>
+          <button id="refbtn-mistakes" onclick="switchReinforceSub('mistakes')" class="flex flex-col sm:flex-row items-center justify-center gap-0.5 sm:gap-1 min-h-[44px] sm:min-h-[40px] px-1 rounded-xl font-extrabold transition text-slate-600">
+            <span class="text-sm leading-none">⚠️</span>
+            <span class="text-[10px] sm:text-xs leading-tight truncate">Errores</span>
+          </button>
         </div>
 
         <!-- 0) Constructor Interactivo de Oraciones (Ordena las palabras) -->

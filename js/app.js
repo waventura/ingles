@@ -210,8 +210,8 @@ function switchPracticeSub(sub) {
     if (viewEl) viewEl.classList.toggle('hidden', !active);
     if (btnEl) {
       btnEl.className = active
-        ? `min-h-[44px] rounded-xl font-extrabold text-xs transition bg-white ${k === 'lesson' ? 'text-emerald-700' : 'text-indigo-700'} shadow-sm`
-        : 'min-h-[44px] rounded-xl font-extrabold text-xs transition text-slate-600';
+        ? `flex flex-col sm:flex-row items-center justify-center gap-0.5 sm:gap-1.5 min-h-[48px] sm:min-h-[42px] px-1 rounded-xl font-extrabold transition bg-white ${k === 'lesson' ? 'text-emerald-700' : 'text-indigo-700'} shadow-sm`
+        : 'flex flex-col sm:flex-row items-center justify-center gap-0.5 sm:gap-1.5 min-h-[48px] sm:min-h-[42px] px-1 rounded-xl font-extrabold transition text-slate-600';
     }
   });
 }
@@ -263,8 +263,8 @@ function switchReinforceSub(sub) {
     const btn = document.getElementById(btns[k]);
     if (btn) {
       btn.className = active
-        ? 'min-h-[40px] rounded-xl font-extrabold text-xs transition bg-white text-indigo-700 shadow-sm'
-        : 'min-h-[40px] rounded-xl font-extrabold text-xs transition text-slate-600';
+        ? 'flex flex-col sm:flex-row items-center justify-center gap-0.5 sm:gap-1 min-h-[44px] sm:min-h-[40px] px-1 rounded-xl font-extrabold transition bg-white text-indigo-700 shadow-sm'
+        : 'flex flex-col sm:flex-row items-center justify-center gap-0.5 sm:gap-1 min-h-[44px] sm:min-h-[40px] px-1 rounded-xl font-extrabold transition text-slate-600';
     }
   });
 }
@@ -281,7 +281,9 @@ function renderHomeSummary() {
 
   if (qbankBtn) qbankBtn.textContent = `🎙️ ${totalQ} Preguntas`;
   if (quizBtn) quizBtn.textContent = `🎯 Quiz (${totalQuiz})`;
-  if (subtabQuiz) subtabQuiz.textContent = `🎯 Quiz (${totalQuiz})`;
+  if (subtabQuiz) {
+    subtabQuiz.innerHTML = `<span class="text-base sm:text-sm leading-none">🎯</span><span class="text-[11px] sm:text-xs leading-tight truncate">Quiz<span class="hidden sm:inline"> (${totalQuiz})</span></span>`;
+  }
 
   const crItems = CLASSROOM_DATA.items || [];
   const crCards = CLASSROOM_DATA.generatedFlashcards || [];
@@ -954,14 +956,23 @@ function getFilteredFlashcards() {
 
 function renderVocabCategories() {
   const all = getAllFlashcards();
-  const cats = ['Todas', ...new Set(all.map(c => c.cat))];
+  const counts = {};
+  all.forEach(c => { counts[c.cat] = (counts[c.cat] || 0) + 1; });
+  const cats = ['Todas', ...Object.keys(counts)];
   const el = document.getElementById('vocab-categories');
   if (!el) return;
-  el.innerHTML = cats.map(c => `
-    <button onclick="selectVocabCat('${escapeAttr(c)}')" class="shrink-0 min-h-[38px] px-3.5 py-1.5 rounded-xl text-xs font-bold transition ${currentVocabCat === c ? 'bg-indigo-600 text-white shadow-sm' : 'bg-white border border-slate-200 text-slate-600'}">
-      ${escapeHtml(c)}
-    </button>
-  `).join('');
+  el.innerHTML = `
+    <label class="flex items-center gap-2 bg-white border border-slate-200 rounded-xl px-3 py-2 shadow-sm">
+      <span class="text-xs font-extrabold text-slate-500 shrink-0">📂 Tema:</span>
+      <select onchange="selectVocabCat(this.value)" class="flex-1 bg-transparent text-xs sm:text-sm font-extrabold text-slate-800 focus:outline-none cursor-pointer">
+        ${cats.map(c => {
+          const count = c === 'Todas' ? all.length : counts[c];
+          const label = c === 'Todas' ? `Todas las categorías (${count})` : `${c} (${count})`;
+          return `<option value="${escapeAttr(c)}" ${currentVocabCat === c ? 'selected' : ''}>${escapeHtml(label)}</option>`;
+        }).join('')}
+      </select>
+    </label>
+  `;
 }
 
 function selectVocabCat(cat) {
@@ -2451,8 +2462,8 @@ function startDuoLesson(filter) {
   document.querySelectorAll('.duofilter-btn').forEach(btn => {
     const active = btn.dataset.duofilter === currentDuoFilter;
     btn.className = active
-      ? 'duofilter-btn px-3 py-1.5 rounded-xl text-xs font-bold bg-emerald-600 text-white'
-      : 'duofilter-btn px-3 py-1.5 rounded-xl text-xs font-bold bg-white border border-slate-200 text-slate-700';
+      ? 'duofilter-btn px-2.5 py-1.5 rounded-lg text-xs font-bold bg-emerald-600 text-white'
+      : 'duofilter-btn px-2.5 py-1.5 rounded-lg text-xs font-bold bg-white text-slate-700';
   });
 
   duoSteps = buildDuoSteps_(currentDuoFilter);
