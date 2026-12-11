@@ -31,6 +31,7 @@
     .perspective-1000 { perspective: 1000px; }
     .transform-style-3d { transform-style: preserve-3d; }
     .backface-hidden { backface-visibility: hidden; -webkit-backface-visibility: hidden; }
+    .rotate-y-0 { transform: rotateY(0deg); }
     .rotate-y-180 { transform: rotateY(180deg); }
 
     details summary::-webkit-details-marker { display: none; }
@@ -1467,38 +1468,38 @@
         <div id="vocab-categories" class="flex gap-2 overflow-x-auto no-scrollbar pb-1"></div>
 
         <!-- Tarjeta volteable -->
-        <div class="perspective-1000 max-w-md mx-auto">
-          <div id="flashcard-inner" onclick="flipCard()" class="relative w-full min-h-[340px] cursor-pointer transition-transform duration-500 transform-style-3d">
+        <div class="perspective-1000 max-w-lg mx-auto">
+          <div id="flashcard-inner" onclick="flipCard()" class="grid w-full min-h-[300px] cursor-pointer transition-transform duration-500 transform-style-3d">
             <!-- Frente -->
-            <div class="absolute inset-0 backface-hidden bg-white rounded-3xl border-2 border-indigo-100 shadow-md p-6 flex flex-col items-center justify-center text-center space-y-3">
+            <div class="col-start-1 row-start-1 w-full backface-hidden rotate-y-0 bg-white rounded-3xl border-2 border-indigo-100 shadow-md p-6 flex flex-col items-center justify-center text-center space-y-3">
               <span id="fc-cat" class="px-3 py-0.5 rounded-full bg-indigo-50 text-indigo-700 text-[11px] font-bold">Categoría</span>
-              <div id="fc-en" class="text-2xl sm:text-3xl font-black text-slate-900">Word</div>
-              <div id="fc-pron" class="text-xs font-mono text-slate-400">/pron/</div>
-              <button onclick="event.stopPropagation(); speakCurrentCard();" class="min-h-[40px] px-4 py-1.5 rounded-xl bg-indigo-600 text-white text-xs font-bold shadow-sm active:scale-95">
+              <div id="fc-en" class="text-2xl sm:text-3xl font-black text-slate-900 break-words w-full">Word</div>
+              <div id="fc-pron" class="text-xs font-mono text-slate-400 break-words w-full">/pron/</div>
+              <button onclick="event.stopPropagation(); speakCurrentCard();" class="min-h-[42px] px-4 py-1.5 rounded-xl bg-indigo-600 text-white text-xs font-bold shadow-sm active:scale-95">
                 🔊 Escuchar
               </button>
               <p class="text-[11px] text-slate-400">Toca para voltear • Desliza ← → para cambiar</p>
             </div>
             <!-- Reverso -->
-            <div class="absolute inset-0 backface-hidden rotate-y-180 bg-gradient-to-br from-indigo-600 to-purple-700 text-white rounded-3xl shadow-md p-5 flex flex-col items-center justify-center text-center space-y-2.5 overflow-y-auto">
+            <div class="col-start-1 row-start-1 w-full backface-hidden rotate-y-180 bg-gradient-to-br from-indigo-600 to-purple-700 text-white rounded-3xl shadow-md p-5 sm:p-6 flex flex-col items-center justify-center text-center space-y-3">
               <span class="text-[11px] uppercase tracking-wider text-indigo-200 font-bold">Significado en Español</span>
-              <div id="fc-es" class="text-xl sm:text-2xl font-black leading-snug">Traducción</div>
-              <div class="bg-white/15 px-3 py-2 rounded-xl space-y-1 w-full">
-                <div id="fc-ex" class="text-xs text-white italic font-semibold">"Example sentence"</div>
-                <div id="fc-ex-es" class="text-[11px] text-indigo-100">🇪🇸 Traducción del ejemplo</div>
+              <div id="fc-es" class="text-xl sm:text-2xl font-black leading-snug break-words w-full">Traducción</div>
+              <div class="bg-white/15 px-3.5 py-2.5 rounded-xl space-y-1.5 w-full">
+                <div id="fc-ex" class="text-xs text-white italic font-semibold break-words">"Example sentence"</div>
+                <div id="fc-ex-es" class="text-[11px] text-indigo-100 break-words">🇪🇸 Traducción del ejemplo</div>
               </div>
-              <div id="fc-uses-box" class="hidden w-full text-left bg-black/20 px-3 py-2 rounded-xl space-y-1">
+              <div id="fc-uses-box" class="hidden w-full text-left bg-black/20 px-3 py-2.5 rounded-xl space-y-1.5">
                 <div class="text-[10px] uppercase tracking-wider text-amber-300 font-black">💡 Otros usos (toca para oír 🔊)</div>
-                <div id="fc-uses-list" class="space-y-1"></div>
+                <div id="fc-uses-list" class="space-y-1.5"></div>
               </div>
-              <button onclick="event.stopPropagation(); speakCurrentCardExample();" class="min-h-[40px] px-4 py-1.5 rounded-xl bg-white text-indigo-700 text-xs font-extrabold active:scale-95 shrink-0">
+              <button onclick="event.stopPropagation(); speakCurrentCardExample();" class="min-h-[42px] px-4 py-1.5 rounded-xl bg-white text-indigo-700 text-xs font-extrabold active:scale-95 shrink-0">
                 🔊 Escuchar ejemplo
               </button>
             </div>
           </div>
         </div>
 
-        <div class="flex items-center justify-between max-w-md mx-auto gap-3">
+        <div class="flex items-center justify-between max-w-lg mx-auto gap-3">
           <button onclick="prevCard()" class="flex-1 min-h-[46px] bg-white border border-slate-200 rounded-xl font-bold text-xs shadow-sm active:scale-95">← Anterior</button>
           <span id="fc-counter" class="text-xs font-extrabold text-slate-500">1 / 10</span>
           <button onclick="nextCard()" class="flex-1 min-h-[46px] bg-indigo-600 text-white rounded-xl font-bold text-xs shadow-sm active:scale-95">Siguiente →</button>
