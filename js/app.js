@@ -17,7 +17,12 @@ function loadState() {
           ? parsed.homeworkAudios
           : [false, false, false, false, false],
         customFlashcards: parsed.customFlashcards || [],
-        customNotes: parsed.customNotes || []
+        customNotes: parsed.customNotes || [],
+        xp: Number(parsed.xp) || 0,
+        todayXp: Number(parsed.todayXp) || 0,
+        lastPracticeDate: parsed.lastPracticeDate || '',
+        streak: Number(parsed.streak) || 0,
+        lessonsCompleted: Number(parsed.lessonsCompleted) || 0
       };
     }
   } catch (e) {
@@ -30,7 +35,12 @@ function loadState() {
     userAnswers: {},
     homeworkAudios: [false, false, false, false, false],
     customFlashcards: [],
-    customNotes: []
+    customNotes: [],
+    xp: 0,
+    todayXp: 0,
+    lastPracticeDate: '',
+    streak: 0,
+    lessonsCompleted: 0
   };
 }
 
@@ -182,11 +192,13 @@ function switchTab(tabId) {
 
 function switchPracticeSub(sub) {
   const views = {
+    lesson: 'practice-lesson-view',
     cards: 'practice-cards-view',
     quiz: 'practice-quiz-view',
     reinforce: 'practice-reinforce-view'
   };
   const btns = {
+    lesson: 'subtab-lesson',
     cards: 'subtab-cards',
     quiz: 'subtab-quiz',
     reinforce: 'subtab-reinforce'
@@ -198,7 +210,7 @@ function switchPracticeSub(sub) {
     if (viewEl) viewEl.classList.toggle('hidden', !active);
     if (btnEl) {
       btnEl.className = active
-        ? 'min-h-[44px] rounded-xl font-extrabold text-xs transition bg-white text-indigo-700 shadow-sm'
+        ? `min-h-[44px] rounded-xl font-extrabold text-xs transition bg-white ${k === 'lesson' ? 'text-emerald-700' : 'text-indigo-700'} shadow-sm`
         : 'min-h-[44px] rounded-xl font-extrabold text-xs transition text-slate-600';
     }
   });
@@ -1086,7 +1098,7 @@ function selectQuizOption(idx) {
   quizAnswered = true;
   const item = quizList[quizIdx];
   const correct = idx === item.ans;
-  if (correct) quizScore++;
+  if (correct) { quizScore++; awardXp(10); playDuoSound("ok"); } else { playDuoSound("err"); }
 
   item.opts.forEach((_, i) => {
     const btn = document.getElementById('qopt-' + i);
@@ -1278,6 +1290,7 @@ function selectFillBlankOption(idx) {
   const chosen = item.options[idx];
   const correct = chosen === item.answer;
   const fullSentence = buildCompletedSentence(item.sentence, item.answer);
+  if (correct) { awardXp(10); playDuoSound("ok"); } else { playDuoSound("err"); }
 
   item.options.forEach((opt, i) => {
     const btn = document.getElementById('fbopt-' + i);
@@ -1538,7 +1551,7 @@ function checkSentenceBuilder() {
     ${!ok ? `<div class="text-[11px] text-slate-700">💡 ${escapeHtml(item.exp)}</div>` : ''}
   `;
   fb.classList.remove('hidden');
-  if (ok) speak(correctSentence);
+  if (ok) { awardXp(15); playDuoSound("ok"); speak(correctSentence); } else { playDuoSound("err"); }
 }
 
 function nextSentenceBuilder() {
@@ -2245,9 +2258,446 @@ function renderEverydayVerbs() {
 }
 
 // ============================================================
+// MODO DUOLINGO: RACHA, XP, SONIDOS Y LECCIÓN DIARIA (8 RETOS)
+// ============================================================
+const DAILY_XP_GOAL = 50;
+
+function getTodayKey_() {
+  const d = new Date();
+  return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`;
+}
+
+function getYesterdayKey_() {
+  const d = new Date(Date.now() - 86400000);
+  return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`;
+}
+
+function playDuoSound(type) {
+  try {
+    const AudioCtx = window.AudioContext || window.webkitAudioContext;
+    if (!AudioCtx) return;
+    const ctx = new AudioCtx();
+    const now = ctx.currentTime;
+    const playNote = (freq, start, dur, wave = 'sine', gainVal = 0.08) => {
+      const osc = ctx.createOscillator();
+      const gain = ctx.createGain();
+      osc.type = wave;
+      osc.frequency.setValueAtTime(freq, now + start);
+      gain.gain.setValueAtTime(gainVal, now + start);
+      gain.gain.exponentialRampToValueAtTime(0.001, now + start + dur);
+      osc.connect(gain);
+      gain.connect(ctx.destination);
+      osc.start(now + start);
+      osc.stop(now + start + dur);
+    };
+    if (type === 'ok') {
+      playNote(523.25, 0, 0.12);
+      playNote(659.25, 0.09, 0.18);
+    } else if (type === 'err') {
+      playNote(220, 0, 0.14, 'triangle', 0.09);
+      playNote(185, 0.12, 0.2, 'triangle', 0.09);
+    } else if (type === 'win') {
+      playNote(523.25, 0, 0.12);
+      playNote(659.25, 0.1, 0.12);
+      playNote(783.99, 0.2, 0.14);
+      playNote(1046.5, 0.32, 0.28);
+    }
+  } catch (_) {}
+}
+
+function awardXp(amount) {
+  const today = getTodayKey_();
+  const yesterday = getYesterdayKey_();
+  if (state.lastPracticeDate !== today) {
+    state.todayXp = 0;
+    state.streak = state.lastPracticeDate === yesterday ? (state.streak || 0) + 1 : Math.max(1, state.streak ? 1 : 1);
+    state.lastPracticeDate = today;
+  }
+  state.xp = (state.xp || 0) + amount;
+  state.todayXp = (state.todayXp || 0) + amount;
+  saveState();
+  updateStreakAndXpUI();
+}
+
+function updateStreakAndXpUI() {
+  const today = getTodayKey_();
+  const yesterday = getYesterdayKey_();
+  const todayXp = state.lastPracticeDate === today ? (state.todayXp || 0) : 0;
+  const activeStreak = (state.lastPracticeDate === today || state.lastPracticeDate === yesterday) ? (state.streak || 0) : 0;
+
+  const hdrStreak = document.getElementById('hdr-streak');
+  const hdrXp = document.getElementById('hdr-xp');
+  const homeStreak = document.getElementById('home-streak');
+  const homeXp = document.getElementById('home-xp');
+  const dailyLabel = document.getElementById('daily-xp-label');
+  const dailyBar = document.getElementById('daily-xp-bar');
+
+  if (hdrStreak) hdrStreak.textContent = String(activeStreak);
+  if (hdrXp) hdrXp.textContent = String(state.xp || 0);
+  if (homeStreak) homeStreak.textContent = `${activeStreak} ${activeStreak === 1 ? 'día' : 'días'}`;
+  if (homeXp) homeXp.textContent = `${state.xp || 0} XP`;
+  if (dailyLabel) dailyLabel.textContent = `${todayXp} / ${DAILY_XP_GOAL} XP hoy`;
+  if (dailyBar) dailyBar.style.width = `${Math.min(100, Math.round((todayXp / DAILY_XP_GOAL) * 100))}%`;
+}
+
+let currentDuoFilter = 'all';
+let duoSteps = [];
+let duoIdx = 0;
+let duoHearts = 3;
+let duoSessionXp = 0;
+let duoCorrectCount = 0;
+let duoChecked = false;
+let duoSelectedChoice = null;
+let duoBank = [];
+let duoPickedWords = [];
+
+function shuffleArr_(arr) {
+  const copy = [...arr];
+  for (let i = copy.length - 1; i > 0; i--) {
+    const j = Math.floor(Math.random() * (i + 1));
+    [copy[i], copy[j]] = [copy[j], copy[i]];
+  }
+  return copy;
+}
+
+function openDuoLesson(filter) {
+  switchTab('practice');
+  switchPracticeSub('lesson');
+  startDuoLesson(filter || 'all');
+}
+
+function buildDuoSteps_(filter) {
+  const steps = [];
+  const allCards = (BASE_DATA.baseFlashcards || []).filter(c => c.en && c.es && !c.en.includes('→') && !c.en.includes('vs.'));
+  const allBuilders = ((BASE_DATA.reinforcement && BASE_DATA.reinforcement.sentenceBuilder) || []).filter(s => filter === 'all' || s.level === filter);
+  const allFills = getAllFillBlanks().filter(f => filter === 'all' || f.level === filter);
+  const allQuiz = getAllQuizQuestions().filter(q => filter === 'all' || q.level === filter);
+
+  // 2 Listening exercises
+  const listenPool = shuffleArr_(allCards);
+  listenPool.slice(0, 2).forEach(card => {
+    const distractors = shuffleArr_(allCards.filter(c => c.es !== card.es)).slice(0, 2).map(c => c.es);
+    const opts = shuffleArr_([card.es, ...distractors]);
+    steps.push({
+      kind: 'listen',
+      level: filter === 'all' ? 'B1/B2' : filter,
+      instruction: 'Escucha y elige el significado correcto:',
+      audioText: card.ex || card.en,
+      context: card.ex ? `Frase: "${card.ex}"` : '',
+      options: opts,
+      correctIdx: opts.indexOf(card.es),
+      explanation: `"${card.en}" significa "${card.es}". ${card.exEs ? 'Ejemplo: ' + card.exEs : ''}`
+    });
+  });
+
+  // 2 Sentence Builder exercises
+  shuffleArr_(allBuilders).slice(0, 2).forEach(sb => {
+    steps.push({
+      kind: 'builder',
+      level: sb.level || 'B1',
+      instruction: sb.promptEs,
+      words: sb.words,
+      correctText: sb.words.join(' '),
+      explanation: sb.exp || ''
+    });
+  });
+
+  // 2 Fill-in-the-blank exercises
+  shuffleArr_(allFills).slice(0, 2).forEach(fb => {
+    const opts = shuffleArr_(fb.options || []);
+    steps.push({
+      kind: 'fill',
+      level: fb.level || 'B1',
+      instruction: fb.sentence,
+      context: fb.hint ? `💡 Pista: ${fb.hint}` : '',
+      options: opts,
+      correctIdx: opts.indexOf(fb.answer),
+      fullSentence: buildCompletedSentence(fb.sentence, fb.answer),
+      explanation: fb.exp || ''
+    });
+  });
+
+  // 2 Quiz exercises
+  shuffleArr_(allQuiz).slice(0, 2).forEach(qz => {
+    steps.push({
+      kind: 'quiz',
+      level: qz.level || 'B1',
+      instruction: qz.q,
+      context: qz.es ? `🇪🇸 ${qz.es}` : '',
+      options: qz.opts,
+      correctIdx: qz.ans,
+      explanation: qz.exp || ''
+    });
+  });
+
+  return shuffleArr_(steps).slice(0, 8);
+}
+
+function startDuoLesson(filter) {
+  currentDuoFilter = filter || 'all';
+  document.querySelectorAll('.duofilter-btn').forEach(btn => {
+    const active = btn.dataset.duofilter === currentDuoFilter;
+    btn.className = active
+      ? 'duofilter-btn px-3 py-1.5 rounded-xl text-xs font-bold bg-emerald-600 text-white'
+      : 'duofilter-btn px-3 py-1.5 rounded-xl text-xs font-bold bg-white border border-slate-200 text-slate-700';
+  });
+
+  duoSteps = buildDuoSteps_(currentDuoFilter);
+  duoIdx = 0;
+  duoHearts = 3;
+  duoSessionXp = 0;
+  duoCorrectCount = 0;
+  duoChecked = false;
+
+  document.getElementById('duo-complete')?.classList.add('hidden');
+  document.getElementById('duo-stage')?.classList.remove('hidden');
+  renderDuoStep();
+}
+
+function speakDuoAudio(rateOverride) {
+  const step = duoSteps[duoIdx];
+  if (!step || !step.audioText) return;
+  if (!('speechSynthesis' in window)) return;
+  try {
+    window.speechSynthesis.cancel();
+    const u = new SpeechSynthesisUtterance(step.audioText);
+    u.lang = 'en-US';
+    u.rate = rateOverride || speechRate;
+    window.speechSynthesis.speak(u);
+  } catch (_) {}
+}
+
+function renderDuoStep() {
+  if (!duoSteps.length) return;
+  const step = duoSteps[duoIdx];
+  duoChecked = false;
+  duoSelectedChoice = null;
+
+  const pct = Math.round((duoIdx / duoSteps.length) * 100);
+  document.getElementById('duo-progress-bar').style.width = `${pct}%`;
+  document.getElementById('duo-step-label').textContent = `${duoIdx + 1} / ${duoSteps.length}`;
+  document.getElementById('duo-hearts').textContent = '❤️'.repeat(Math.max(0, duoHearts)) + '🤍'.repeat(Math.max(0, 3 - duoHearts));
+  document.getElementById('duo-xp-badge').textContent = `+${duoSessionXp} XP`;
+  document.getElementById('duo-level-badge').textContent = step.level;
+
+  const typeMeta = {
+    listen: { label: '🎧 Escucha y elige', cls: 'bg-indigo-100 text-indigo-800' },
+    builder: { label: '🧩 Arma la oración', cls: 'bg-purple-100 text-purple-800' },
+    fill: { label: '✍️ Completa el espacio', cls: 'bg-amber-100 text-amber-800' },
+    quiz: { label: '🎯 Elige la correcta', cls: 'bg-emerald-100 text-emerald-800' }
+  }[step.kind];
+
+  const typeBadge = document.getElementById('duo-type-badge');
+  typeBadge.textContent = typeMeta.label;
+  typeBadge.className = `px-2.5 py-1 rounded-full text-[11px] font-black uppercase ${typeMeta.cls}`;
+
+  const instrEl = document.getElementById('duo-instruction');
+  if (step.kind === 'fill') {
+    instrEl.innerHTML = escapeHtml(step.instruction).replace(
+      /___/g,
+      '<span class="inline-block px-2 py-0.5 mx-0.5 rounded-md bg-indigo-100 text-indigo-700 font-black">___</span>'
+    );
+  } else {
+    instrEl.textContent = step.instruction;
+  }
+
+  const audioRow = document.getElementById('duo-audio-row');
+  audioRow.classList.toggle('hidden', step.kind !== 'listen');
+
+  const ctxEl = document.getElementById('duo-context');
+  if (step.context && step.kind !== 'listen') {
+    ctxEl.textContent = step.context;
+    ctxEl.classList.remove('hidden');
+  } else {
+    ctxEl.classList.add('hidden');
+  }
+
+  const fb = document.getElementById('duo-feedback');
+  fb.classList.add('hidden');
+
+  const actionBtn = document.getElementById('duo-action-btn');
+  actionBtn.textContent = 'COMPROBAR';
+  actionBtn.className = 'w-full min-h-[48px] px-4 py-3 rounded-2xl bg-emerald-600 hover:bg-emerald-700 text-white font-black text-sm shadow-sm active:scale-[0.99] transition';
+
+  if (step.kind === 'builder') {
+    duoBank = shuffleWords_(step.words);
+    duoPickedWords = [];
+    renderDuoBuilderBody();
+  } else {
+    renderDuoChoiceBody(step);
+  }
+}
+
+function renderDuoChoiceBody(step) {
+  const body = document.getElementById('duo-body');
+  body.innerHTML = (step.options || []).map((opt, idx) => `
+    <button onclick="selectDuoChoice(${idx})" id="duo-opt-${idx}" class="w-full min-h-[50px] text-left px-4 py-3 rounded-2xl border-2 border-slate-200 bg-slate-50 hover:bg-indigo-50 text-xs sm:text-sm font-bold text-slate-800 transition active:scale-[0.99]">
+      ${escapeHtml(opt)}
+    </button>
+  `).join('');
+}
+
+function selectDuoChoice(idx) {
+  if (duoChecked) return;
+  duoSelectedChoice = idx;
+  const step = duoSteps[duoIdx];
+  (step.options || []).forEach((_, i) => {
+    const btn = document.getElementById(`duo-opt-${i}`);
+    if (!btn) return;
+    btn.className = i === idx
+      ? 'w-full min-h-[50px] text-left px-4 py-3 rounded-2xl border-2 border-indigo-600 bg-indigo-50 text-xs sm:text-sm font-black text-indigo-900 transition'
+      : 'w-full min-h-[50px] text-left px-4 py-3 rounded-2xl border-2 border-slate-200 bg-slate-50 hover:bg-indigo-50 text-xs sm:text-sm font-bold text-slate-800 transition';
+  });
+}
+
+function renderDuoBuilderBody() {
+  const body = document.getElementById('duo-body');
+  const usedIds = new Set(duoPickedWords.map(w => w.id));
+  body.innerHTML = `
+    <div class="min-h-[60px] p-3 rounded-2xl bg-slate-50 border-2 border-dashed border-indigo-200 flex flex-wrap gap-1.5 items-center">
+      ${duoPickedWords.length === 0
+        ? '<span class="text-xs text-slate-400">Toca las palabras de abajo en orden...</span>'
+        : duoPickedWords.map((w, pos) => `
+            <button ${duoChecked ? 'disabled' : ''} onclick="removeDuoWord(${pos})" class="min-h-[38px] px-3 py-1.5 rounded-xl bg-indigo-600 text-white text-xs font-extrabold shadow-sm active:scale-95 transition">
+              ${escapeHtml(w.text)}
+            </button>
+          `).join('')}
+    </div>
+    <div class="flex flex-wrap gap-2">
+      ${duoBank.map((w, idx) => {
+        const used = usedIds.has(w.id);
+        return `
+          <button ${used || duoChecked ? 'disabled' : ''} onclick="pickDuoWord(${idx})" class="min-h-[42px] px-3.5 py-2 rounded-xl border-2 text-xs font-extrabold transition ${used ? 'bg-slate-200 text-slate-400 border-slate-200 opacity-50' : 'bg-white hover:bg-indigo-50 text-slate-800 border-slate-300 shadow-xs active:scale-95'}">
+            ${escapeHtml(w.text)}
+          </button>
+        `;
+      }).join('')}
+    </div>
+  `;
+}
+
+function pickDuoWord(idx) {
+  if (duoChecked) return;
+  const word = duoBank[idx];
+  if (!word || duoPickedWords.some(w => w.id === word.id)) return;
+  duoPickedWords.push(word);
+  renderDuoBuilderBody();
+}
+
+function removeDuoWord(pos) {
+  if (duoChecked) return;
+  duoPickedWords.splice(pos, 1);
+  renderDuoBuilderBody();
+}
+
+function handleDuoPrimaryAction() {
+  if (!duoSteps.length) return;
+  if (duoChecked) {
+    duoIdx++;
+    if (duoIdx >= duoSteps.length) {
+      finishDuoLesson();
+    } else {
+      renderDuoStep();
+    }
+    return;
+  }
+
+  const step = duoSteps[duoIdx];
+  let isCorrect = false;
+  let correctDisplay = '';
+
+  if (step.kind === 'builder') {
+    if (duoPickedWords.length < step.words.length) {
+      showToast('Coloca todas las palabras antes de comprobar.');
+      return;
+    }
+    const userText = duoPickedWords.map(w => w.text).join(' ');
+    isCorrect = userText === step.correctText;
+    correctDisplay = step.correctText;
+  } else {
+    if (duoSelectedChoice === null) {
+      showToast('Elige una opción primero.');
+      return;
+    }
+    isCorrect = duoSelectedChoice === step.correctIdx;
+    correctDisplay = step.options[step.correctIdx];
+
+    (step.options || []).forEach((_, i) => {
+      const btn = document.getElementById(`duo-opt-${i}`);
+      if (!btn) return;
+      btn.disabled = true;
+      if (i === step.correctIdx) {
+        btn.className = 'w-full min-h-[50px] text-left px-4 py-3 rounded-2xl border-2 border-emerald-500 bg-emerald-50 text-xs sm:text-sm font-black text-emerald-900';
+      } else if (i === duoSelectedChoice && !isCorrect) {
+        btn.className = 'w-full min-h-[50px] text-left px-4 py-3 rounded-2xl border-2 border-rose-400 bg-rose-50 text-xs sm:text-sm font-black text-rose-900';
+      }
+    });
+  }
+
+  duoChecked = true;
+  if (step.kind === 'builder') renderDuoBuilderBody();
+
+  const fb = document.getElementById('duo-feedback');
+  const actionBtn = document.getElementById('duo-action-btn');
+
+  if (isCorrect) {
+    duoCorrectCount++;
+    duoSessionXp += 10;
+    awardXp(10);
+    playDuoSound('ok');
+    if (step.kind === 'builder') speak(step.correctText);
+    else if (step.fullSentence) speak(step.fullSentence);
+
+    fb.className = 'rounded-2xl p-3.5 text-xs space-y-1.5 bg-emerald-50 border-2 border-emerald-300 text-emerald-900';
+    fb.innerHTML = `
+      <div class="font-black text-sm">🎉 ¡Excelente! +10 XP</div>
+      <div>${escapeHtml(step.explanation)}</div>
+    `;
+    actionBtn.textContent = duoIdx + 1 >= duoSteps.length ? 'VER RESULTADO 🏆' : 'CONTINUAR →';
+    actionBtn.className = 'w-full min-h-[48px] px-4 py-3 rounded-2xl bg-emerald-600 hover:bg-emerald-700 text-white font-black text-sm shadow-sm active:scale-[0.99] transition';
+  } else {
+    duoHearts = Math.max(0, duoHearts - 1);
+    playDuoSound('err');
+    document.getElementById('duo-hearts').textContent = '❤️'.repeat(duoHearts) + '🤍'.repeat(3 - duoHearts);
+
+    fb.className = 'rounded-2xl p-3.5 text-xs space-y-1.5 bg-rose-50 border-2 border-rose-300 text-rose-900';
+    fb.innerHTML = `
+      <div class="font-black text-sm">💡 Casi — Respuesta correcta:</div>
+      <div class="font-bold text-slate-900 bg-white px-3 py-1.5 rounded-xl border border-rose-200">${escapeHtml(correctDisplay)}</div>
+      <div>${escapeHtml(step.explanation)}</div>
+    `;
+    actionBtn.textContent = duoIdx + 1 >= duoSteps.length ? 'VER RESULTADO 🏆' : 'ENTENDIDO, SEGUIR →';
+    actionBtn.className = 'w-full min-h-[48px] px-4 py-3 rounded-2xl bg-rose-600 hover:bg-rose-700 text-white font-black text-sm shadow-sm active:scale-[0.99] transition';
+  }
+
+  document.getElementById('duo-xp-badge').textContent = `+${duoSessionXp} XP`;
+  fb.classList.remove('hidden');
+}
+
+function finishDuoLesson() {
+  const bonus = 20;
+  duoSessionXp += bonus;
+  state.lessonsCompleted = (state.lessonsCompleted || 0) + 1;
+  awardXp(bonus);
+  playDuoSound('win');
+
+  const acc = Math.round((duoCorrectCount / Math.max(1, duoSteps.length)) * 100);
+  document.getElementById('duo-progress-bar').style.width = '100%';
+  document.getElementById('duo-stage')?.classList.add('hidden');
+  document.getElementById('duo-complete')?.classList.remove('hidden');
+
+  document.getElementById('duo-complete-emoji').textContent = acc >= 80 ? '🏆' : acc >= 50 ? '🦉' : '💪';
+  document.getElementById('duo-complete-title').textContent = acc >= 80 ? '¡Lección Perfecta!' : '¡Lección Completada!';
+  document.getElementById('duo-res-xp').textContent = `+${duoSessionXp}`;
+  document.getElementById('duo-res-acc').textContent = `${acc}%`;
+  document.getElementById('duo-res-streak').textContent = `🔥 ${state.streak || 1}`;
+}
+
+// ============================================================
 // ARRANQUE INICIAL
 // ============================================================
 function renderAllDynamic() {
+  updateStreakAndXpUI();
   renderHomeSummary();
   renderConnectors();
   renderChecklists();
@@ -2276,6 +2726,7 @@ function renderAllDynamic() {
   renderVocabCategories();
   renderVocabContent();
   startQuiz(currentQuizFilter);
+  startDuoLesson(currentDuoFilter);
   loadSentenceBuilderItem();
   startFillBlanks(currentFbFilter);
   renderChallenges();
