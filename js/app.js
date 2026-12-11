@@ -837,12 +837,16 @@ function renderQuestionBank() {
         <div class="bg-amber-50/80 border border-amber-200 rounded-xl p-2.5 space-y-1.5">
           <div class="text-[11px] font-extrabold text-amber-800">🧩 Fórmula para armar tu respuesta:</div>
           <p class="text-xs text-slate-700 font-medium">${escapeHtml(item.formula)}</p>
-          <div class="flex flex-wrap gap-1 pt-0.5">
-            ${(item.keywords || []).map(kw => `
-              <button onclick="speak('${escapeAttr(kw)}')" class="px-2 py-0.5 rounded-md bg-white border border-amber-200 text-[10px] font-bold text-slate-700 hover:bg-amber-100">
-                ${escapeHtml(kw)} 🔊
-              </button>
-            `).join('')}
+          <div class="flex flex-wrap gap-1.5 pt-1">
+            ${(item.keywords || []).map(kw => {
+              const kwEn = typeof kw === 'string' ? kw : (kw.en || '');
+              const kwEs = typeof kw === 'string' ? '' : (kw.es || '');
+              return `
+                <button onclick="speak('${escapeAttr(kwEn)}')" class="px-2.5 py-1 rounded-lg bg-white border border-amber-200 text-[11px] font-bold text-slate-800 hover:bg-amber-100 active:scale-95 transition text-left">
+                  <span class="text-indigo-800">${escapeHtml(kwEn)}</span>${kwEs ? ` <span class="font-medium text-slate-500">(${escapeHtml(kwEs)})</span>` : ''} 🔊
+                </button>
+              `;
+            }).join('')}
           </div>
         </div>
 
@@ -967,6 +971,11 @@ function renderVocabContent() {
   document.getElementById('fc-pron').textContent = card.pron || '';
   document.getElementById('fc-es').textContent = card.es;
   document.getElementById('fc-ex').textContent = card.ex ? `"${card.ex}"` : '';
+  const exEsEl = document.getElementById('fc-ex-es');
+  if (exEsEl) {
+    exEsEl.textContent = card.exEs ? `🇪🇸 ${card.exEs}` : '';
+    exEsEl.classList.toggle('hidden', !card.exEs);
+  }
   document.getElementById('fc-counter').textContent = `${currentCardIndex + 1} / ${cards.length}`;
 }
 

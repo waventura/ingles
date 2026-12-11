@@ -453,11 +453,26 @@
       "qEs": "¿Cuál es tu rutina diaria?",
       "formula": "Every day, I wake up at [hora]. First, I [acción 1]. Then, I [acción 2]. In the afternoon, I [acción 3]. Finally, I go to bed at [hora].",
       "keywords": [
-        "wake up",
-        "take a shower",
-        "have breakfast",
-        "go to work",
-        "go to bed"
+        {
+          "en": "wake up",
+          "es": "despertarse"
+        },
+        {
+          "en": "take a shower",
+          "es": "ducharse"
+        },
+        {
+          "en": "have breakfast",
+          "es": "desayunar"
+        },
+        {
+          "en": "go to work",
+          "es": "ir a trabajar"
+        },
+        {
+          "en": "go to bed",
+          "es": "acostarse"
+        }
       ],
       "tip": "Usa verbos en forma base con \"I\" (sin -s) y divide tu día en mañana, tarde y noche.",
       "ansEn": "Every day, I wake up early around 6:00 AM. First, I take a shower, brush my teeth, and get dressed. Then, I have breakfast with coffee and bread. After that, I go to work and stay busy until the afternoon. In the evening, I come home, have dinner, and attend my English class at 8:00 PM. Finally, I relax for a little while and go to bed around 10:30 PM.",
@@ -471,12 +486,30 @@
       "qEs": "Háblame de tu madre, ¿y cuál es su rutina diaria?",
       "formula": "My mother is [adjetivo 1] and [adjetivo 2]. Every morning, she wakes up at [hora] and [verbo+s]. In the afternoon, she [verbo+s]. At night, she [verbo+s].",
       "keywords": [
-        "kind",
-        "hardworking",
-        "wakes up",
-        "prepares",
-        "cooks",
-        "goes to sleep"
+        {
+          "en": "kind",
+          "es": "amable"
+        },
+        {
+          "en": "hardworking",
+          "es": "trabajadora"
+        },
+        {
+          "en": "wakes up",
+          "es": "se despierta"
+        },
+        {
+          "en": "prepares",
+          "es": "prepara"
+        },
+        {
+          "en": "cooks",
+          "es": "cocina"
+        },
+        {
+          "en": "goes to sleep",
+          "es": "se va a dormir"
+        }
       ],
       "tip": "¡No olvides la -s / -es con \"she\"! (wakes, prepares, cleans, does, watches, goes).",
       "ansEn": "My mother is a very kind, hardworking, and caring woman. Every morning, she wakes up early and prepares breakfast for the family. Then, she cleans the house and does the shopping. In the afternoon, she cooks lunch and rests for a bit. At night, she watches TV, talks with us, and goes to sleep early.",
@@ -490,11 +523,26 @@
       "qEs": "Háblame de tu padre, ¿y cuál es su rutina diaria?",
       "formula": "My father is [adjetivo]. He wakes up at [hora]. First, he [verbo+s]. He works [dónde/cuándo]. In the evening, he [verbo+s] and goes to bed.",
       "keywords": [
-        "responsible",
-        "wakes up",
-        "drinks coffee",
-        "works hard",
-        "has dinner"
+        {
+          "en": "responsible",
+          "es": "responsable"
+        },
+        {
+          "en": "wakes up",
+          "es": "se despierta"
+        },
+        {
+          "en": "drinks coffee",
+          "es": "toma café"
+        },
+        {
+          "en": "works hard",
+          "es": "trabaja duro"
+        },
+        {
+          "en": "has dinner",
+          "es": "cena"
+        }
       ],
       "tip": "Recuerda los irregulares en 3.ª persona: have → HAS, go → GOES, do → DOES.",
       "ansEn": "My father is a very responsible and strong person. He wakes up at 5:30 AM every day. First, he drinks a cup of coffee and gets ready for work. He works hard all morning and afternoon. When he gets home in the evening, he takes a shower, has dinner with the family, and watches the news before going to bed.",
@@ -508,11 +556,26 @@
       "qEs": "¿Cuál es la rutina diaria de tu mascota? Y descríbela.",
       "formula": "I have a [animal] named [nombre]. He/She is [color/tamaño]. Every morning, he/she [verbo+s]. In the afternoon, he/she sleeps under/next to [lugar].",
       "keywords": [
-        "playful",
-        "friendly",
-        "by the door",
-        "under a tree",
-        "next to the sofa"
+        {
+          "en": "playful",
+          "es": "juguetón"
+        },
+        {
+          "en": "friendly",
+          "es": "amigable"
+        },
+        {
+          "en": "by the door",
+          "es": "junto a la puerta"
+        },
+        {
+          "en": "under a tree",
+          "es": "debajo de un árbol"
+        },
+        {
+          "en": "next to the sofa",
+          "es": "al lado del sofá"
+        }
       ],
       "tip": "Aprovecha para usar preposiciones de lugar (by the door, under a tree, next to the sofa).",
       "ansEn": "I have a playful dog. He is medium-sized, brown, and very friendly. Every morning, he wakes up early and waits by the door for his food. After eating, he runs in the yard and plays with his ball. In the afternoon, he sleeps under a tree or next to the sofa. At night, he eats dinner and sleeps in his bed.",
@@ -526,11 +589,26 @@
       "qEs": "Háblame sobre ti.",
       "formula": "My name is [nombre] and I am from [país]. I am [edad] years old. I am a [adjetivo] person. Right now, I am studying English. In my free time, I like [hobby].",
       "keywords": [
-        "I am from",
-        "years old",
-        "responsible",
-        "motivated",
-        "in my free time"
+        {
+          "en": "I am from",
+          "es": "soy de"
+        },
+        {
+          "en": "years old",
+          "es": "años de edad"
+        },
+        {
+          "en": "responsible",
+          "es": "responsable"
+        },
+        {
+          "en": "motivated",
+          "es": "motivado"
+        },
+        {
+          "en": "in my free time",
+          "es": "en mi tiempo libre"
+        }
       ],
       "tip": "Recuerda decir tu edad con \"I am ... years old\" (nunca \"I have\").",
       "ansEn": "My name is Wilber, and I am from El Salvador. I am a responsible, friendly, and motivated person. Right now, I am studying English because I want to improve my skills. In my free time, I like listening to music, spending time with my family, and learning new things.",
@@ -544,11 +622,26 @@
       "qEs": "¿Qué estás haciendo ahora mismo?",
       "formula": "Right now, I am [verbo-ing] in my [lugar]. I am also [verbo-ing] and [verbo-ing].",
       "keywords": [
-        "Right now",
-        "am sitting",
-        "am practicing",
-        "am answering",
-        "am drinking"
+        {
+          "en": "Right now",
+          "es": "ahora mismo"
+        },
+        {
+          "en": "am sitting",
+          "es": "estoy sentado"
+        },
+        {
+          "en": "am practicing",
+          "es": "estoy practicando"
+        },
+        {
+          "en": "am answering",
+          "es": "estoy respondiendo"
+        },
+        {
+          "en": "am drinking",
+          "es": "estoy tomando"
+        }
       ],
       "tip": "Usa siempre \"am + verbo con -ing\" porque la acción ocurre en este instante.",
       "ansEn": "Right now, I am sitting in my room and practicing my English. I am answering questions from the Question Bank, listening to the pronunciation, and trying to speak more fluently. I am also drinking a glass of water.",
@@ -562,11 +655,26 @@
       "qEs": "¿Qué crees que está haciendo tu madre ahora mismo?",
       "formula": "I think my mother is [verbo-ing] in the [lugar] right now. Maybe she is [verbo-ing] or [verbo-ing].",
       "keywords": [
-        "I think",
-        "Maybe",
-        "is resting",
-        "is watching",
-        "is talking"
+        {
+          "en": "I think",
+          "es": "creo que"
+        },
+        {
+          "en": "Maybe",
+          "es": "tal vez"
+        },
+        {
+          "en": "is resting",
+          "es": "está descansando"
+        },
+        {
+          "en": "is watching",
+          "es": "está viendo"
+        },
+        {
+          "en": "is talking",
+          "es": "está hablando"
+        }
       ],
       "tip": "Usa \"I think...\" o \"Maybe...\" + \"she is + verbo-ing\".",
       "ansEn": "I think my mother is resting in the living room right now. Maybe she is watching her favorite TV show or talking on the phone with a relative. She is probably getting ready to go to sleep soon.",
@@ -580,11 +688,26 @@
       "qEs": "¿Cuál es tu comida favorita? ¿Por qué?",
       "formula": "My favorite food is [comida]. I love it because it is [adjetivo 1] and [adjetivo 2]. I usually eat it [cuándo/con quién].",
       "keywords": [
-        "My favorite food is",
-        "because",
-        "delicious",
-        "traditional",
-        "on weekends"
+        {
+          "en": "My favorite food is",
+          "es": "mi comida favorita es"
+        },
+        {
+          "en": "because",
+          "es": "porque"
+        },
+        {
+          "en": "delicious",
+          "es": "deliciosa"
+        },
+        {
+          "en": "traditional",
+          "es": "tradicional"
+        },
+        {
+          "en": "on weekends",
+          "es": "los fines de semana"
+        }
       ],
       "tip": "Siempre que te pregunten \"Why?\", responde usando \"because\" (porque).",
       "ansEn": "My favorite food is pupusas, especially cheese and beans pupusas. I love them because they are delicious, traditional, and very filling. I usually eat them with curtido and tomato sauce on weekends with my family.",
@@ -598,11 +721,26 @@
       "qEs": "Describe a alguien a quien admiras.",
       "formula": "I really admire [persona]. He/She is [adjetivo 1] and [adjetivo 2]. I admire him/her because he/she always [acción].",
       "keywords": [
-        "I admire",
-        "patient",
-        "honest",
-        "never gives up",
-        "supports"
+        {
+          "en": "I admire",
+          "es": "admiro a"
+        },
+        {
+          "en": "patient",
+          "es": "paciente"
+        },
+        {
+          "en": "honest",
+          "es": "honesto/a"
+        },
+        {
+          "en": "never gives up",
+          "es": "nunca se rinde"
+        },
+        {
+          "en": "supports",
+          "es": "apoya"
+        }
       ],
       "tip": "Menciona primero quién es, luego 2 o 3 cualidades y al final por qué lo/la admiras.",
       "ansEn": "I really admire my mother. She is a very patient, honest, and hardworking person. I admire her because she never gives up when things get difficult, and she always supports our family. She teaches me to be a better person every day.",
@@ -616,11 +754,26 @@
       "qEs": "Describe a tu madre.",
       "formula": "My mother is a [adjetivo] person. Physically, she is [estatura] with [cabello/sonrisa]. Her personality is [cualidades]. She loves [actividad].",
       "keywords": [
-        "medium height",
-        "dark hair",
-        "warm smile",
-        "generous",
-        "great advice"
+        {
+          "en": "medium height",
+          "es": "estatura mediana"
+        },
+        {
+          "en": "dark hair",
+          "es": "cabello oscuro"
+        },
+        {
+          "en": "warm smile",
+          "es": "sonrisa cálida"
+        },
+        {
+          "en": "generous",
+          "es": "generosa"
+        },
+        {
+          "en": "great advice",
+          "es": "buenos consejos"
+        }
       ],
       "tip": "Divide tu descripción en dos partes: físico (Physically...) y personalidad (Her personality...).",
       "ansEn": "My mother is a wonderful person. Physically, she is medium height, with dark hair and a warm smile. Her personality is very sweet, generous, and organized. She loves cooking for the family and always gives great advice.",
@@ -634,12 +787,30 @@
       "qEs": "Describe a tu padre.",
       "formula": "My father is a [adjetivo] man. He is [estatura] with [rasgo]. He is very [personalidad]. He likes [hobby].",
       "keywords": [
-        "honest",
-        "dedicated",
-        "tall",
-        "short hair",
-        "protective",
-        "fixing things"
+        {
+          "en": "honest",
+          "es": "honesto/a"
+        },
+        {
+          "en": "dedicated",
+          "es": "dedicado"
+        },
+        {
+          "en": "tall",
+          "es": "alto"
+        },
+        {
+          "en": "short hair",
+          "es": "cabello corto"
+        },
+        {
+          "en": "protective",
+          "es": "protector"
+        },
+        {
+          "en": "fixing things",
+          "es": "arreglar cosas"
+        }
       ],
       "tip": "Usa \"He is...\" para estatura y personalidad, y \"He likes + verbo-ing\" para sus gustos.",
       "ansEn": "My father is a very honest and dedicated man. He is tall, with short hair and a serious but kind face. He is very hardworking and protective of his family. He likes watching sports and fixing things around the house.",
@@ -653,11 +824,26 @@
       "qEs": "¿Cuáles son tus planes después de terminar tu curso de inglés?",
       "formula": "After I finish my English course, I am going to [plan 1]. I am also going to [plan 2]. In the future, I will probably [meta].",
       "keywords": [
-        "am going to",
-        "job opportunities",
-        "keep practicing",
-        "will probably",
-        "travel"
+        {
+          "en": "am going to",
+          "es": "voy a"
+        },
+        {
+          "en": "job opportunities",
+          "es": "oportunidades laborales"
+        },
+        {
+          "en": "keep practicing",
+          "es": "seguir practicando"
+        },
+        {
+          "en": "will probably",
+          "es": "probablemente voy a"
+        },
+        {
+          "en": "travel",
+          "es": "viajar"
+        }
       ],
       "tip": "Usa \"am going to\" para tus planes seguros y \"will probably\" para posibilidades futuras.",
       "ansEn": "After I finish my English course, I am going to look for better job opportunities where I can use English. I am also going to keep practicing every day by watching movies and reading in English. In the future, I will probably travel to another country.",
@@ -671,10 +857,22 @@
       "qEs": "¿Cuál es tu día favorito de la semana?",
       "formula": "My favorite day of the week is [día]. I love [día+s] because [razón]. Usually, I [actividad 1] and [actividad 2].",
       "keywords": [
-        "Sunday",
-        "quality time",
-        "relax at home",
-        "recharge energy"
+        {
+          "en": "Sunday",
+          "es": "domingo"
+        },
+        {
+          "en": "quality time",
+          "es": "tiempo de calidad"
+        },
+        {
+          "en": "relax at home",
+          "es": "relajarme en casa"
+        },
+        {
+          "en": "recharge energy",
+          "es": "recargar energías"
+        }
       ],
       "tip": "Recuerda escribir el día de la semana con mayúscula inicial (Friday, Saturday, Sunday).",
       "ansEn": "My favorite day of the week is Sunday. I love Sundays because I do not have to wake up early, and I can spend quality time with my family. Usually, we have a big lunch together, relax at home, and recharge energy for Monday.",
@@ -688,11 +886,26 @@
       "qEs": "Háblame de tu familia.",
       "formula": "My family is [adjetivo 1] and [adjetivo 2]. We live together and we always [acción]. On weekends, we like to [actividad].",
       "keywords": [
-        "close",
-        "supportive",
-        "help each other",
-        "relatives",
-        "most important"
+        {
+          "en": "close",
+          "es": "unida"
+        },
+        {
+          "en": "supportive",
+          "es": "que se apoya"
+        },
+        {
+          "en": "help each other",
+          "es": "ayudarnos mutuamente"
+        },
+        {
+          "en": "relatives",
+          "es": "familiares"
+        },
+        {
+          "en": "most important",
+          "es": "lo más importante"
+        }
       ],
       "tip": "Usa el pronombre \"We\" y el posesivo \"our\" para hablar de tu familia.",
       "ansEn": "My family is very close and supportive. We live together and always help each other. On weekends, we like to eat together, talk about our week, and visit other relatives. They are the most important part of my life.",
@@ -706,11 +919,26 @@
       "qEs": "¿Cuál es tu película favorita?",
       "formula": "My favorite movie is [película]. It is an [género] movie. I love it because it is [adjetivo] and has [detalle].",
       "keywords": [
-        "action movie",
-        "great story",
-        "special effects",
-        "exciting",
-        "without getting bored"
+        {
+          "en": "action movie",
+          "es": "película de acción"
+        },
+        {
+          "en": "great story",
+          "es": "gran historia"
+        },
+        {
+          "en": "special effects",
+          "es": "efectos especiales"
+        },
+        {
+          "en": "exciting",
+          "es": "emocionante"
+        },
+        {
+          "en": "without getting bored",
+          "es": "sin aburrirme"
+        }
       ],
       "tip": "Menciona el género (action, comedy, drama, sci-fi) y por qué te gusta.",
       "ansEn": "My favorite movie is Avengers. It is an action movie with a great story and amazing special effects. I love it because it is exciting from beginning to end, and I can watch it many times without getting bored.",
@@ -724,13 +952,34 @@
       "qEs": "¿Cómo instalas Facebook / Instagram / WhatsApp en tu celular?",
       "formula": "First, unlock the screen and go to [tienda]. Next, look for [app] and type the name. Then, tap install and download it. Finally, open it and log in.",
       "keywords": [
-        "unlock the screen",
-        "go to",
-        "look for",
-        "type",
-        "tap",
-        "download",
-        "open"
+        {
+          "en": "unlock the screen",
+          "es": "desbloquear pantalla"
+        },
+        {
+          "en": "go to",
+          "es": "ir a"
+        },
+        {
+          "en": "look for",
+          "es": "buscar"
+        },
+        {
+          "en": "type",
+          "es": "escribir"
+        },
+        {
+          "en": "tap",
+          "es": "tocar"
+        },
+        {
+          "en": "download",
+          "es": "descargar"
+        },
+        {
+          "en": "open",
+          "es": "abrir"
+        }
       ],
       "tip": "Usa los conectores First, Next, Then, Finally y el vocabulario oficial de tu clase.",
       "ansEn": "It is very easy. First, unlock the screen of your cell phone and go to the Play Store or App Store. Next, tap the search bar and type the name of the app, for example, WhatsApp. Then, tap on the Install button and wait for it to download. Finally, open the app, log in with your account, and start using it.",
@@ -744,11 +993,26 @@
       "qEs": "¿Qué haces normalmente los sábados? (¡Pregunta de la tarea!)",
       "formula": "On Saturdays, first I wake up at [hora]. After that, I [actividad mañana]. In the afternoon, I [actividad tarde]. Finally, at night I [actividad noche].",
       "keywords": [
-        "On Saturdays",
-        "First",
-        "After that",
-        "In the afternoon",
-        "Finally"
+        {
+          "en": "On Saturdays",
+          "es": "los sábados"
+        },
+        {
+          "en": "First",
+          "es": "primero"
+        },
+        {
+          "en": "After that",
+          "es": "después de eso"
+        },
+        {
+          "en": "In the afternoon",
+          "es": "en la tarde"
+        },
+        {
+          "en": "Finally",
+          "es": "finalmente"
+        }
       ],
       "tip": "Usa \"ON Saturdays\". Practica esta pregunta con el cronómetro de 45 segundos arriba.",
       "ansEn": "On Saturdays, my routine is more relaxed. First, I wake up around 8:00 AM and have breakfast with my family. After that, I clean my room and organize my things. In the afternoon, I go out to a cafe next to the park or run some errands. Finally, at night I watch a movie and rest.",
@@ -762,11 +1026,26 @@
       "qEs": "¿Por qué estás estudiando inglés?",
       "formula": "I am studying English because [razón principal]. First, I want to [meta 1]. Second, it helps me [meta 2].",
       "keywords": [
-        "global language",
-        "opens many doors",
-        "job opportunities",
-        "communicate",
-        "technology"
+        {
+          "en": "global language",
+          "es": "idioma global"
+        },
+        {
+          "en": "opens many doors",
+          "es": "abre muchas puertas"
+        },
+        {
+          "en": "job opportunities",
+          "es": "oportunidades laborales"
+        },
+        {
+          "en": "communicate",
+          "es": "comunicarse"
+        },
+        {
+          "en": "technology",
+          "es": "tecnología"
+        }
       ],
       "tip": "Organiza 2 o 3 motivos usando \"First... Second... Finally...\" para que tu respuesta sea sólida.",
       "ansEn": "I am studying English because it is a global language that opens many doors. First, I want to get better professional opportunities. Second, I want to communicate with people from other countries when I travel. Finally, it helps me understand movies, music, and technology much better.",
@@ -780,11 +1059,26 @@
       "qEs": "¿Cuándo es tu cumpleaños? / ¿Qué haces normalmente para celebrarlo?",
       "formula": "My birthday is on [Mes + día ordinal]. Usually, I celebrate it with [personas]. We [actividad 1] and [actividad 2].",
       "keywords": [
-        "My birthday is on",
-        "celebrate",
-        "special dinner",
-        "birthday cake",
-        "take pictures"
+        {
+          "en": "My birthday is on",
+          "es": "mi cumpleaños es el"
+        },
+        {
+          "en": "celebrate",
+          "es": "celebrar"
+        },
+        {
+          "en": "special dinner",
+          "es": "cena especial"
+        },
+        {
+          "en": "birthday cake",
+          "es": "pastel de cumpleaños"
+        },
+        {
+          "en": "take pictures",
+          "es": "tomar fotos"
+        }
       ],
       "tip": "Usa \"ON\" para fecha completa (on October 15th) y \"IN\" si solo dices el mes (in October).",
       "ansEn": "My birthday is on October 15th. Usually, I celebrate it with my family and close friends. We have a special dinner, eat birthday cake, and take a lot of pictures. It is always a happy and relaxing day for me.",
@@ -798,13 +1092,34 @@
       "qEs": "Describe tu habitación.",
       "formula": "My room is [adjetivo]. My bed is next to [objeto]. My shoes are under [objeto]. Above my desk, there is [objeto]. Opposite the bed, there is [objeto].",
       "keywords": [
-        "next to",
-        "beside",
-        "under",
-        "by the door",
-        "above",
-        "opposite",
-        "in front of"
+        {
+          "en": "next to",
+          "es": "al lado de"
+        },
+        {
+          "en": "beside",
+          "es": "junto a"
+        },
+        {
+          "en": "under",
+          "es": "debajo de"
+        },
+        {
+          "en": "by the door",
+          "es": "junto a la puerta"
+        },
+        {
+          "en": "above",
+          "es": "por encima de"
+        },
+        {
+          "en": "opposite",
+          "es": "enfrente (cruzando)"
+        },
+        {
+          "en": "in front of",
+          "es": "delante de"
+        }
       ],
       "tip": "¡Lúcete aquí! Usa al menos 5 preposiciones de lugar de la Semana 5.",
       "ansEn": "My room is comfortable and organized. My bed is next to the window, and there is a small night table beside it. My shoes are under the bed, and my backpack is by the door. On the wall above my desk, there is a shelf with my books. My closet is opposite the bed, and there is a chair in front of the desk.",
@@ -818,10 +1133,22 @@
       "qEs": "¿Qué harás mañana?",
       "formula": "Tomorrow, I will [acción 1]. Then, I will [acción 2] and I will [acción 3].",
       "keywords": [
-        "I will wake up",
-        "Then",
-        "take a shower",
-        "go to work"
+        {
+          "en": "I will wake up",
+          "es": "me despertaré"
+        },
+        {
+          "en": "Then",
+          "es": "luego"
+        },
+        {
+          "en": "take a shower",
+          "es": "ducharse"
+        },
+        {
+          "en": "go to work",
+          "es": "ir a trabajar"
+        }
       ],
       "tip": "Usa \"will + verbo base\" (sin -s ni -ing) para responder preguntas con Will.",
       "ansEn": "Tomorrow, I will wake up early. Then, I will take a shower, have breakfast, and I will go to work. In the evening, I will study English and rest.",
@@ -835,10 +1162,22 @@
       "qEs": "Ganarás la lotería. ¿Qué harás con el dinero?",
       "formula": "If I win the lottery, I will buy [cosa]. Also, I will travel to [lugar] and I will help [persona].",
       "keywords": [
-        "I will buy",
-        "Also",
-        "The Eiffel Tower",
-        "give money to"
+        {
+          "en": "I will buy",
+          "es": "compraré"
+        },
+        {
+          "en": "Also",
+          "es": "además"
+        },
+        {
+          "en": "The Eiffel Tower",
+          "es": "la Torre Eiffel"
+        },
+        {
+          "en": "give money to",
+          "es": "dar dinero a"
+        }
       ],
       "tip": "Recuerda usar \"The\" en monumentos famosos como The Eiffel Tower o The Statue of Liberty.",
       "ansEn": "I will buy a big house for my family. Also, I will travel to The Eiffel Tower in Paris, and I will give money to my parents and save some for the future.",
@@ -852,10 +1191,22 @@
       "qEs": "Irás a una fiesta esta noche. ¿Qué harás?",
       "formula": "Tonight, I will [acción 1] with my friends. Also, I will eat [comida] and I will drink [bebida].",
       "keywords": [
-        "dance with",
-        "eat pizza",
-        "drink soda",
-        "take pictures"
+        {
+          "en": "dance with",
+          "es": "bailar con"
+        },
+        {
+          "en": "eat pizza",
+          "es": "comer pizza"
+        },
+        {
+          "en": "drink soda",
+          "es": "tomar soda"
+        },
+        {
+          "en": "take pictures",
+          "es": "tomar fotos"
+        }
       ],
       "tip": "Une 3 acciones con \"Also\" y \"Finally\" para sonar más natural.",
       "ansEn": "Tonight, I will dance with my friends and listen to good music. Also, I will eat pizza and I will drink soda. Finally, I will take lots of pictures.",
@@ -869,10 +1220,22 @@
       "qEs": "Viajarás a España. ¿Qué harás en ese país?",
       "formula": "In Spain, I will visit [ciudad]. I will eat [comida]. Besides, I will [acción].",
       "keywords": [
-        "visit Madrid",
-        "eat paella",
-        "Besides",
-        "take photos"
+        {
+          "en": "visit Madrid",
+          "es": "visitar Madrid"
+        },
+        {
+          "en": "eat paella",
+          "es": "comer paella"
+        },
+        {
+          "en": "Besides",
+          "es": "además"
+        },
+        {
+          "en": "take photos",
+          "es": "tomar fotos"
+        }
       ],
       "tip": "\"Besides,\" (Además,) es un conector excelente para sumar una idea extra.",
       "ansEn": "In Spain, I will visit Madrid and Barcelona. I will eat traditional paella and walk around the city. Besides, I will take a lot of photos and buy souvenirs.",
@@ -886,10 +1249,22 @@
       "qEs": "Conocerás/verás a tu crush hoy. ¿Qué harás?",
       "formula": "First, I will say [saludo]. Then, I will invite him/her to [actividad]. Finally, I will ask for [cosa].",
       "keywords": [
-        "say hello",
-        "invite to a coffee",
-        "ask for a phone number",
-        "smile"
+        {
+          "en": "say hello",
+          "es": "saludar"
+        },
+        {
+          "en": "invite to a coffee",
+          "es": "invitar a un café"
+        },
+        {
+          "en": "ask for a phone number",
+          "es": "pedir el número"
+        },
+        {
+          "en": "smile",
+          "es": "sonreír"
+        }
       ],
       "tip": "Practica los pronombres objeto: invite HIM / invite HER.",
       "ansEn": "First, I will smile and say hello. Then, I will invite her to a coffee so we can talk. Finally, I will ask for her phone number.",
@@ -903,10 +1278,22 @@
       "qEs": "¿Qué harás en Navidad?",
       "formula": "On Christmas, I will wear [ropa] and I will watch [actividad] with my family. Also, I will [acción].",
       "keywords": [
-        "wear new clothes",
-        "watch the fireworks",
-        "exchange gifts",
-        "have dinner"
+        {
+          "en": "wear new clothes",
+          "es": "estrenar ropa"
+        },
+        {
+          "en": "watch the fireworks",
+          "es": "ver fuegos artificiales"
+        },
+        {
+          "en": "exchange gifts",
+          "es": "intercambiar regalos"
+        },
+        {
+          "en": "have dinner",
+          "es": "cenar"
+        }
       ],
       "tip": "Usa el vocabulario clave: wear new clothes (estrenar ropa) y fireworks (fuegos artificiales).",
       "ansEn": "On Christmas, I will wear new clothes and have a special dinner with my family. Also, we will exchange gifts and I will watch the fireworks at midnight.",
@@ -920,10 +1307,22 @@
       "qEs": "Viajarás por tu país. ¿Qué harás en El Salvador?",
       "formula": "In El Salvador, I will go to [lugar 1]. Then, I will eat [comida] and visit [lugar 2].",
       "keywords": [
-        "go to the beach",
-        "eat pupusas",
-        "Coatepeque Lake",
-        "mountains"
+        {
+          "en": "go to the beach",
+          "es": "ir a la playa"
+        },
+        {
+          "en": "eat pupusas",
+          "es": "comer pupusas"
+        },
+        {
+          "en": "Coatepeque Lake",
+          "es": "Lago de Coatepeque"
+        },
+        {
+          "en": "mountains",
+          "es": "montañas"
+        }
       ],
       "tip": "Recuerda: Coatepeque Lake NO lleva \"The\".",
       "ansEn": "In El Salvador, I will go to the beach and relax. Then, I will eat delicious pupusas and I will visit Coatepeque Lake and the mountains.",
@@ -937,10 +1336,22 @@
       "qEs": "Viajarás a Estados Unidos. ¿Qué harás en el país?",
       "formula": "In the USA, I will visit [monumento]. Also, I will [actividad 1] and I will [actividad 2].",
       "keywords": [
-        "The Statue of Liberty",
-        "go shopping",
-        "eat hot dogs",
-        "practice English"
+        {
+          "en": "The Statue of Liberty",
+          "es": "Estatua de la Libertad"
+        },
+        {
+          "en": "go shopping",
+          "es": "ir de compras"
+        },
+        {
+          "en": "eat hot dogs",
+          "es": "comer hot dogs"
+        },
+        {
+          "en": "practice English",
+          "es": "practicar inglés"
+        }
       ],
       "tip": "The Statue of Liberty y The Grand Canyon SÍ llevan \"The\".",
       "ansEn": "In the USA, I will visit The Statue of Liberty and The Grand Canyon. Also, I will go shopping at a big mall, eat hot dogs, and practice my English.",
@@ -954,10 +1365,22 @@
       "qEs": "¿Qué vas a hacer en Nochevieja / Fin de Año?",
       "formula": "On New Year's Eve, I am going to [plan 1]. Then, we are going to [plan 2] at midnight.",
       "keywords": [
-        "am going to",
-        "have dinner",
-        "hug at midnight",
-        "watch fireworks"
+        {
+          "en": "am going to",
+          "es": "voy a"
+        },
+        {
+          "en": "have dinner",
+          "es": "cenar"
+        },
+        {
+          "en": "hug at midnight",
+          "es": "abrazar a medianoche"
+        },
+        {
+          "en": "watch fireworks",
+          "es": "ver fuegos artificiales"
+        }
       ],
       "tip": "La pregunta usa \"going to\", así que responde con \"I am going to + verbo base\".",
       "ansEn": "On New Year's Eve, I am going to have dinner with my family and listen to music. At midnight, we are going to hug each other and celebrate the new year.",
@@ -971,11 +1394,26 @@
       "qEs": "Imagina que mañana vas al zoológico. ¿Qué vas a hacer?",
       "formula": "At the zoo, I am going to see [animal 1] and [animal 2]. Also, I am going to [acción].",
       "keywords": [
-        "kangaroos",
-        "macaws",
-        "penguins",
-        "toucans",
-        "take photos"
+        {
+          "en": "kangaroos",
+          "es": "canguros"
+        },
+        {
+          "en": "macaws",
+          "es": "guacamayas"
+        },
+        {
+          "en": "penguins",
+          "es": "pingüinos"
+        },
+        {
+          "en": "toucans",
+          "es": "tucanes"
+        },
+        {
+          "en": "take photos",
+          "es": "tomar fotos"
+        }
       ],
       "tip": "Usa el vocabulario de zoológico: macaw, kangaroo, penguin, toucan.",
       "ansEn": "Tomorrow at the zoo, I am going to see the kangaroos, the macaws, and the penguins. I am going to take lots of photos of them and buy some ice cream.",
@@ -989,10 +1427,22 @@
       "qEs": "¿Qué vas a hacer el Día de San Valentín?",
       "formula": "On Valentine's Day, I am going to buy [regalo]. After that, I am going to [plan].",
       "keywords": [
-        "buy flowers",
-        "chocolates",
-        "have dinner",
-        "spend time with"
+        {
+          "en": "buy flowers",
+          "es": "comprar flores"
+        },
+        {
+          "en": "chocolates",
+          "es": "chocolates"
+        },
+        {
+          "en": "have dinner",
+          "es": "cenar"
+        },
+        {
+          "en": "spend time with",
+          "es": "pasar tiempo con"
+        }
       ],
       "tip": "Usa \"on Valentine's Day\" porque es un día específico.",
       "ansEn": "On Valentine's Day, I am going to buy flowers and chocolates. After that, I am going to have a nice dinner and spend quality time with my loved ones.",
@@ -1006,10 +1456,22 @@
       "qEs": "¿Qué vas a hacer en tu cumpleaños?",
       "formula": "On my birthday, I am going to [plan 1] and I am going to [plan 2] with my friends.",
       "keywords": [
-        "eat cake",
-        "spend time with",
-        "celebrate",
-        "open presents"
+        {
+          "en": "eat cake",
+          "es": "comer pastel"
+        },
+        {
+          "en": "spend time with",
+          "es": "pasar tiempo con"
+        },
+        {
+          "en": "celebrate",
+          "es": "celebrar"
+        },
+        {
+          "en": "open presents",
+          "es": "abrir regalos"
+        }
       ],
       "tip": "Recuerda: \"I am going to\" + verbo en forma base.",
       "ansEn": "On my birthday, I am going to eat birthday cake and spend time with my family and friends. Also, I am going to have a special lunch and take pictures.",
@@ -1023,10 +1485,22 @@
       "qEs": "Vas a ir al banco hoy. ¿Qué vas a hacer?",
       "formula": "At the bank, I am going to [trámite 1]. Then, I am going to talk to [persona] about [tema].",
       "keywords": [
-        "deposit money",
-        "talk to the manager",
-        "credit card",
-        "pay a bill"
+        {
+          "en": "deposit money",
+          "es": "depositar dinero"
+        },
+        {
+          "en": "talk to the manager",
+          "es": "hablar con el gerente"
+        },
+        {
+          "en": "credit card",
+          "es": "tarjeta de crédito"
+        },
+        {
+          "en": "pay a bill",
+          "es": "pagar una factura"
+        }
       ],
       "tip": "Aprovecha para usar la profesión \"manager\" (gerente).",
       "ansEn": "Today at the bank, I am going to deposit some money and pay a bill. Then, I am going to talk to the manager about a credit card.",
@@ -1040,10 +1514,22 @@
       "qEs": "Vas a ir a la iglesia. ¿Qué vas a hacer?",
       "formula": "At church, I am going to [acción 1] with my family. Also, I am going to [acción 2].",
       "keywords": [
-        "pray",
-        "sing songs",
-        "listen to the pastor",
-        "greet friends"
+        {
+          "en": "pray",
+          "es": "orar"
+        },
+        {
+          "en": "sing songs",
+          "es": "cantar canciones"
+        },
+        {
+          "en": "listen to the pastor",
+          "es": "escuchar al pastor"
+        },
+        {
+          "en": "greet friends",
+          "es": "saludar amigos"
+        }
       ],
       "tip": "Recuerda \"listen TO\" (listen to the pastor).",
       "ansEn": "At church, I am going to pray with my family. Also, I am going to sing songs and I am going to listen to the pastor's message.",
@@ -1057,10 +1543,22 @@
       "qEs": "Vas a ir al hospital hoy. ¿Qué vas a hacer?",
       "formula": "At the hospital, I am going to visit [persona]. Besides, I am going to bring [cosa].",
       "keywords": [
-        "visit my friend",
-        "who is sick",
-        "bring medicine",
-        "talk to the doctor"
+        {
+          "en": "visit my friend",
+          "es": "visitar a mi amigo"
+        },
+        {
+          "en": "who is sick",
+          "es": "que está enfermo"
+        },
+        {
+          "en": "bring medicine",
+          "es": "llevar medicina"
+        },
+        {
+          "en": "talk to the doctor",
+          "es": "hablar con el doctor"
+        }
       ],
       "tip": "Usa el pronombre objeto: bring HIM / bring HER some medicine.",
       "ansEn": "Today at the hospital, I am going to visit my friend who is sick. Besides, I am going to bring him some medicine and talk to the doctor.",
@@ -1074,10 +1572,22 @@
       "qEs": "¿Qué vas a hacer el próximo año?",
       "formula": "Next year, I am going to [meta 1]. Also, I am going to [meta 2] and [meta 3].",
       "keywords": [
-        "study English",
-        "get a better job",
-        "travel",
-        "save money"
+        {
+          "en": "study English",
+          "es": "estudiar inglés"
+        },
+        {
+          "en": "get a better job",
+          "es": "conseguir mejor empleo"
+        },
+        {
+          "en": "travel",
+          "es": "viajar"
+        },
+        {
+          "en": "save money",
+          "es": "ahorrar dinero"
+        }
       ],
       "tip": "\"Next year\" no lleva preposición (no digas \"in next year\").",
       "ansEn": "Next year, I am going to keep studying English and get a better job. Also, I am going to save money and travel to another country.",
@@ -1090,497 +1600,568 @@
       "en": "After that",
       "es": "Después de eso",
       "pron": "/áfter dat/",
-      "ex": "After that, I go to work."
+      "ex": "After that, I go to work.",
+      "exEs": "Después de eso, voy a trabajar."
     },
     {
       "cat": "Conectores",
       "en": "Usually",
       "es": "Normalmente / Usualmente",
       "pron": "/iú-shua-li/",
-      "ex": "I usually wake up at 6:00 AM."
+      "ex": "I usually wake up at 6:00 AM.",
+      "exEs": "Normalmente me despierto a las 6:00 AM."
     },
     {
       "cat": "Conectores",
       "en": "Because",
       "es": "Porque (para dar razón)",
       "pron": "/bi-kóz/",
-      "ex": "I study English because I want a better job."
+      "ex": "I study English because I want a better job.",
+      "exEs": "Estudio inglés porque quiero un mejor empleo."
     },
     {
       "cat": "Conectores",
       "en": "Finally",
       "es": "Finalmente",
       "pron": "/fáinali/",
-      "ex": "Finally, I go to bed at 10:00 PM."
+      "ex": "Finally, I go to bed at 10:00 PM.",
+      "exEs": "Finalmente, me acuesto a las 10:00 PM."
     },
     {
       "cat": "Rutina (B2)",
       "en": "Wake up",
       "es": "Despertarse",
       "pron": "/ueik ap/",
-      "ex": "I wake up early every day."
+      "ex": "I wake up early every day.",
+      "exEs": "Me despierto temprano todos los días."
     },
     {
       "cat": "Rutina (B2)",
       "en": "Take a shower",
       "es": "Ducharse / Bañarse",
       "pron": "/teik a sháuer/",
-      "ex": "First, I take a shower."
+      "ex": "First, I take a shower.",
+      "exEs": "Primero, me ducho."
     },
     {
       "cat": "Rutina (B2)",
       "en": "Get dressed",
       "es": "Vestirse",
       "pron": "/get drest/",
-      "ex": "I get dressed quickly."
+      "ex": "I get dressed quickly.",
+      "exEs": "Me visto rápido."
     },
     {
       "cat": "Rutina (B2)",
       "en": "Brush my teeth",
       "es": "Cepillarme los dientes",
       "pron": "/brash mai tiz/",
-      "ex": "I brush my teeth after breakfast."
+      "ex": "I brush my teeth after breakfast.",
+      "exEs": "Me cepillo los dientes después del desayuno."
     },
     {
       "cat": "Preposiciones",
       "en": "Opposite",
       "es": "Enfrente (cara a cara)",
       "pron": "/ó-po-sit/",
-      "ex": "The bank is opposite the supermarket."
+      "ex": "The bank is opposite the supermarket.",
+      "exEs": "El banco está enfrente del supermercado (cruzando la calle)."
     },
     {
       "cat": "Preposiciones",
       "en": "Behind",
       "es": "Detrás de (sin \"of\")",
       "pron": "/bi-jáind/",
-      "ex": "The garden is behind the house."
+      "ex": "The garden is behind the house.",
+      "exEs": "El jardín está detrás de la casa."
     },
     {
       "cat": "Preposiciones",
       "en": "Between",
       "es": "Entre (dos cosas)",
       "pron": "/bi-tuín/",
-      "ex": "The shop is between the bank and the park."
+      "ex": "The shop is between the bank and the park.",
+      "exEs": "La tienda está entre el banco y el parque."
     },
     {
       "cat": "Preposiciones",
       "en": "Above",
       "es": "Por encima (sin tocar)",
       "pron": "/a-bóv/",
-      "ex": "The clock is above the table."
+      "ex": "The clock is above the table.",
+      "exEs": "El reloj está arriba de la mesa (sin tocarla)."
     },
     {
       "cat": "Apps (B2)",
       "en": "Unlock the screen",
       "es": "Desbloquear la pantalla",
       "pron": "/anlók de skrin/",
-      "ex": "First, unlock the screen."
+      "ex": "First, unlock the screen.",
+      "exEs": "Primero, desbloquea la pantalla."
     },
     {
       "cat": "Apps (B2)",
       "en": "Download",
       "es": "Descargar",
       "pron": "/daun-lóud/",
-      "ex": "Tap to download the app."
+      "ex": "Tap to download the app.",
+      "exEs": "Toca para descargar la aplicación."
     },
     {
       "cat": "Apps (B2)",
       "en": "Catch up on",
       "es": "Ponerse al día con",
       "pron": "/kach ap on/",
-      "ex": "I catch up on new posts."
+      "ex": "I catch up on new posts.",
+      "exEs": "Me pongo al día con las publicaciones nuevas."
     },
     {
       "cat": "Canción (B2)",
       "en": "Desire",
       "es": "Deseo",
       "pron": "/di-záier/",
-      "ex": "My main desire is to travel around the world."
+      "ex": "My main desire is to travel around the world.",
+      "exEs": "Mi principal deseo es viajar por el mundo."
     },
     {
       "cat": "Canción (B2)",
       "en": "Reach",
       "es": "Alcanzar / Llegar",
       "pron": "/rich/",
-      "ex": "If you work hard, you can reach all your goals."
+      "ex": "If you work hard, you can reach all your goals.",
+      "exEs": "Si trabajas duro, puedes alcanzar todas tus metas."
     },
     {
       "cat": "Canción (B2)",
       "en": "Heartache",
       "es": "Pena / Angustia",
       "pron": "/járt-eik/",
-      "ex": "Writing songs helps him heal his heartache."
+      "ex": "Writing songs helps him heal his heartache.",
+      "exEs": "Escribir canciones le ayuda a sanar su pena."
     },
     {
       "cat": "Canción (B2)",
       "en": "Believe",
       "es": "Creer",
       "pron": "/bi-lív/",
-      "ex": "She believes in herself."
+      "ex": "She believes in herself.",
+      "exEs": "Ella cree en sí misma."
     },
     {
       "cat": "Canción (B2)",
       "en": "Apart",
       "es": "Separados / A distancia",
       "pron": "/a-párt/",
-      "ex": "The two houses are far apart."
+      "ex": "The two houses are far apart.",
+      "exEs": "Las dos casas están muy separadas."
     },
     {
       "cat": "Canción (B2)",
       "en": "Mistake",
       "es": "Error",
       "pron": "/mis-téik/",
-      "ex": "I learned from my mistake."
+      "ex": "I learned from my mistake.",
+      "exEs": "Aprendí de mi error."
     },
     {
       "cat": "Canción (B2)",
       "en": "Ain't",
       "es": "Forma informal negativa",
       "pron": "/eint/",
-      "ex": "It ain't nothing but a heartache."
+      "ex": "It ain't nothing but a heartache.",
+      "exEs": "No es más que una angustia del corazón."
     },
     {
       "cat": "Profesiones (B1)",
       "en": "Firefighter",
       "es": "Bombero / Bombera",
       "pron": "/fáier-fáiter/",
-      "ex": "A firefighter saves lives every day."
+      "ex": "A firefighter saves lives every day.",
+      "exEs": "Un bombero salva vidas todos los días."
     },
     {
       "cat": "Profesiones (B1)",
       "en": "Lawyer",
       "es": "Abogado / Abogada",
       "pron": "/ló-yer/",
-      "ex": "My aunt is a very smart lawyer."
+      "ex": "My aunt is a very smart lawyer.",
+      "exEs": "Mi tía es una abogada muy inteligente."
     },
     {
       "cat": "Profesiones (B1)",
       "en": "Plumber",
       "es": "Plomero / Fontanero",
       "pron": "/plá-mer/",
-      "ex": "The plumber fixed the water pipe."
+      "ex": "The plumber fixed the water pipe.",
+      "exEs": "El plomero reparó la tubería de agua."
     },
     {
       "cat": "Profesiones (B1)",
       "en": "Journalist",
       "es": "Periodista",
       "pron": "/yér-na-list/",
-      "ex": "The journalist interviewed the mayor."
+      "ex": "The journalist interviewed the mayor.",
+      "exEs": "El periodista entrevistó al alcalde."
     },
     {
       "cat": "Profesiones (B1)",
       "en": "Flight attendant",
       "es": "Auxiliar de vuelo",
       "pron": "/fláit a-tén-dant/",
-      "ex": "The flight attendant welcomed the passengers."
+      "ex": "The flight attendant welcomed the passengers.",
+      "exEs": "El auxiliar de vuelo dio la bienvenida a los pasajeros."
     },
     {
       "cat": "Profesiones (B1)",
       "en": "Freelancer",
       "es": "Trabajador independiente",
       "pron": "/frí-lan-ser/",
-      "ex": "She works as a freelancer from home."
+      "ex": "She works as a freelancer from home.",
+      "exEs": "Ella trabaja como independiente desde casa."
     },
     {
       "cat": "Profesiones (B1)",
       "en": "Handyman",
       "es": "Persona que repara cosas",
       "pron": "/ján-di-man/",
-      "ex": "We called a handyman to repair the door."
+      "ex": "We called a handyman to repair the door.",
+      "exEs": "Llamamos a alguien que repara cosas para arreglar la puerta."
     },
     {
       "cat": "Profesiones (B1)",
       "en": "Librarian",
       "es": "Bibliotecario/a",
       "pron": "/lai-bré-rian/",
-      "ex": "The librarian helped me find a book."
+      "ex": "The librarian helped me find a book.",
+      "exEs": "La bibliotecaria me ayudó a encontrar un libro."
     },
     {
       "cat": "Clima y Frutas",
       "en": "Autumn / Fall",
       "es": "Otoño (UK / US)",
       "pron": "/ó-tom / fol/",
-      "ex": "In autumn, the weather is cool."
+      "ex": "In autumn, the weather is cool.",
+      "exEs": "En otoño, el clima es fresco."
     },
     {
       "cat": "Clima y Frutas",
       "en": "Pineapple",
       "es": "Piña",
       "pron": "/páin-a-pol/",
-      "ex": "Pineapple is my favorite tropical fruit."
+      "ex": "Pineapple is my favorite tropical fruit.",
+      "exEs": "La piña es mi fruta tropical favorita."
     },
     {
       "cat": "Clima y Frutas",
       "en": "Strawberry",
       "es": "Fresa",
       "pron": "/stró-be-ri/",
-      "ex": "I put strawberries in my yogurt."
+      "ex": "I put strawberries in my yogurt.",
+      "exEs": "Le pongo fresas a mi yogur."
     },
     {
       "cat": "Clima y Frutas",
       "en": "Grapefruit",
       "es": "Toronja",
       "pron": "/gréip-frut/",
-      "ex": "Grapefruit is healthy for breakfast."
+      "ex": "Grapefruit is healthy for breakfast.",
+      "exEs": "La toronja es saludable para el desayuno."
     },
     {
       "cat": "Lugares y Zoo",
       "en": "Library",
       "es": "Biblioteca",
       "pron": "/lái-bre-ri/",
-      "ex": "I study quietly at the library."
+      "ex": "I study quietly at the library.",
+      "exEs": "Estudio en silencio en la biblioteca."
     },
     {
       "cat": "Lugares y Zoo",
       "en": "Macaw",
       "es": "Guacamaya",
       "pron": "/ma-kó/",
-      "ex": "We saw a colorful macaw at the zoo."
+      "ex": "We saw a colorful macaw at the zoo.",
+      "exEs": "Vimos una guacamaya colorida en el zoológico."
     },
     {
       "cat": "Lugares y Zoo",
       "en": "Fireworks",
       "es": "Fuegos artificiales",
       "pron": "/fáier-uorks/",
-      "ex": "We watch the fireworks on Christmas."
+      "ex": "We watch the fireworks on Christmas.",
+      "exEs": "Vemos los fuegos artificiales en Navidad."
     },
     {
       "cat": "Lugares y Zoo",
       "en": "Wear new clothes",
       "es": "Estrenar ropa",
       "pron": "/uer niu kloudz/",
-      "ex": "I will wear new clothes on Christmas."
+      "ex": "I will wear new clothes on Christmas.",
+      "exEs": "Estrenaré ropa en Navidad."
     },
     {
       "cat": "Pasado (B2)",
       "en": "Go → Went",
       "es": "Ir → Fui / Fue",
       "pron": "/gou → uent/",
-      "ex": "Yesterday I went to work early."
+      "ex": "Yesterday I went to work early.",
+      "exEs": "Ayer fui a trabajar temprano."
     },
     {
       "cat": "Pasado (B2)",
       "en": "Eat → Ate",
       "es": "Comer → Comí / Comió",
       "pron": "/it → eit/",
-      "ex": "We ate pupusas last night."
+      "ex": "We ate pupusas last night.",
+      "exEs": "Comimos pupusas anoche."
     },
     {
       "cat": "Pasado (B2)",
       "en": "Buy → Bought",
       "es": "Comprar → Compré",
       "pron": "/bai → bot/",
-      "ex": "I bought a new book yesterday."
+      "ex": "I bought a new book yesterday.",
+      "exEs": "Compré un libro nuevo ayer."
     },
     {
       "cat": "Pasado (B2)",
       "en": "Think → Thought",
       "es": "Pensar → Pensé",
       "pron": "/zink → zot/",
-      "ex": "I thought the class was great."
+      "ex": "I thought the class was great.",
+      "exEs": "Pensé que la clase estuvo genial."
     },
     {
       "cat": "Pasado (B2)",
       "en": "Speak → Spoke",
       "es": "Hablar → Hablé",
       "pron": "/spik → spouk/",
-      "ex": "She spoke English very clearly."
+      "ex": "She spoke English very clearly.",
+      "exEs": "Ella habló inglés con mucha claridad."
     },
     {
       "cat": "Pasado (B2)",
       "en": "Wake up → Woke up",
       "es": "Despertar → Desperté",
       "pron": "/ueik ap → uouk ap/",
-      "ex": "I woke up at 7:00 AM today."
+      "ex": "I woke up at 7:00 AM today.",
+      "exEs": "Hoy me desperté a las 7:00 AM."
     },
     {
       "cat": "Modales (B2)",
       "en": "Should",
       "es": "Debería (consejo)",
       "pron": "/shud/",
-      "ex": "You should listen to English every day."
+      "ex": "You should listen to English every day.",
+      "exEs": "Deberías escuchar inglés todos los días."
     },
     {
       "cat": "Modales (B2)",
       "en": "Could you...?",
       "es": "¿Podrías...? (cortés)",
       "pron": "/kud iu/",
-      "ex": "Could you repeat that, please?"
+      "ex": "Could you repeat that, please?",
+      "exEs": "¿Podrías repetir eso, por favor?"
     },
     {
       "cat": "Modales (B2)",
       "en": "Have to",
       "es": "Tener que (obligación)",
       "pron": "/jav tu/",
-      "ex": "I have to finish my homework tonight."
+      "ex": "I have to finish my homework tonight.",
+      "exEs": "Tengo que terminar mi tarea esta noche."
     },
     {
       "cat": "Frecuencia (B2)",
       "en": "Often",
       "es": "A menudo / Seguido",
       "pron": "/ó-fen/",
-      "ex": "I often practice my speaking."
+      "ex": "I often practice my speaking.",
+      "exEs": "A menudo practico mi expresión oral."
     },
     {
       "cat": "Frecuencia (B2)",
       "en": "Rarely",
       "es": "Rara vez",
       "pron": "/rér-li/",
-      "ex": "He rarely eats fast food."
+      "ex": "He rarely eats fast food.",
+      "exEs": "Él rara vez come comida rápida."
     },
     {
       "cat": "Conectores (B2)",
       "en": "However",
       "es": "Sin embargo",
       "pron": "/jau-é-ver/",
-      "ex": "It was difficult; however, I did it."
+      "ex": "It was difficult; however, I did it.",
+      "exEs": "Fue difícil; sin embargo, lo logré."
     },
     {
       "cat": "Números y ABC (B1)",
       "en": "G (/yi/) vs. J (/yei/)",
       "es": "Letras G y J (¡no confundir!)",
       "pron": "/yi/ vs /yei/",
-      "ex": "G as in green, J as in July."
+      "ex": "G as in green, J as in July.",
+      "exEs": "G como en green (verde), J como en July (julio)."
     },
     {
       "cat": "Números y ABC (B1)",
       "en": "A, E, I",
       "es": "Vocales clave al deletrear",
       "pron": "/ei/, /i/, /ai/",
-      "ex": "My name is spelled with A, E, and I."
+      "ex": "My name is spelled with A, E, and I.",
+      "exEs": "Mi nombre se deletrea con A, E e I."
     },
     {
       "cat": "Números y ABC (B1)",
       "en": "Forty (40)",
       "es": "Cuarenta (se escribe SIN u)",
       "pron": "/fór-ti/",
-      "ex": "My father is forty years old."
+      "ex": "My father is forty years old.",
+      "exEs": "Mi padre tiene cuarenta años."
     },
     {
       "cat": "Números y ABC (B1)",
       "en": "Fifteen (15) vs. Fifty (50)",
       "es": "Quince vs. Cincuenta",
       "pron": "/fif-tín/ vs /fíf-ti/",
-      "ex": "The class starts in fifteen minutes."
+      "ex": "The class starts in fifteen minutes.",
+      "exEs": "La clase empieza en quince minutos."
     },
     {
       "cat": "Números y ABC (B1)",
       "en": "Twelfth (12th)",
       "es": "Duodécimo / Día 12",
       "pron": "/tuélfz/",
-      "ex": "My birthday is on May twelfth."
+      "ex": "My birthday is on May twelfth.",
+      "exEs": "Mi cumpleaños es el 12 de mayo."
     },
     {
       "cat": "CEFR B1",
       "en": "Used to",
       "es": "Solía (hábito pasado)",
       "pron": "/iust tu/",
-      "ex": "I used to play soccer every afternoon."
+      "ex": "I used to play soccer every afternoon.",
+      "exEs": "Solía jugar fútbol cada tarde."
     },
     {
       "cat": "CEFR B1",
       "en": "Boarding pass",
       "es": "Pase de abordar",
       "pron": "/bór-ding pas/",
-      "ex": "Have your boarding pass ready at the gate."
+      "ex": "Have your boarding pass ready at the gate.",
+      "exEs": "Ten listo tu pase de abordar en la puerta."
     },
     {
       "cat": "CEFR B1",
       "en": "Balanced diet",
       "es": "Dieta equilibrada",
       "pron": "/bá-lanst dái-et/",
-      "ex": "A balanced diet keeps you healthy."
+      "ex": "A balanced diet keeps you healthy.",
+      "exEs": "Una dieta equilibrada te mantiene saludable."
     },
     {
       "cat": "CEFR B2",
       "en": "Nevertheless",
       "es": "Sin embargo / No obstante",
       "pron": "/né-ver-de-les/",
-      "ex": "It was hard; nevertheless, I succeeded."
+      "ex": "It was hard; nevertheless, I succeeded.",
+      "exEs": "Fue difícil; no obstante, tuve éxito."
     },
     {
       "cat": "CEFR B2",
       "en": "Despite",
       "es": "A pesar de (+ sustantivo/-ing)",
       "pron": "/dis-páit/",
-      "ex": "Despite the rain, we went out."
+      "ex": "Despite the rain, we went out.",
+      "exEs": "A pesar de la lluvia, salimos."
     },
     {
       "cat": "CEFR B2",
       "en": "Figure out",
       "es": "Resolver / Entender",
       "pron": "/fí-guer aut/",
-      "ex": "I figured out how to solve the problem."
+      "ex": "I figured out how to solve the problem.",
+      "exEs": "Descubrí cómo resolver el problema."
     },
     {
       "cat": "CEFR B2",
       "en": "Put off",
       "es": "Posponer",
       "pron": "/put of/",
-      "ex": "Never put off your practice."
+      "ex": "Never put off your practice.",
+      "exEs": "Nunca pospongas tu práctica."
     },
     {
       "cat": "CEFR B2",
       "en": "Meet a deadline",
       "es": "Cumplir un plazo",
       "pron": "/mit a déd-lain/",
-      "ex": "We worked together to meet the deadline."
+      "ex": "We worked together to meet the deadline.",
+      "exEs": "Trabajamos juntos para cumplir el plazo."
     },
     {
       "cat": "Verbos Cotidianos",
       "en": "Understand → Understood",
       "es": "Entender → Entendí",
       "pron": "/an-der-stánd → an-der-stúd/",
-      "ex": "Now I understand how it works."
+      "ex": "Now I understand how it works.",
+      "exEs": "Ahora entiendo cómo funciona."
     },
     {
       "cat": "Verbos Cotidianos",
       "en": "Forget → Forgot",
       "es": "Olvidar → Olvidé",
       "pron": "/for-guét → for-gót/",
-      "ex": "I forgot my umbrella at home."
+      "ex": "I forgot my umbrella at home.",
+      "exEs": "Olvidé mi paraguas en casa."
     },
     {
       "cat": "Verbos Cotidianos",
       "en": "Tell → Told",
       "es": "Decir / Contar → Dije",
       "pron": "/tel → tould/",
-      "ex": "She told me a funny story."
+      "ex": "She told me a funny story.",
+      "exEs": "Ella me contó una historia graciosa."
     },
     {
       "cat": "Verbos Cotidianos",
       "en": "Send → Sent",
       "es": "Enviar → Envié",
       "pron": "/send → sent/",
-      "ex": "I sent you a message earlier."
+      "ex": "I sent you a message earlier.",
+      "exEs": "Te envié un mensaje más temprano."
     },
     {
       "cat": "Verbos Cotidianos",
       "en": "Find → Found",
       "es": "Encontrar → Encontré",
       "pron": "/faind → faund/",
-      "ex": "He found a great job."
+      "ex": "He found a great job.",
+      "exEs": "Él encontró un gran empleo."
     },
     {
       "cat": "Verbos Cotidianos",
       "en": "Pay → Paid",
       "es": "Pagar → Pagué",
       "pron": "/pei → peid/",
-      "ex": "I paid with my card."
+      "ex": "I paid with my card.",
+      "exEs": "Pagué con mi tarjeta."
     },
     {
       "cat": "Verbos Cotidianos",
       "en": "Meet → Met",
       "es": "Conocer / Reunirse → Conocí",
       "pron": "/mit → met/",
-      "ex": "We met at the English class."
+      "ex": "We met at the English class.",
+      "exEs": "Nos conocimos en la clase de inglés."
     },
     {
       "cat": "Verbos Cotidianos",
       "en": "Try → Tried",
       "es": "Intentar → Intenté",
       "pron": "/trai → traid/",
-      "ex": "I tried my best on the exam."
+      "ex": "I tried my best on the exam.",
+      "exEs": "Hice mi mejor esfuerzo en el examen."
     }
   ],
   "quizBank": [

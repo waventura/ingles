@@ -1350,7 +1350,7 @@
 
         <!-- Tarjeta volteable -->
         <div class="perspective-1000 max-w-md mx-auto">
-          <div id="flashcard-inner" onclick="flipCard()" class="relative w-full min-h-[270px] cursor-pointer transition-transform duration-500 transform-style-3d">
+          <div id="flashcard-inner" onclick="flipCard()" class="relative w-full min-h-[300px] cursor-pointer transition-transform duration-500 transform-style-3d">
             <!-- Frente -->
             <div class="absolute inset-0 backface-hidden bg-white rounded-3xl border-2 border-indigo-100 shadow-md p-6 flex flex-col items-center justify-center text-center space-y-3">
               <span id="fc-cat" class="px-3 py-0.5 rounded-full bg-indigo-50 text-indigo-700 text-[11px] font-bold">Categoría</span>
@@ -1362,10 +1362,13 @@
               <p class="text-[11px] text-slate-400">Toca para voltear • Desliza ← → para cambiar</p>
             </div>
             <!-- Reverso -->
-            <div class="absolute inset-0 backface-hidden rotate-y-180 bg-gradient-to-br from-indigo-600 to-purple-700 text-white rounded-3xl shadow-md p-6 flex flex-col items-center justify-center text-center space-y-3">
+            <div class="absolute inset-0 backface-hidden rotate-y-180 bg-gradient-to-br from-indigo-600 to-purple-700 text-white rounded-3xl shadow-md p-5 flex flex-col items-center justify-center text-center space-y-2.5">
               <span class="text-[11px] uppercase tracking-wider text-indigo-200 font-bold">Significado en Español</span>
-              <div id="fc-es" class="text-2xl font-black">Traducción</div>
-              <div id="fc-ex" class="text-xs text-indigo-100 italic bg-white/15 px-3 py-2 rounded-xl">"Example sentence"</div>
+              <div id="fc-es" class="text-xl sm:text-2xl font-black leading-snug">Traducción</div>
+              <div class="bg-white/15 px-3 py-2 rounded-xl space-y-1 w-full">
+                <div id="fc-ex" class="text-xs text-white italic font-semibold">"Example sentence"</div>
+                <div id="fc-ex-es" class="text-[11px] text-indigo-100">🇪🇸 Traducción del ejemplo</div>
+              </div>
               <button onclick="event.stopPropagation(); speakCurrentCardExample();" class="min-h-[40px] px-4 py-1.5 rounded-xl bg-white text-indigo-700 text-xs font-extrabold active:scale-95">
                 🔊 Escuchar ejemplo
               </button>
@@ -1455,10 +1458,12 @@
             <!-- Feedback -->
             <div id="sb-feedback" class="hidden rounded-xl p-3 text-xs space-y-2"></div>
 
-            <div class="flex items-center justify-between gap-2 pt-1">
-              <button onclick="prevSentenceBuilder()" class="min-h-[42px] px-3.5 py-2 rounded-xl bg-white border border-slate-200 text-xs font-bold text-slate-700">← Anterior</button>
-              <button onclick="checkSentenceBuilder()" class="flex-1 min-h-[42px] px-4 py-2 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-black active:scale-95 transition">✓ Comprobar</button>
-              <button onclick="nextSentenceBuilder()" class="min-h-[42px] px-3.5 py-2 rounded-xl bg-indigo-600 text-white text-xs font-extrabold">Siguiente →</button>
+            <div class="space-y-2 pt-1">
+              <button onclick="checkSentenceBuilder()" class="w-full min-h-[46px] px-4 py-2.5 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-black shadow-sm active:scale-[0.99] transition">✓ Comprobar</button>
+              <div class="grid grid-cols-2 gap-2">
+                <button onclick="prevSentenceBuilder()" class="min-h-[42px] px-3 py-2 rounded-xl bg-white border border-slate-200 text-xs font-bold text-slate-700 active:scale-95 transition">← Anterior</button>
+                <button onclick="nextSentenceBuilder()" class="min-h-[42px] px-3 py-2 rounded-xl bg-indigo-600 text-white text-xs font-extrabold active:scale-95 transition">Siguiente →</button>
+              </div>
             </div>
           </div>
         </div>
