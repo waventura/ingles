@@ -976,6 +976,13 @@ function renderVocabContent() {
     exEsEl.textContent = card.exEs ? `🇪🇸 ${card.exEs}` : '';
     exEsEl.classList.toggle('hidden', !card.exEs);
   }
+  const usesBox = document.getElementById('fc-uses-box');
+  const usesList = document.getElementById('fc-uses-list');
+  if (usesBox && usesList) {
+    const hasUses = Array.isArray(card.uses) && card.uses.length > 0;
+    usesBox.classList.toggle('hidden', !hasUses);
+    usesList.innerHTML = hasUses ? card.uses.map(u => `<li>${escapeHtml(u)}</li>`).join('') : '';
+  }
   document.getElementById('fc-counter').textContent = `${currentCardIndex + 1} / ${cards.length}`;
 }
 

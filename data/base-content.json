@@ -1633,7 +1633,11 @@
       "es": "Despertarse",
       "pron": "/ueik ap/",
       "ex": "I wake up early every day.",
-      "exEs": "Me despierto temprano todos los días."
+      "exEs": "Me despierto temprano todos los días.",
+      "uses": [
+        "Despertarse uno mismo: I wake up at 6:00 AM.",
+        "Despertar a alguien: Wake up your brother, it is late."
+      ]
     },
     {
       "cat": "Rutina (B2)",
@@ -1641,7 +1645,12 @@
       "es": "Ducharse / Bañarse",
       "pron": "/teik a sháuer/",
       "ex": "First, I take a shower.",
-      "exEs": "Primero, me ducho."
+      "exEs": "Primero, me ducho.",
+      "uses": [
+        "Transporte: take the bus / take a taxi.",
+        "Tiempo que tarda algo: It takes 20 minutes.",
+        "Fotos y medicina: take a photo / take medicine."
+      ]
     },
     {
       "cat": "Rutina (B2)",
@@ -1649,7 +1658,12 @@
       "es": "Vestirse",
       "pron": "/get drest/",
       "ex": "I get dressed quickly.",
-      "exEs": "Me visto rápido."
+      "exEs": "Me visto rápido.",
+      "uses": [
+        "Cambio de estado (ponerse): get tired / get ready / get angry.",
+        "Conseguir o recibir: get a job / get a message.",
+        "Llegar a un lugar: get home / get to work."
+      ]
     },
     {
       "cat": "Rutina (B2)",
@@ -1657,7 +1671,11 @@
       "es": "Cepillarme los dientes",
       "pron": "/brash mai tiz/",
       "ex": "I brush my teeth after breakfast.",
-      "exEs": "Me cepillo los dientes después del desayuno."
+      "exEs": "Me cepillo los dientes después del desayuno.",
+      "uses": [
+        "Cepillar el cabello: brush my hair.",
+        "Repasar un tema (phrasal): brush up on my English."
+      ]
     },
     {
       "cat": "Preposiciones",
@@ -1713,7 +1731,11 @@
       "es": "Ponerse al día con",
       "pron": "/kach ap on/",
       "ex": "I catch up on new posts.",
-      "exEs": "Me pongo al día con las publicaciones nuevas."
+      "exEs": "Me pongo al día con las publicaciones nuevas.",
+      "uses": [
+        "Ponerse al día con tareas/noticias: catch up on work.",
+        "Ponerse al día con un amigo: Let's catch up this weekend!"
+      ]
     },
     {
       "cat": "Canción (B2)",
@@ -1729,7 +1751,12 @@
       "es": "Alcanzar / Llegar",
       "pron": "/rich/",
       "ex": "If you work hard, you can reach all your goals.",
-      "exEs": "Si trabajas duro, puedes alcanzar todas tus metas."
+      "exEs": "Si trabajas duro, puedes alcanzar todas tus metas.",
+      "uses": [
+        "Alcanzar una meta: reach your goals.",
+        "Llegar a un lugar: reach the airport on time.",
+        "Contactar a alguien: You can reach me by phone."
+      ]
     },
     {
       "cat": "Canción (B2)",
@@ -1745,7 +1772,11 @@
       "es": "Creer",
       "pron": "/bi-lív/",
       "ex": "She believes in herself.",
-      "exEs": "Ella cree en sí misma."
+      "exEs": "Ella cree en sí misma.",
+      "uses": [
+        "Creer en alguien/algo: believe in yourself.",
+        "Opinar / suponer: I believe that it will rain today."
+      ]
     },
     {
       "cat": "Canción (B2)",
@@ -1897,7 +1928,11 @@
       "es": "Estrenar ropa",
       "pron": "/uer niu kloudz/",
       "ex": "I will wear new clothes on Christmas.",
-      "exEs": "Estrenaré ropa en Navidad."
+      "exEs": "Estrenaré ropa en Navidad.",
+      "uses": [
+        "Usar ropa o accesorios: wear glasses / wear a uniform.",
+        "Usar perfume o maquillaje: wear perfume."
+      ]
     },
     {
       "cat": "Pasado (B2)",
@@ -1905,7 +1940,12 @@
       "es": "Ir → Fui / Fue",
       "pron": "/gou → uent/",
       "ex": "Yesterday I went to work early.",
-      "exEs": "Ayer fui a trabajar temprano."
+      "exEs": "Ayer fui a trabajar temprano.",
+      "uses": [
+        "Ir a un lugar: go to work / go home (sin to).",
+        "Actividades con -ing: go shopping / go swimming.",
+        "Futuro planeado: I am going to study tonight."
+      ]
     },
     {
       "cat": "Pasado (B2)",
@@ -1913,7 +1953,11 @@
       "es": "Comer → Comí / Comió",
       "pron": "/it → eit/",
       "ex": "We ate pupusas last night.",
-      "exEs": "Comimos pupusas anoche."
+      "exEs": "Comimos pupusas anoche.",
+      "uses": [
+        "Comidas diarias: eat breakfast / eat healthy.",
+        "Comer fuera (phrasal): eat out at a restaurant."
+      ]
     },
     {
       "cat": "Pasado (B2)",
@@ -1921,7 +1965,11 @@
       "es": "Comprar → Compré",
       "pron": "/bai → bot/",
       "ex": "I bought a new book yesterday.",
-      "exEs": "Compré un libro nuevo ayer."
+      "exEs": "Compré un libro nuevo ayer.",
+      "uses": [
+        "Comprar objetos: buy groceries / buy a ticket.",
+        "Creer una excusa (informal): I don't buy that story."
+      ]
     },
     {
       "cat": "Pasado (B2)",
@@ -1929,7 +1977,11 @@
       "es": "Pensar → Pensé",
       "pron": "/zink → zot/",
       "ex": "I thought the class was great.",
-      "exEs": "Pensé que la clase estuvo genial."
+      "exEs": "Pensé que la clase estuvo genial.",
+      "uses": [
+        "Dar opinión: I think English is useful.",
+        "Reflexionar sobre algo: think about my future."
+      ]
     },
     {
       "cat": "Pasado (B2)",
@@ -1937,7 +1989,11 @@
       "es": "Hablar → Hablé",
       "pron": "/spik → spouk/",
       "ex": "She spoke English very clearly.",
-      "exEs": "Ella habló inglés con mucha claridad."
+      "exEs": "Ella habló inglés con mucha claridad.",
+      "uses": [
+        "Idiomas: speak English / speak Spanish.",
+        "Hablar con alguien (formal): speak to the manager."
+      ]
     },
     {
       "cat": "Pasado (B2)",
@@ -1945,7 +2001,11 @@
       "es": "Despertar → Desperté",
       "pron": "/ueik ap → uouk ap/",
       "ex": "I woke up at 7:00 AM today.",
-      "exEs": "Hoy me desperté a las 7:00 AM."
+      "exEs": "Hoy me desperté a las 7:00 AM.",
+      "uses": [
+        "Despertarse (pasado): I woke up early yesterday.",
+        "Despertar a alguien: The alarm woke me up."
+      ]
     },
     {
       "cat": "Modales (B2)",
@@ -1969,7 +2029,12 @@
       "es": "Tener que (obligación)",
       "pron": "/jav tu/",
       "ex": "I have to finish my homework tonight.",
-      "exEs": "Tengo que terminar mi tarea esta noche."
+      "exEs": "Tengo que terminar mi tarea esta noche.",
+      "uses": [
+        "Obligación: I have to study for the test.",
+        "Posesión (have): I have two brothers.",
+        "Comidas/experiencias (have): have lunch / have fun."
+      ]
     },
     {
       "cat": "Frecuencia (B2)",
@@ -2041,7 +2106,11 @@
       "es": "Solía (hábito pasado)",
       "pron": "/iust tu/",
       "ex": "I used to play soccer every afternoon.",
-      "exEs": "Solía jugar fútbol cada tarde."
+      "exEs": "Solía jugar fútbol cada tarde.",
+      "uses": [
+        "Hábito pasado que ya no haces: I used to play soccer.",
+        "Estar acostumbrado (be used to + -ing): I am used to waking up early."
+      ]
     },
     {
       "cat": "CEFR B1",
@@ -2081,7 +2150,11 @@
       "es": "Resolver / Entender",
       "pron": "/fí-guer aut/",
       "ex": "I figured out how to solve the problem.",
-      "exEs": "Descubrí cómo resolver el problema."
+      "exEs": "Descubrí cómo resolver el problema.",
+      "uses": [
+        "Resolver un problema: figure out the answer.",
+        "Entender a alguien/algo: I can't figure him out."
+      ]
     },
     {
       "cat": "CEFR B2",
@@ -2089,7 +2162,11 @@
       "es": "Posponer",
       "pron": "/put of/",
       "ex": "Never put off your practice.",
-      "exEs": "Nunca pospongas tu práctica."
+      "exEs": "Nunca pospongas tu práctica.",
+      "uses": [
+        "Posponer una tarea o cita: put off the meeting.",
+        "Usos de Put: put on (ponerse ropa) / put away (guardar)."
+      ]
     },
     {
       "cat": "CEFR B2",
@@ -2097,7 +2174,11 @@
       "es": "Cumplir un plazo",
       "pron": "/mit a déd-lain/",
       "ex": "We worked together to meet the deadline.",
-      "exEs": "Trabajamos juntos para cumplir el plazo."
+      "exEs": "Trabajamos juntos para cumplir el plazo.",
+      "uses": [
+        "Cumplir un plazo o meta: meet a deadline / meet a goal.",
+        "Conocer o reunirse: meet a friend / Nice to meet you."
+      ]
     },
     {
       "cat": "Verbos Cotidianos",
@@ -2105,7 +2186,11 @@
       "es": "Entender → Entendí",
       "pron": "/an-der-stánd → an-der-stúd/",
       "ex": "Now I understand how it works.",
-      "exEs": "Ahora entiendo cómo funciona."
+      "exEs": "Ahora entiendo cómo funciona.",
+      "uses": [
+        "Comprender un idioma o regla: I understand English better.",
+        "Empatizar con alguien: I understand how you feel."
+      ]
     },
     {
       "cat": "Verbos Cotidianos",
@@ -2113,7 +2198,11 @@
       "es": "Olvidar → Olvidé",
       "pron": "/for-guét → for-gót/",
       "ex": "I forgot my umbrella at home.",
-      "exEs": "Olvidé mi paraguas en casa."
+      "exEs": "Olvidé mi paraguas en casa.",
+      "uses": [
+        "Olvidar un objeto o dato: I forgot my keys.",
+        "Olvidar hacer algo: Don't forget to practice."
+      ]
     },
     {
       "cat": "Verbos Cotidianos",
@@ -2121,7 +2210,11 @@
       "es": "Decir / Contar → Dije",
       "pron": "/tel → tould/",
       "ex": "She told me a funny story.",
-      "exEs": "Ella me contó una historia graciosa."
+      "exEs": "Ella me contó una historia graciosa.",
+      "uses": [
+        "Contar algo a alguien: tell me a story.",
+        "Expresiones fijas: tell the truth / tell the time / tell the difference."
+      ]
     },
     {
       "cat": "Verbos Cotidianos",
@@ -2129,7 +2222,11 @@
       "es": "Enviar → Envié",
       "pron": "/send → sent/",
       "ex": "I sent you a message earlier.",
-      "exEs": "Te envié un mensaje más temprano."
+      "exEs": "Te envié un mensaje más temprano.",
+      "uses": [
+        "Enviar mensajes o correos: send an email / send a voice note.",
+        "Mandar a alguien: The teacher sent us homework."
+      ]
     },
     {
       "cat": "Verbos Cotidianos",
@@ -2137,7 +2234,12 @@
       "es": "Encontrar → Encontré",
       "pron": "/faind → faund/",
       "ex": "He found a great job.",
-      "exEs": "Él encontró un gran empleo."
+      "exEs": "Él encontró un gran empleo.",
+      "uses": [
+        "Encontrar algo perdido: I found my phone.",
+        "Opinar / parecer: I find English very interesting.",
+        "Descubrir (phrasal): find out the truth."
+      ]
     },
     {
       "cat": "Verbos Cotidianos",
@@ -2145,7 +2247,12 @@
       "es": "Pagar → Pagué",
       "pron": "/pei → peid/",
       "ex": "I paid with my card.",
-      "exEs": "Pagué con mi tarjeta."
+      "exEs": "Pagué con mi tarjeta.",
+      "uses": [
+        "Pagar dinero o cuentas: pay a bill / pay by card.",
+        "Prestar atención: pay attention in class.",
+        "Visitar (expresión): pay a visit to my family."
+      ]
     },
     {
       "cat": "Verbos Cotidianos",
@@ -2153,7 +2260,12 @@
       "es": "Conocer / Reunirse → Conocí",
       "pron": "/mit → met/",
       "ex": "We met at the English class.",
-      "exEs": "Nos conocimos en la clase de inglés."
+      "exEs": "Nos conocimos en la clase de inglés.",
+      "uses": [
+        "Conocer por primera vez: Nice to meet you!",
+        "Reunirse con alguien: Let's meet at the cafe.",
+        "Cumplir requisitos/plazos: meet a deadline."
+      ]
     },
     {
       "cat": "Verbos Cotidianos",
@@ -2161,7 +2273,51 @@
       "es": "Intentar → Intenté",
       "pron": "/trai → traid/",
       "ex": "I tried my best on the exam.",
-      "exEs": "Hice mi mejor esfuerzo en el examen."
+      "exEs": "Hice mi mejor esfuerzo en el examen.",
+      "uses": [
+        "Intentar hacer algo (try + to): try to speak fluently.",
+        "Probar comida o algo nuevo: try pupusas.",
+        "Probarse ropa (phrasal): try on a jacket."
+      ]
+    },
+    {
+      "cat": "Verbos Cotidianos",
+      "en": "Get → Got",
+      "es": "Conseguir / Recibir / Llegar / Ponerse",
+      "pron": "/guet → got/",
+      "ex": "I got a new job and got home early.",
+      "exEs": "Conseguí un nuevo empleo y llegué temprano a casa.",
+      "uses": [
+        "Conseguir / recibir: get a job / get an email.",
+        "Llegar a un lugar: get home / get to work.",
+        "Cambiar de estado: get tired / get ready / get better."
+      ]
+    },
+    {
+      "cat": "Verbos Cotidianos",
+      "en": "Make → Made",
+      "es": "Hacer / Crear / Tomar (decisiones)",
+      "pron": "/meik → meid/",
+      "ex": "My mom made breakfast, and I made a decision.",
+      "exEs": "Mi mamá hizo el desayuno y yo tomé una decisión.",
+      "uses": [
+        "Crear o preparar comida: make coffee / make dinner.",
+        "Decisiones y errores: make a decision / make a mistake.",
+        "Dinero o planes: make money / make plans."
+      ]
+    },
+    {
+      "cat": "Verbos Cotidianos",
+      "en": "Take → Took",
+      "es": "Tomar / Llevar / Tardar",
+      "pron": "/teik → tuk/",
+      "ex": "I took the bus, and it took 15 minutes.",
+      "exEs": "Tomé el bus y tardó 15 minutos.",
+      "uses": [
+        "Transporte y fotos: take the bus / take a photo.",
+        "Duración de tiempo: It takes 10 minutes.",
+        "Acciones diarias: take a shower / take a break / take notes."
+      ]
     }
   ],
   "quizBank": [
