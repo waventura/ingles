@@ -2174,7 +2174,8 @@
         "Slash"
       ],
       "ans": 1,
-      "exp": "\"_\" se llama underscore; \"-\" es hyphen/dash y \"/\" es slash."
+      "exp": "\"_\" se llama underscore; \"-\" es hyphen/dash y \"/\" es slash.",
+      "es": "Símbolo guion bajo (_) usado en correos electrónicos."
     },
     {
       "level": "B1",
@@ -2185,7 +2186,8 @@
         "I has 24 years."
       ],
       "ans": 1,
-      "exp": "En inglés la edad siempre se expresa con el verbo To Be (am / is / are)."
+      "exp": "En inglés la edad siempre se expresa con el verbo To Be (am / is / are).",
+      "es": "Decir: \"Tengo 24 años.\""
     },
     {
       "level": "B1",
@@ -2196,7 +2198,8 @@
         "an / an"
       ],
       "ans": 1,
-      "exp": "\"Honest\" inicia con sonido vocal (h muda → an); \"university\" inicia con sonido consonante \"yu\" (→ a)."
+      "exp": "\"Honest\" inicia con sonido vocal (h muda → an); \"university\" inicia con sonido consonante \"yu\" (→ a).",
+      "es": "\"Ella es una persona honesta y estudia en una universidad.\""
     },
     {
       "level": "B1",
@@ -2207,7 +2210,8 @@
         "The Grand Canyon"
       ],
       "ans": 1,
-      "exp": "Coatepeque Lake se usa sin \"The\", a diferencia de The Eiffel Tower o The Grand Canyon."
+      "exp": "Coatepeque Lake se usa sin \"The\", a diferencia de The Eiffel Tower o The Grand Canyon.",
+      "es": "Monumentos/lugares: Torre Eiffel, Lago de Coatepeque, Gran Cañón."
     },
     {
       "level": "B1",
@@ -2218,7 +2222,8 @@
         "21nd (twenty-second)"
       ],
       "ans": 1,
-      "exp": "Los números terminados en 1 (excepto 11) terminan en -st: 21st (twenty-first)."
+      "exp": "Los números terminados en 1 (excepto 11) terminan en -st: 21st (twenty-first).",
+      "es": "Día 21 en formato ordinal para fechas."
     },
     {
       "level": "B1",
@@ -2229,7 +2234,8 @@
         "going"
       ],
       "ans": 0,
-      "exp": "La estructura correcta es Sujeto + am/is/are + going to + verbo base."
+      "exp": "La estructura correcta es Sujeto + am/is/are + going to + verbo base.",
+      "es": "\"El próximo año, voy a mejorar mi inglés.\""
     },
     {
       "level": "B1",
@@ -2240,7 +2246,8 @@
         "not will go"
       ],
       "ans": 1,
-      "exp": "Después de will / won't el verbo siempre va en forma base sin -s."
+      "exp": "Después de will / won't el verbo siempre va en forma base sin -s.",
+      "es": "\"Ella no irá a la fiesta mañana.\""
     },
     {
       "level": "B1",
@@ -2251,7 +2258,8 @@
         "hers"
       ],
       "ans": 1,
-      "exp": "Después de un verbo (call) se usa el pronombre objeto: her."
+      "exp": "Después de un verbo (call) se usa el pronombre objeto: her.",
+      "es": "\"Mi hermana está ocupada. Por favor llámala más tarde.\""
     },
     {
       "level": "B1",
@@ -2262,7 +2270,8 @@
         "ourselves"
       ],
       "ans": 1,
-      "exp": "Antes de un sustantivo (English class) se usa el adjetivo posesivo: our."
+      "exp": "Antes de un sustantivo (English class) se usa el adjetivo posesivo: our.",
+      "es": "\"Amamos nuestra clase de inglés.\""
     },
     {
       "level": "B1",
@@ -2273,7 +2282,8 @@
         "in / on"
       ],
       "ans": 1,
-      "exp": "AT se usa para horas exactas (at 8:00 PM) y ON para días de la semana (on Mondays)."
+      "exp": "AT se usa para horas exactas (at 8:00 PM) y ON para días de la semana (on Mondays).",
+      "es": "\"Mi clase empieza a las 8:00 PM los lunes.\""
     },
     {
       "level": "B1",
@@ -2284,7 +2294,8 @@
         "on"
       ],
       "ans": 2,
-      "exp": "Para fechas completas (mes + día) siempre usamos ON."
+      "exp": "Para fechas completas (mes + día) siempre usamos ON.",
+      "es": "\"Mi cumpleaños es el 15 de octubre.\""
     },
     {
       "level": "B1",
@@ -2295,7 +2306,8 @@
         "I go at home at 6 PM."
       ],
       "ans": 1,
-      "exp": "\"Go home\" es una expresión fija que nunca lleva \"to\"."
+      "exp": "\"Go home\" es una expresión fija que nunca lleva \"to\".",
+      "es": "Decir: \"Voy a casa a las 6 PM.\""
     },
     {
       "level": "B2",
@@ -2306,7 +2318,8 @@
         "watchs"
       ],
       "ans": 1,
-      "exp": "Los verbos terminados en -ch agregan -es en 3.ª persona: watches."
+      "exp": "Los verbos terminados en -ch agregan -es en 3.ª persona: watches.",
+      "es": "\"Mi hermano ve televisión después del trabajo.\""
     },
     {
       "level": "B2",
@@ -2317,7 +2330,8 @@
         "Is"
       ],
       "ans": 1,
-      "exp": "Con he/she/it en Presente Simple usamos el auxiliar Does (y el verbo queda limpio: work)."
+      "exp": "Con he/she/it en Presente Simple usamos el auxiliar Does (y el verbo queda limpio: work).",
+      "es": "\"¿Trabaja tu madre los sábados?\""
     },
     {
       "level": "B2",
@@ -2328,7 +2342,8 @@
         "study"
       ],
       "ans": 1,
-      "exp": "Consonante + y cambia a -ies: study → studies."
+      "exp": "Consonante + y cambia a -ies: study → studies.",
+      "es": "\"Él estudia inglés todas las noches.\""
     },
     {
       "level": "B2",
@@ -2339,7 +2354,8 @@
         "myself"
       ],
       "ans": 2,
-      "exp": "\"By myself\" significa \"yo solo / por mi cuenta\"."
+      "exp": "\"By myself\" significa \"yo solo / por mi cuenta\".",
+      "es": "\"Arreglé la computadora yo solo / por mi cuenta.\""
     },
     {
       "level": "B2",
@@ -2350,7 +2366,8 @@
         "drink / drinking"
       ],
       "ans": 0,
-      "exp": "\"Every morning\" = rutina (Presente Simple); \"right now\" = en este momento (Presente Continuo)."
+      "exp": "\"Every morning\" = rutina (Presente Simple); \"right now\" = en este momento (Presente Continuo).",
+      "es": "\"Cada mañana Sofía toma café, pero ahora mismo está tomando té.\""
     },
     {
       "level": "B2",
@@ -2361,7 +2378,8 @@
         "Finally"
       ],
       "ans": 2,
-      "exp": "Finally se usa para cerrar la secuencia de pasos."
+      "exp": "Finally se usa para cerrar la secuencia de pasos.",
+      "es": "Conector de cierre: Primero → Luego → Finalmente."
     },
     {
       "level": "B2",
@@ -2372,7 +2390,8 @@
         "The dog is behind to the sofa."
       ],
       "ans": 1,
-      "exp": "Behind NUNCA lleva \"of\" ni \"to\"."
+      "exp": "Behind NUNCA lleva \"of\" ni \"to\".",
+      "es": "Decir: \"El perro está detrás del sofá.\""
     },
     {
       "level": "B2",
@@ -2383,7 +2402,8 @@
         "The bank is above the supermarket."
       ],
       "ans": 0,
-      "exp": "Opposite indica frente a frente con una calle, mesa o pasillo en medio."
+      "exp": "Opposite indica frente a frente con una calle, mesa o pasillo en medio.",
+      "es": "Preposición para decir \"enfrente (cruzando la calle)\"."
     },
     {
       "level": "B2",
@@ -2394,7 +2414,8 @@
         "The lamp is below the table."
       ],
       "ans": 1,
-      "exp": "Above se usa cuando algo está más alto sin contacto físico."
+      "exp": "Above se usa cuando algo está más alto sin contacto físico.",
+      "es": "Preposición para decir \"por encima (sin tocar)\"."
     },
     {
       "level": "B2",
@@ -2405,7 +2426,8 @@
         "Algo muy caro"
       ],
       "ans": 1,
-      "exp": "Se usa con humor para decir que algo es imposible o jamás ocurrirá."
+      "exp": "Se usa con humor para decir que algo es imposible o jamás ocurrirá.",
+      "es": "Expresión literal: \"Cuando los cerdos vuelen\"."
     },
     {
       "level": "B2",
@@ -2416,7 +2438,8 @@
         "is preparing / clean"
       ],
       "ans": 1,
-      "exp": "Para rutinas en 3.ª persona singular (she) se agrega -s al verbo en Presente Simple."
+      "exp": "Para rutinas en 3.ª persona singular (she) se agrega -s al verbo en Presente Simple.",
+      "es": "\"Cada mañana, mi madre prepara el desayuno y limpia la casa.\""
     },
     {
       "level": "B2",
@@ -2427,7 +2450,8 @@
         "rest"
       ],
       "ans": 1,
-      "exp": "\"Right now\" indica acción en progreso: Presente Continuo (is resting)."
+      "exp": "\"Right now\" indica acción en progreso: Presente Continuo (is resting).",
+      "es": "\"Creo que mi madre está descansando en la sala ahora mismo.\""
     },
     {
       "level": "B2",
@@ -2438,7 +2462,8 @@
         "Son exactamente iguales y siempre contables."
       ],
       "ans": 1,
-      "exp": "WORK = actividad/esfuerzo (incontable). JOB = puesto o empleo específico (contable)."
+      "exp": "WORK = actividad/esfuerzo (incontable). JOB = puesto o empleo específico (contable).",
+      "es": "Trabajo como actividad general vs. empleo/puesto específico."
     },
     {
       "level": "B2",
@@ -2449,7 +2474,8 @@
         "Justo ANTES de iniciar su presentación o entrevista."
       ],
       "ans": 2,
-      "exp": "\"Break a leg!\" desea buena suerte justo antes de empezar."
+      "exp": "\"Break a leg!\" desea buena suerte justo antes de empezar.",
+      "es": "Expresión literal: \"¡Rómpete una pierna!\" (¡Mucha suerte!)."
     },
     {
       "level": "B2",
@@ -2460,7 +2486,8 @@
         "Alegría extrema"
       ],
       "ans": 1,
-      "exp": "Heartache significa pena o angustia profunda del corazón."
+      "exp": "Heartache significa pena o angustia profunda del corazón.",
+      "es": "Palabra de la canción \"I Want It That Way\"."
     },
     {
       "level": "B2",
@@ -2471,7 +2498,8 @@
         "Solo \"will not\""
       ],
       "ans": 1,
-      "exp": "\"Ain't\" reemplaza am/is/are/has/have + not en contextos informales."
+      "exp": "\"Ain't\" reemplaza am/is/are/has/have + not en contextos informales.",
+      "es": "Contracción informal muy común en canciones y películas."
     },
     {
       "level": "B1",
@@ -2482,7 +2510,8 @@
         "He wills work tomorrow."
       ],
       "ans": 1,
-      "exp": "Después de will el verbo principal siempre va en forma base (sin -s)."
+      "exp": "Después de will el verbo principal siempre va en forma base (sin -s).",
+      "es": "Decir correctamente: \"Él trabajará mañana.\""
     },
     {
       "level": "B1",
@@ -2493,7 +2522,8 @@
         "She isn't will go to the party."
       ],
       "ans": 1,
-      "exp": "La negación de will es won't (will not), nunca don't will."
+      "exp": "La negación de will es won't (will not), nunca don't will.",
+      "es": "Decir en negativa: \"Ella no irá a la fiesta.\""
     },
     {
       "level": "B1",
@@ -2504,7 +2534,8 @@
         "their"
       ],
       "ans": 1,
-      "exp": "Para un animal u objeto en singular (It) usamos el posesivo its."
+      "exp": "Para un animal u objeto en singular (It) usamos el posesivo its.",
+      "es": "\"El perro está comiendo su comida.\""
     },
     {
       "level": "B1",
@@ -2515,7 +2546,8 @@
         "am not"
       ],
       "ans": 1,
-      "exp": "My parents = They, por lo tanto usamos aren't going to."
+      "exp": "My parents = They, por lo tanto usamos aren't going to.",
+      "es": "\"Mis padres no van a visitarme mañana.\""
     },
     {
       "level": "B1",
@@ -2526,7 +2558,8 @@
         "his"
       ],
       "ans": 1,
-      "exp": "Después de una preposición (to) usamos el pronombre objeto: him."
+      "exp": "Después de una preposición (to) usamos el pronombre objeto: him.",
+      "es": "\"El profesor está hablando con él.\""
     },
     {
       "level": "B1",
@@ -2537,7 +2570,8 @@
         "Abogado"
       ],
       "ans": 1,
-      "exp": "Plumber = Plomero; Firefighter = Bombero; Lawyer = Abogado."
+      "exp": "Plumber = Plomero; Firefighter = Bombero; Lawyer = Abogado.",
+      "es": "Profesión relacionada con tuberías y agua."
     },
     {
       "level": "B1",
@@ -2548,7 +2582,8 @@
         "Sunny / Windy"
       ],
       "ans": 1,
-      "exp": "Autumn se usa más en inglés británico (UK) y Fall en inglés americano (US)."
+      "exp": "Autumn se usa más en inglés británico (UK) y Fall en inglés americano (US).",
+      "es": "Estación del año cuando caen las hojas."
     },
     {
       "level": "B1",
@@ -2559,7 +2594,8 @@
         "the"
       ],
       "ans": 1,
-      "exp": "Umbrella comienza con sonido vocal (/am-bré-la/), por eso lleva an."
+      "exp": "Umbrella comienza con sonido vocal (/am-bré-la/), por eso lleva an.",
+      "es": "\"Tengo un paraguas en mi bolso.\""
     },
     {
       "level": "B2",
@@ -2570,7 +2606,8 @@
         "Always she is happy."
       ],
       "ans": 1,
-      "exp": "El adverbio de frecuencia va DESPUÉS del verbo To Be (is always), pero ANTES de otros verbos (always wakes up)."
+      "exp": "El adverbio de frecuencia va DESPUÉS del verbo To Be (is always), pero ANTES de otros verbos (always wakes up).",
+      "es": "Decir: \"Ella siempre está feliz.\""
     },
     {
       "level": "B2",
@@ -2581,7 +2618,8 @@
         "not went"
       ],
       "ans": 1,
-      "exp": "Con el auxiliar didn't el verbo principal vuelve a su forma base: didn't go."
+      "exp": "Con el auxiliar didn't el verbo principal vuelve a su forma base: didn't go.",
+      "es": "\"Ayer no fui a la fiesta.\""
     },
     {
       "level": "B2",
@@ -2592,7 +2630,8 @@
         "Were"
       ],
       "ans": 0,
-      "exp": "Para preguntas en Pasado Simple con verbos de acción (study) usamos el auxiliar Did."
+      "exp": "Para preguntas en Pasado Simple con verbos de acción (study) usamos el auxiliar Did.",
+      "es": "\"¿Estudiaste inglés anoche?\""
     },
     {
       "level": "B2",
@@ -2603,7 +2642,8 @@
         "Brought"
       ],
       "ans": 1,
-      "exp": "Buy → Bought (comprar → compré). Brought es el pasado de Bring (traer)."
+      "exp": "Buy → Bought (comprar → compré). Brought es el pasado de Bring (traer).",
+      "es": "Verbo irregular: comprar → compré."
     },
     {
       "level": "B2",
@@ -2614,7 +2654,8 @@
         "shoulds"
       ],
       "ans": 1,
-      "exp": "Después de modales (can, could, should, must) el verbo va limpio sin \"to\" ni \"-s\"."
+      "exp": "Después de modales (can, could, should, must) el verbo va limpio sin \"to\" ni \"-s\".",
+      "es": "\"Deberías practicar 15 minutos todos los días.\""
     },
     {
       "level": "B2",
@@ -2625,7 +2666,8 @@
         "better"
       ],
       "ans": 2,
-      "exp": "Good es irregular: good → better (comparativo) → the best (superlativo)."
+      "exp": "Good es irregular: good → better (comparativo) → the best (superlativo).",
+      "es": "\"Mi inglés es mejor que el mes pasado.\""
     },
     {
       "level": "B2",
@@ -2636,7 +2678,8 @@
         "most expensive"
       ],
       "ans": 1,
-      "exp": "Con adjetivos largos (expensive) usamos \"more + adjetivo + than\"."
+      "exp": "Con adjetivos largos (expensive) usamos \"more + adjetivo + than\".",
+      "es": "\"Este celular es más caro que el mío anterior.\""
     },
     {
       "level": "B2",
@@ -2647,7 +2690,8 @@
         "Where"
       ],
       "ans": 1,
-      "exp": "How often pregunta con qué frecuencia realizas una actividad."
+      "exp": "How often pregunta con qué frecuencia realizas una actividad.",
+      "es": "\"¿Con qué frecuencia haces ejercicio?\" — \"Tres veces a la semana.\""
     },
     {
       "level": "B1",
@@ -2658,7 +2702,8 @@
         "Ambas suenan igual"
       ],
       "ans": 1,
-      "exp": "G suena /yi/ y J suena /yei/. ¡Es uno de los pares que más se confunden al deletrear!"
+      "exp": "G suena /yi/ y J suena /yei/. ¡Es uno de los pares que más se confunden al deletrear!",
+      "es": "Pares de letras del abecedario que suelen confundirse."
     },
     {
       "level": "B1",
@@ -2669,7 +2714,8 @@
         "/ei/"
       ],
       "ans": 1,
-      "exp": "En inglés: A = /ei/, E = /i/, I = /ai/."
+      "exp": "En inglés: A = /ei/, E = /i/, I = /ai/.",
+      "es": "Vocales clave al deletrear: A, E, I."
     },
     {
       "level": "B1",
@@ -2680,7 +2726,8 @@
         "Forteen"
       ],
       "ans": 1,
-      "exp": "40 se escribe \"Forty\" (sin la \"u\"), a diferencia de \"Four\" (4) y \"Fourteen\" (14)."
+      "exp": "40 se escribe \"Forty\" (sin la \"u\"), a diferencia de \"Four\" (4) y \"Fourteen\" (14).",
+      "es": "Ortografía exacta del número 40."
     },
     {
       "level": "B1",
@@ -2691,7 +2738,8 @@
         "5"
       ],
       "ans": 1,
-      "exp": "Los números terminados en -teen son del 13 al 19 (Fifteen = 15; Fifty = 50)."
+      "exp": "Los números terminados en -teen son del 13 al 19 (Fifteen = 15; Fifty = 50).",
+      "es": "Diferencia entre 15 (-teen) y 50 (-ty)."
     },
     {
       "level": "B1",
@@ -2702,7 +2750,8 @@
         "I do hungry."
       ],
       "ans": 1,
-      "exp": "Hambre (hungry), sed (thirsty), sueño (sleepy), frío (cold) y calor (hot) se expresan con To Be."
+      "exp": "Hambre (hungry), sed (thirsty), sueño (sleepy), frío (cold) y calor (hot) se expresan con To Be.",
+      "es": "Recuerda que hambre, sed, frío y sueño usan To Be."
     },
     {
       "level": "B1",
@@ -2713,7 +2762,8 @@
         "did be"
       ],
       "ans": 1,
-      "exp": "My parents = They, por lo tanto en pasado usamos \"were\" (nunca was ni did be)."
+      "exp": "My parents = They, por lo tanto en pasado usamos \"were\" (nunca was ni did be).",
+      "es": "\"Ayer mis padres estaban en casa.\""
     },
     {
       "level": "B1",
@@ -2724,7 +2774,8 @@
         "Do you are ready for the class?"
       ],
       "ans": 1,
-      "exp": "En preguntas con To Be solo invertimos el verbo al inicio (Are you...?), nunca usamos Do."
+      "exp": "En preguntas con To Be solo invertimos el verbo al inicio (Are you...?), nunca usamos Do.",
+      "es": "Preguntar: \"¿Estás listo para la clase?\""
     },
     {
       "level": "B1",
@@ -2735,7 +2786,8 @@
         "seen"
       ],
       "ans": 1,
-      "exp": "\"Last weekend\" es un tiempo pasado ya terminado, por eso se usa Pasado Simple (saw)."
+      "exp": "\"Last weekend\" es un tiempo pasado ya terminado, por eso se usa Pasado Simple (saw).",
+      "es": "\"Vi esa película el fin de semana pasado.\""
     },
     {
       "level": "B1",
@@ -2746,7 +2798,8 @@
         "will have"
       ],
       "ans": 1,
-      "exp": "El 2° condicional usa If + Pasado Simple, ... would + verbo base."
+      "exp": "El 2° condicional usa If + Pasado Simple, ... would + verbo base.",
+      "es": "\"Si tuviera más dinero, viajaría a Japón.\""
     },
     {
       "level": "B1",
@@ -2757,7 +2810,8 @@
         "is writing"
       ],
       "ans": 1,
-      "exp": "Pasiva en pasado: was/were + participio pasado (was written)."
+      "exp": "Pasiva en pasado: was/were + participio pasado (was written).",
+      "es": "\"Este libro fue escrito en 1990.\""
     },
     {
       "level": "B1",
@@ -2768,7 +2822,8 @@
         "am used"
       ],
       "ans": 0,
-      "exp": "Para hábitos o estados del pasado que ya no ocurren se usa \"used to + verbo base\"."
+      "exp": "Para hábitos o estados del pasado que ya no ocurren se usa \"used to + verbo base\".",
+      "es": "\"Solía vivir en un pueblo pequeño, pero ahora vivo en la ciudad.\""
     },
     {
       "level": "B1",
@@ -2779,7 +2834,8 @@
         "where"
       ],
       "ans": 1,
-      "exp": "Usamos \"who\" (o \"that\") para personas; \"which\" es para cosas y \"where\" para lugares."
+      "exp": "Usamos \"who\" (o \"that\") para personas; \"which\" es para cosas y \"where\" para lugares.",
+      "es": "\"Ella es la profesora que me ayudó.\""
     },
     {
       "level": "B2",
@@ -2790,7 +2846,8 @@
         "will have left"
       ],
       "ans": 1,
-      "exp": "3° condicional: If + had + participio, ... would have + participio."
+      "exp": "3° condicional: If + had + participio, ... would have + participio.",
+      "es": "\"Si hubiera sabido, habría salido más temprano.\""
     },
     {
       "level": "B2",
@@ -2801,7 +2858,8 @@
         "would"
       ],
       "ans": 0,
-      "exp": "\"Should have + participio\" expresa algo que habría sido buena idea hacer en el pasado."
+      "exp": "\"Should have + participio\" expresa algo que habría sido buena idea hacer en el pasado.",
+      "es": "\"Te ves agotado. Deberías haberte acostado más temprano.\""
     },
     {
       "level": "B2",
@@ -2812,7 +2870,8 @@
         "was"
       ],
       "ans": 0,
-      "exp": "Estructura Causative: have/get + objeto + participio (I had my car repaired)."
+      "exp": "Estructura Causative: have/get + objeto + participio (I had my car repaired).",
+      "es": "\"Mandé a reparar mi carro ayer.\""
     },
     {
       "level": "B2",
@@ -2823,7 +2882,8 @@
         "However"
       ],
       "ans": 1,
-      "exp": "Despite va seguido de sustantivo o verbo con -ing (Despite being tired); Although lleva sujeto + verbo."
+      "exp": "Despite va seguido de sustantivo o verbo con -ing (Despite being tired); Although lleva sujeto + verbo.",
+      "es": "\"A pesar de estar cansado, terminé mi práctica de inglés.\""
     },
     {
       "level": "B2",
@@ -2834,7 +2894,8 @@
         "where does the station is"
       ],
       "ans": 1,
-      "exp": "En preguntas indirectas la segunda parte usa orden afirmativo: where the station is."
+      "exp": "En preguntas indirectas la segunda parte usa orden afirmativo: where the station is.",
+      "es": "\"¿Podrías decirme dónde está la estación?\""
     }
   ],
   "homework": {

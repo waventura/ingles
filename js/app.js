@@ -1059,6 +1059,11 @@ function renderQuizQuestion() {
   document.getElementById('quiz-level-badge').textContent = item.level;
   document.getElementById('quiz-score-live').textContent = `Aciertos: ${quizScore}`;
   document.getElementById('quiz-question').textContent = item.q;
+  const meaningEl = document.getElementById('quiz-meaning');
+  if (meaningEl) {
+    meaningEl.textContent = item.es ? `🇪🇸 ${item.es}` : '';
+    meaningEl.classList.toggle('hidden', !item.es);
+  }
   document.getElementById('quiz-feedback').classList.add('hidden');
   document.getElementById('quiz-next-btn').classList.add('hidden');
 
