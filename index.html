@@ -150,7 +150,7 @@
         </div>
         <div class="grid grid-cols-1 sm:grid-cols-3 gap-2 mt-4">
           <button onclick="openDuoLesson('all')" class="min-h-[46px] bg-emerald-400 hover:bg-emerald-300 text-slate-950 font-black text-xs rounded-xl px-3 py-2 shadow-sm active:scale-95 transition">
-            🦉 Lección Tipo Duolingo
+            ⚡ Lección Diaria
           </button>
           <button onclick="switchTab('qbank')" id="home-qbank-btn" class="min-h-[44px] bg-white/15 hover:bg-white/25 text-white font-bold text-xs rounded-xl px-2 py-2 border border-white/25 active:scale-95 transition">
             🎙️ 36 Preguntas
@@ -161,11 +161,11 @@
         </div>
       </div>
 
-      <!-- Tarjeta Meta Diaria + Racha (Estilo Duolingo) -->
+      <!-- Tarjeta Meta Diaria + Racha -->
       <div class="bg-white rounded-2xl border border-emerald-200 shadow-sm p-4 space-y-3">
         <div class="flex flex-wrap items-center justify-between gap-2">
           <div class="flex items-center gap-2.5">
-            <span class="w-10 h-10 rounded-xl bg-emerald-100 text-emerald-700 flex items-center justify-center text-xl shrink-0">🦉</span>
+            <span class="w-10 h-10 rounded-xl bg-emerald-100 text-emerald-700 flex items-center justify-center text-xl shrink-0">⚡</span>
             <div>
               <div class="font-extrabold text-sm text-slate-900">Meta Diaria de Práctica</div>
               <div class="text-[11px] text-slate-500">
@@ -1365,7 +1365,7 @@
       <!-- Sub-navegación Práctica -->
       <div class="grid grid-cols-2 sm:grid-cols-4 gap-1.5 bg-slate-200/80 p-1 rounded-2xl">
         <button id="subtab-lesson" onclick="switchPracticeSub('lesson')" class="min-h-[44px] rounded-xl font-extrabold text-xs transition bg-white text-emerald-700 shadow-sm">
-          🦉 Lección
+          ⚡ Lección
         </button>
         <button id="subtab-cards" onclick="switchPracticeSub('cards')" class="min-h-[44px] rounded-xl font-extrabold text-xs transition text-slate-600">
           🃏 Flashcards
@@ -1378,7 +1378,7 @@
         </button>
       </div>
 
-      <!-- Sub-vista: Lección Tipo Duolingo -->
+      <!-- Sub-vista: Lección Diaria Interactiva -->
       <div id="practice-lesson-view" class="space-y-4">
         <!-- Selector de nivel de lección -->
         <div class="flex flex-wrap items-center justify-between gap-2">
@@ -1393,7 +1393,7 @@
           </div>
         </div>
 
-        <!-- Barra de progreso verde estilo Duolingo -->
+        <!-- Barra de progreso de la lección -->
         <div class="flex items-center gap-3">
           <div class="flex-1 h-3.5 bg-slate-200 rounded-full overflow-hidden">
             <div id="duo-progress-bar" class="h-full bg-gradient-to-r from-emerald-500 to-lime-400 rounded-full transition-all duration-500" style="width: 0%"></div>
@@ -1426,10 +1426,10 @@
           <!-- Cuerpo dinámico (opciones o constructor de palabras) -->
           <div id="duo-body" class="space-y-3"></div>
 
-          <!-- Banner de feedback estilo Duolingo -->
+          <!-- Banner de feedback -->
           <div id="duo-feedback" class="hidden rounded-2xl p-3.5 text-xs space-y-1.5"></div>
 
-          <!-- Botón principal verde estilo Duolingo -->
+          <!-- Botón principal -->
           <button id="duo-action-btn" onclick="handleDuoPrimaryAction()" class="w-full min-h-[48px] px-4 py-3 rounded-2xl bg-emerald-600 hover:bg-emerald-700 text-white font-black text-sm shadow-sm active:scale-[0.99] transition">
             COMPROBAR
           </button>
@@ -1488,8 +1488,8 @@
                 <div id="fc-ex-es" class="text-[11px] text-indigo-100">🇪🇸 Traducción del ejemplo</div>
               </div>
               <div id="fc-uses-box" class="hidden w-full text-left bg-black/20 px-3 py-2 rounded-xl space-y-1">
-                <div class="text-[10px] uppercase tracking-wider text-amber-300 font-black">💡 Otros usos comunes</div>
-                <ul id="fc-uses-list" class="list-disc list-inside text-[11px] text-indigo-50 space-y-0.5 leading-snug"></ul>
+                <div class="text-[10px] uppercase tracking-wider text-amber-300 font-black">💡 Otros usos (toca para oír 🔊)</div>
+                <div id="fc-uses-list" class="space-y-1"></div>
               </div>
               <button onclick="event.stopPropagation(); speakCurrentCardExample();" class="min-h-[40px] px-4 py-1.5 rounded-xl bg-white text-indigo-700 text-xs font-extrabold active:scale-95 shrink-0">
                 🔊 Escuchar ejemplo

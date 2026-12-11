@@ -993,7 +993,20 @@ function renderVocabContent() {
   if (usesBox && usesList) {
     const hasUses = Array.isArray(card.uses) && card.uses.length > 0;
     usesBox.classList.toggle('hidden', !hasUses);
-    usesList.innerHTML = hasUses ? card.uses.map(u => `<li>${escapeHtml(u)}</li>`).join('') : '';
+    usesList.innerHTML = hasUses ? card.uses.map(u => {
+      const colonIdx = u.indexOf(':');
+      const labelEs = colonIdx > -1 ? u.slice(0, colonIdx).trim() : '';
+      const exampleEn = colonIdx > -1 ? u.slice(colonIdx + 1).trim() : u;
+      const speakText = exampleEn.replace(/\s*\([^)]*\)/g, '').replace(/\s*\/\s*/g, ', ');
+      return `
+        <button type="button" onclick="event.stopPropagation(); speak('${escapeAttr(speakText)}')" class="w-full text-left bg-white/10 hover:bg-white/20 px-2.5 py-1.5 rounded-lg flex items-center justify-between gap-2 transition active:scale-[0.99]">
+          <span class="text-[11px] leading-snug text-indigo-50">
+            ${labelEs ? `<strong class="text-amber-200">${escapeHtml(labelEs)}:</strong> ` : ''}${escapeHtml(exampleEn)}
+          </span>
+          <span class="shrink-0 text-xs">🔊</span>
+        </button>
+      `;
+    }).join('') : '';
   }
   document.getElementById('fc-counter').textContent = `${currentCardIndex + 1} / ${cards.length}`;
 }
@@ -2258,7 +2271,7 @@ function renderEverydayVerbs() {
 }
 
 // ============================================================
-// MODO DUOLINGO: RACHA, XP, SONIDOS Y LECCIÓN DIARIA (8 RETOS)
+// LECCIÓN DIARIA INTERACTIVA: RACHA, XP, SONIDOS Y 8 RETOS
 // ============================================================
 const DAILY_XP_GOAL = 50;
 
@@ -2686,7 +2699,7 @@ function finishDuoLesson() {
   document.getElementById('duo-stage')?.classList.add('hidden');
   document.getElementById('duo-complete')?.classList.remove('hidden');
 
-  document.getElementById('duo-complete-emoji').textContent = acc >= 80 ? '🏆' : acc >= 50 ? '🦉' : '💪';
+  document.getElementById('duo-complete-emoji').textContent = acc >= 80 ? '🏆' : acc >= 50 ? '⚡' : '💪';
   document.getElementById('duo-complete-title').textContent = acc >= 80 ? '¡Lección Perfecta!' : '¡Lección Completada!';
   document.getElementById('duo-res-xp').textContent = `+${duoSessionXp}`;
   document.getElementById('duo-res-acc').textContent = `${acc}%`;
