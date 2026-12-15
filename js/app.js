@@ -2965,7 +2965,25 @@ function initFlashcardSwipe() {
   }, true);
 }
 
+function initThemeUI() {
+  const isDark = document.documentElement.getAttribute('data-theme') === 'dark';
+  const icon = document.getElementById('theme-icon');
+  if (icon) icon.textContent = isDark ? '☀️' : '🌙';
+  const metaTheme = document.querySelector('meta[name="theme-color"]');
+  if (metaTheme) metaTheme.setAttribute('content', isDark ? '#121824' : '#4f46e5');
+}
+
+function toggleTheme() {
+  const isDark = document.documentElement.getAttribute('data-theme') === 'dark';
+  const next = isDark ? 'light' : 'dark';
+  if (next === 'dark') document.documentElement.setAttribute('data-theme', 'dark');
+  else document.documentElement.removeAttribute('data-theme');
+  try { localStorage.setItem('ingles_theme', next); } catch (e) {}
+  initThemeUI();
+}
+
 async function initAll() {
+  initThemeUI();
   await loadAllData();
   renderAllDynamic();
   initFlashcardSwipe();

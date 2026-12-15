@@ -1,0 +1,335 @@
+/* ==========================================================================
+   Inglés B1, B2 & B3 Prácticas — Curated Design System (Light + Dark)
+   ========================================================================== */
+
+:root {
+  --bg-canvas: hsl(40, 22%, 97%);
+  --bg-wash-1: hsla(224, 76%, 58%, 0.06);
+  --bg-wash-2: hsla(172, 72%, 42%, 0.055);
+  --bg-surface: #ffffff;
+  --bg-surface-muted: hsl(215, 25%, 96%);
+  --bg-surface-subtle: hsl(214, 24%, 93%);
+  --border-hairline: hsl(215, 22%, 89%);
+  --border-strong: hsl(215, 20%, 82%);
+  --ink-primary: hsl(222, 47%, 11%);
+  --ink-secondary: hsl(215, 22%, 28%);
+  --ink-muted: hsl(215, 16%, 45%);
+  --brand-primary: hsl(231, 68%, 52%);
+  --brand-teal: hsl(173, 76%, 36%);
+  --brand-emerald: hsl(158, 72%, 38%);
+  --shadow-card: 0 1px 2px rgba(15, 23, 42, 0.04), 0 8px 24px -10px rgba(15, 23, 42, 0.07);
+  --shadow-card-hover: 0 2px 6px rgba(15, 23, 42, 0.06), 0 14px 30px -12px rgba(15, 23, 42, 0.11);
+  --shadow-nav: 0 -4px 20px rgba(15, 23, 42, 0.06);
+  --glass-bg: rgba(255, 255, 255, 0.86);
+  --ease-spring: cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+html[data-theme="dark"] {
+  --bg-canvas: hsl(222, 26%, 9%);
+  --bg-wash-1: hsla(200, 82%, 52%, 0.08);
+  --bg-wash-2: hsla(168, 72%, 42%, 0.06);
+  --bg-surface: hsl(222, 22%, 14%);
+  --bg-surface-muted: hsl(222, 20%, 18%);
+  --bg-surface-subtle: hsl(222, 18%, 22%);
+  --border-hairline: hsl(220, 18%, 24%);
+  --border-strong: hsl(220, 16%, 32%);
+  --ink-primary: hsl(210, 28%, 95%);
+  --ink-secondary: hsl(214, 20%, 82%);
+  --ink-muted: hsl(215, 15%, 64%);
+  --shadow-card: 0 1px 2px rgba(0, 0, 0, 0.25), 0 10px 28px -12px rgba(0, 0, 0, 0.45);
+  --shadow-card-hover: 0 4px 10px rgba(0, 0, 0, 0.35), 0 16px 34px -12px rgba(0, 0, 0, 0.55);
+  --shadow-nav: 0 -6px 24px rgba(0, 0, 0, 0.45);
+  --glass-bg: rgba(18, 24, 36, 0.88);
+}
+
+/* Base & Typography */
+body {
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+  font-feature-settings: "cv02", "cv03", "cv04", "cv11";
+  background-color: var(--bg-canvas);
+  background-image:
+    radial-gradient(900px 420px at 12% -6%, var(--bg-wash-1), transparent 70%),
+    radial-gradient(760px 380px at 92% 4%, var(--bg-wash-2), transparent 68%);
+  background-attachment: fixed;
+  color: var(--ink-primary);
+  -webkit-tap-highlight-color: transparent;
+  overscroll-behavior-y: none;
+  touch-action: manipulation;
+  overflow-x: clip;
+  transition: background-color 0.25s ease, color 0.25s ease;
+}
+
+h1, h2, h3, h4, .font-display {
+  font-family: 'Plus Jakarta Sans', 'Inter', -apple-system, sans-serif;
+  letter-spacing: -0.02em;
+}
+
+.font-mono, code {
+  font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+}
+
+/* Smooth Tab Panel Entrance */
+@keyframes tabFadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.tab-panel:not(.hidden) {
+  animation: tabFadeIn 0.26s var(--ease-spring) both;
+}
+
+/* Utilities & 3D Flip */
+.no-scrollbar::-webkit-scrollbar { display: none; }
+.no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+
+.perspective-1000 { perspective: 1200px; }
+.transform-style-3d { transform-style: preserve-3d; }
+.backface-hidden { backface-visibility: hidden; -webkit-backface-visibility: hidden; }
+.rotate-y-0 { transform: rotateY(0deg); }
+.rotate-y-180 { transform: rotateY(180deg); }
+
+/* Stability & Anti-Scroll-Jump */
+#tab-practice { overflow-anchor: none; }
+#flashcard-inner { touch-action: pan-y; }
+
+/* Header & Bottom Nav Glassmorphism */
+header.app-header {
+  background: var(--glass-bg);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border-bottom: 1px solid var(--border-hairline);
+}
+
+nav.app-bottom-nav {
+  background: var(--glass-bg);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border-top: 1px solid var(--border-hairline);
+  box-shadow: var(--shadow-nav);
+}
+
+/* Elevated Cards & Interactive Accordions */
+main details.bg-white,
+main section > div.bg-white,
+main #duo-stage,
+main #quiz-card,
+main #ref-builder-view,
+main #ref-fill-view {
+  box-shadow: var(--shadow-card);
+  transition: box-shadow 0.2s var(--ease-spring), border-color 0.2s ease;
+}
+
+details summary::-webkit-details-marker { display: none; }
+details[open] .chevron { transform: rotate(180deg); }
+.chevron { transition: transform 0.24s var(--ease-spring); }
+
+details > summary {
+  transition: background-color 0.18s ease;
+}
+
+details > summary:hover {
+  background-color: hsla(220, 25%, 50%, 0.04);
+}
+
+/* Tactile Buttons & Accessible Focus */
+button, select, input, textarea {
+  transition: transform 0.14s var(--ease-spring), background-color 0.18s ease, border-color 0.18s ease, box-shadow 0.18s ease, color 0.18s ease;
+}
+
+button:focus-visible,
+select:focus-visible,
+input:focus-visible,
+textarea:focus-visible,
+summary:focus-visible {
+  outline: 2px solid var(--brand-primary);
+  outline-offset: 2px;
+}
+
+/* Flashcard Tactile Elevation */
+#flashcard-inner > div {
+  box-shadow: 0 2px 4px rgba(15, 23, 42, 0.05), 0 18px 36px -14px rgba(15, 23, 42, 0.16);
+}
+
+/* Global Overflow Protection */
+main * { min-width: 0; }
+main p, main div, main span, main button, main li, main td, main th, main summary {
+  overflow-wrap: break-word;
+}
+main .font-mono {
+  overflow-wrap: anywhere;
+}
+main button {
+  max-width: 100%;
+}
+main summary {
+  gap: 0.65rem;
+  line-height: 1.35;
+}
+
+/* Safe Areas (iOS / Android Gesture Bars) */
+.pb-safe { padding-bottom: calc(6.5rem + env(safe-area-inset-bottom)); }
+.nav-safe { padding-bottom: env(safe-area-inset-bottom); }
+.fab-safe { bottom: calc(5.2rem + env(safe-area-inset-bottom)); }
+@media (min-width: 768px) {
+  .fab-safe { bottom: 1.5rem; }
+}
+
+/* Mobile Typography & Anti-Zoom */
+@media (max-width: 640px) {
+  input, textarea, select { font-size: 16px !important; }
+  main .text-\[10px\] { font-size: 0.78rem !important; line-height: 1.38 !important; }
+  main .text-\[11px\] { font-size: 0.85rem !important; line-height: 1.42 !important; }
+  main .text-xs { font-size: 0.93rem !important; line-height: 1.48 !important; }
+  main .text-sm { font-size: 1rem !important; line-height: 1.45 !important; }
+  nav .nav-btn { font-size: 10.5px !important; }
+}
+
+/* ==========================================================================
+   Dark Mode Cohesive Surface Adaptation (No Purple-on-Dark Clichés)
+   ========================================================================== */
+html[data-theme="dark"] .bg-white,
+html[data-theme="dark"] .bg-white\/95 {
+  background-color: var(--bg-surface) !important;
+}
+
+html[data-theme="dark"] .bg-slate-50,
+html[data-theme="dark"] .bg-slate-50\/60 {
+  background-color: var(--bg-surface-muted) !important;
+}
+
+html[data-theme="dark"] .bg-slate-100,
+html[data-theme="dark"] .bg-slate-200,
+html[data-theme="dark"] .bg-slate-200\/80,
+html[data-theme="dark"] .bg-slate-200\/70 {
+  background-color: var(--bg-surface-subtle) !important;
+}
+
+html[data-theme="dark"] .border-slate-100,
+html[data-theme="dark"] .border-slate-200,
+html[data-theme="dark"] .border-slate-300 {
+  border-color: var(--border-hairline) !important;
+}
+
+html[data-theme="dark"] .text-slate-900,
+html[data-theme="dark"] .text-slate-950 {
+  color: var(--ink-primary) !important;
+}
+
+html[data-theme="dark"] .text-slate-800,
+html[data-theme="dark"] .text-slate-700 {
+  color: var(--ink-secondary) !important;
+}
+
+html[data-theme="dark"] .text-slate-600,
+html[data-theme="dark"] .text-slate-500,
+html[data-theme="dark"] .text-slate-400 {
+  color: var(--ink-muted) !important;
+}
+
+/* Tinted Study Surfaces in Dark Mode (Crisp Sky, Teal, Emerald, Amber, Rose) */
+html[data-theme="dark"] .bg-indigo-50,
+html[data-theme="dark"] .bg-indigo-50\/60,
+html[data-theme="dark"] .bg-indigo-50\/70,
+html[data-theme="dark"] .bg-blue-50,
+html[data-theme="dark"] .bg-blue-50\/70,
+html[data-theme="dark"] .bg-sky-50 {
+  background-color: hsla(205, 65%, 50%, 0.13) !important;
+  border-color: hsla(205, 65%, 55%, 0.28) !important;
+}
+
+html[data-theme="dark"] .bg-teal-50,
+html[data-theme="dark"] .bg-teal-50\/60,
+html[data-theme="dark"] .bg-emerald-50,
+html[data-theme="dark"] .bg-emerald-50\/60,
+html[data-theme="dark"] .bg-emerald-50\/70 {
+  background-color: hsla(164, 65%, 42%, 0.14) !important;
+  border-color: hsla(164, 65%, 48%, 0.28) !important;
+}
+
+html[data-theme="dark"] .bg-amber-50,
+html[data-theme="dark"] .bg-amber-50\/70,
+html[data-theme="dark"] .bg-amber-50\/80 {
+  background-color: hsla(38, 85%, 50%, 0.14) !important;
+  border-color: hsla(38, 85%, 55%, 0.28) !important;
+}
+
+html[data-theme="dark"] .bg-rose-50,
+html[data-theme="dark"] .bg-rose-50\/60,
+html[data-theme="dark"] .bg-rose-50\/70 {
+  background-color: hsla(350, 75%, 55%, 0.14) !important;
+  border-color: hsla(350, 75%, 60%, 0.28) !important;
+}
+
+html[data-theme="dark"] .bg-purple-50,
+html[data-theme="dark"] .bg-purple-50\/70 {
+  background-color: hsla(198, 60%, 48%, 0.13) !important;
+  border-color: hsla(198, 60%, 55%, 0.26) !important;
+}
+
+html[data-theme="dark"] .text-indigo-950,
+html[data-theme="dark"] .text-indigo-900,
+html[data-theme="dark"] .text-indigo-800,
+html[data-theme="dark"] .text-indigo-700,
+html[data-theme="dark"] .text-blue-800,
+html[data-theme="dark"] .text-sky-900,
+html[data-theme="dark"] .text-sky-800,
+html[data-theme="dark"] .text-purple-950,
+html[data-theme="dark"] .text-purple-800,
+html[data-theme="dark"] .text-purple-700 {
+  color: hsl(200, 88%, 74%) !important;
+}
+
+html[data-theme="dark"] .text-teal-950,
+html[data-theme="dark"] .text-teal-900,
+html[data-theme="dark"] .text-teal-800,
+html[data-theme="dark"] .text-teal-700,
+html[data-theme="dark"] .text-emerald-950,
+html[data-theme="dark"] .text-emerald-900,
+html[data-theme="dark"] .text-emerald-800,
+html[data-theme="dark"] .text-emerald-700 {
+  color: hsl(160, 72%, 68%) !important;
+}
+
+html[data-theme="dark"] .text-amber-950,
+html[data-theme="dark"] .text-amber-900,
+html[data-theme="dark"] .text-amber-800,
+html[data-theme="dark"] .text-amber-700 {
+  color: hsl(42, 95%, 72%) !important;
+}
+
+html[data-theme="dark"] .text-rose-950,
+html[data-theme="dark"] .text-rose-900,
+html[data-theme="dark"] .text-rose-800,
+html[data-theme="dark"] .text-rose-700 {
+  color: hsl(352, 90%, 76%) !important;
+}
+
+html[data-theme="dark"] .border-indigo-100,
+html[data-theme="dark"] .border-indigo-200,
+html[data-theme="dark"] .border-teal-100,
+html[data-theme="dark"] .border-teal-200,
+html[data-theme="dark"] .border-emerald-200,
+html[data-theme="dark"] .border-amber-200,
+html[data-theme="dark"] .border-rose-200,
+html[data-theme="dark"] .border-purple-200,
+html[data-theme="dark"] .border-sky-200 {
+  border-color: var(--border-strong) !important;
+}
+
+html[data-theme="dark"] input,
+html[data-theme="dark"] textarea,
+html[data-theme="dark"] select {
+  background-color: var(--bg-surface-muted) !important;
+  color: var(--ink-primary) !important;
+  border-color: var(--border-strong) !important;
+}
+
+html[data-theme="dark"] #flashcard-inner > div:first-child {
+  border-color: var(--border-strong) !important;
+}
