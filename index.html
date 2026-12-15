@@ -1759,20 +1759,24 @@
     <!-- ======================================================= -->
     <section id="tab-practice" class="tab-panel hidden space-y-3.5">
       <!-- Sub-navegación Práctica (1 sola fila compacta en móvil y PC) -->
-      <div class="grid grid-cols-4 gap-1 bg-slate-200/80 p-1 rounded-2xl">
-        <button id="subtab-lesson" onclick="switchPracticeSub('lesson')" class="flex flex-col sm:flex-row items-center justify-center gap-0.5 sm:gap-1.5 min-h-[48px] sm:min-h-[42px] px-1 rounded-xl font-extrabold transition bg-white text-emerald-700 shadow-sm">
+      <div class="grid grid-cols-5 gap-1 bg-slate-200/80 p-1 rounded-2xl">
+        <button id="subtab-lesson" onclick="switchPracticeSub('lesson')" class="flex flex-col sm:flex-row items-center justify-center gap-0.5 sm:gap-1 min-h-[48px] sm:min-h-[42px] px-1 rounded-xl font-extrabold transition bg-white text-emerald-700 shadow-sm">
           <span class="text-base sm:text-sm leading-none">⚡</span>
           <span class="text-[11px] sm:text-xs leading-tight truncate">Lección</span>
         </button>
-        <button id="subtab-cards" onclick="switchPracticeSub('cards')" class="flex flex-col sm:flex-row items-center justify-center gap-0.5 sm:gap-1.5 min-h-[48px] sm:min-h-[42px] px-1 rounded-xl font-extrabold transition text-slate-600">
+        <button id="subtab-cards" onclick="switchPracticeSub('cards')" class="flex flex-col sm:flex-row items-center justify-center gap-0.5 sm:gap-1 min-h-[48px] sm:min-h-[42px] px-1 rounded-xl font-extrabold transition text-slate-600">
           <span class="text-base sm:text-sm leading-none">🃏</span>
           <span class="text-[11px] sm:text-xs leading-tight truncate">Cards</span>
         </button>
-        <button id="subtab-quiz" onclick="switchPracticeSub('quiz')" class="flex flex-col sm:flex-row items-center justify-center gap-0.5 sm:gap-1.5 min-h-[48px] sm:min-h-[42px] px-1 rounded-xl font-extrabold transition text-slate-600">
+        <button id="subtab-quiz" onclick="switchPracticeSub('quiz')" class="flex flex-col sm:flex-row items-center justify-center gap-0.5 sm:gap-1 min-h-[48px] sm:min-h-[42px] px-1 rounded-xl font-extrabold transition text-slate-600">
           <span class="text-base sm:text-sm leading-none">🎯</span>
           <span class="text-[11px] sm:text-xs leading-tight truncate">Quiz</span>
         </button>
-        <button id="subtab-reinforce" onclick="switchPracticeSub('reinforce')" class="flex flex-col sm:flex-row items-center justify-center gap-0.5 sm:gap-1.5 min-h-[48px] sm:min-h-[42px] px-1 rounded-xl font-extrabold transition text-slate-600">
+        <button id="subtab-pro" onclick="switchPracticeSub('pro')" class="flex flex-col sm:flex-row items-center justify-center gap-0.5 sm:gap-1 min-h-[48px] sm:min-h-[42px] px-1 rounded-xl font-extrabold transition text-slate-600">
+          <span class="text-base sm:text-sm leading-none">🎮</span>
+          <span class="text-[11px] sm:text-xs leading-tight truncate">Retos</span>
+        </button>
+        <button id="subtab-reinforce" onclick="switchPracticeSub('reinforce')" class="flex flex-col sm:flex-row items-center justify-center gap-0.5 sm:gap-1 min-h-[48px] sm:min-h-[42px] px-1 rounded-xl font-extrabold transition text-slate-600">
           <span class="text-base sm:text-sm leading-none">💪</span>
           <span class="text-[11px] sm:text-xs leading-tight truncate">Refuerzo</span>
         </button>
@@ -1884,9 +1888,14 @@
               <span id="fc-cat" class="px-3 py-0.5 rounded-full bg-indigo-50 text-indigo-700 text-[11px] font-bold">Categoría</span>
               <div id="fc-en" class="text-2xl sm:text-3xl font-black text-slate-900 break-words w-full">Word</div>
               <div id="fc-pron" class="text-xs font-mono text-slate-400 break-words w-full">/pron/</div>
-              <button onclick="event.stopPropagation(); speakCurrentCard();" class="min-h-[42px] px-4 py-1.5 rounded-xl bg-indigo-600 text-white text-xs font-bold shadow-sm active:scale-95">
-                🔊 Escuchar
-              </button>
+              <div class="flex flex-wrap items-center justify-center gap-2">
+                <button onclick="event.stopPropagation(); speakCurrentCard();" class="min-h-[42px] px-4 py-1.5 rounded-xl bg-indigo-600 text-white text-xs font-bold shadow-sm active:scale-95">
+                  🔊 Escuchar
+                </button>
+                <button id="fc-mic-btn" onclick="event.stopPropagation(); startQuickCardSpeak();" class="min-h-[42px] px-3.5 py-1.5 rounded-xl bg-teal-50 hover:bg-teal-100 text-teal-800 border border-teal-200 text-xs font-bold active:scale-95">
+                  🎙️ Pronunciar
+                </button>
+              </div>
               <p class="text-[11px] text-slate-400">Toca para voltear • Desliza ← → para cambiar</p>
             </div>
             <!-- Reverso -->
@@ -1905,6 +1914,175 @@
                 🔊 Escuchar ejemplo
               </button>
             </div>
+          </div>
+        </div>
+
+        <!-- Resultado de micrófono en Flashcard -->
+        <div id="fc-mic-result" class="hidden max-w-lg mx-auto bg-white border border-slate-200 rounded-2xl p-3 text-xs space-y-1.5"></div>
+
+        <!-- Repaso Inteligente: Me costó vs Ya me la sé -->
+        <div class="grid grid-cols-2 gap-2.5 max-w-lg mx-auto">
+          <button onclick="markCurrentCardHard()" class="min-h-[44px] px-3 py-2 rounded-xl bg-amber-50 hover:bg-amber-100 text-amber-900 border border-amber-200 font-extrabold text-xs active:scale-95 transition">
+            😅 Me costó (Repasar)
+          </button>
+          <button onclick="markCurrentCardEasy()" class="min-h-[44px] px-3 py-2 rounded-xl bg-emerald-50 hover:bg-emerald-100 text-emerald-800 border border-emerald-200 font-extrabold text-xs active:scale-95 transition">
+            ✅ Ya me la sé (+3 XP)
+          </button>
+        </div>
+      </div>
+
+      <!-- Sub-vista: 🎮 Retos Pro (60s Relámpago, Micrófono, Diálogos, Dictado) -->
+      <div id="practice-pro-view" class="hidden space-y-3.5">
+        <div class="grid grid-cols-4 gap-1 bg-slate-200/70 p-1 rounded-2xl">
+          <button id="probtn-blitz" onclick="switchProSub('blitz')" class="flex flex-col sm:flex-row items-center justify-center gap-0.5 sm:gap-1 min-h-[44px] sm:min-h-[40px] px-1 rounded-xl font-extrabold transition bg-white text-indigo-700 shadow-sm">
+            <span class="text-sm leading-none">⚡</span>
+            <span class="text-[10px] sm:text-xs leading-tight truncate">60s</span>
+          </button>
+          <button id="probtn-speak" onclick="switchProSub('speak')" class="flex flex-col sm:flex-row items-center justify-center gap-0.5 sm:gap-1 min-h-[44px] sm:min-h-[40px] px-1 rounded-xl font-extrabold transition text-slate-600">
+            <span class="text-sm leading-none">🎙️</span>
+            <span class="text-[10px] sm:text-xs leading-tight truncate">Voz</span>
+          </button>
+          <button id="probtn-roleplay" onclick="switchProSub('roleplay')" class="flex flex-col sm:flex-row items-center justify-center gap-0.5 sm:gap-1 min-h-[44px] sm:min-h-[40px] px-1 rounded-xl font-extrabold transition text-slate-600">
+            <span class="text-sm leading-none">🗣️</span>
+            <span class="text-[10px] sm:text-xs leading-tight truncate">Diálogo</span>
+          </button>
+          <button id="probtn-dictation" onclick="switchProSub('dictation')" class="flex flex-col sm:flex-row items-center justify-center gap-0.5 sm:gap-1 min-h-[44px] sm:min-h-[40px] px-1 rounded-xl font-extrabold transition text-slate-600">
+            <span class="text-sm leading-none">🎧</span>
+            <span class="text-[10px] sm:text-xs leading-tight truncate">Dictado</span>
+          </button>
+        </div>
+
+        <!-- 1) ⚡ Reto Relámpago 60s -->
+        <div id="pro-blitz-view" class="bg-white rounded-2xl border border-slate-200 p-4 sm:p-5 space-y-4">
+          <div class="flex flex-wrap items-center justify-between gap-2">
+            <div>
+              <h3 class="font-extrabold text-sm sm:text-base text-slate-900">⚡ Reto Relámpago de 60 Segundos</h3>
+              <p class="text-xs text-slate-500">Entrena reflejos con pasados irregulares y los 3 sonidos de -ed.</p>
+            </div>
+            <span class="px-2.5 py-1 rounded-full bg-amber-50 border border-amber-200 text-amber-800 text-xs font-black">🏆 Récord: <span id="blitz-best">0</span></span>
+          </div>
+
+          <div class="flex flex-wrap gap-1.5">
+            <button type="button" onclick="setBlitzMode('mixed')" data-bmode="mixed" class="blitz-mode-btn px-3 py-1.5 rounded-xl text-xs font-bold bg-amber-500 text-slate-950">Mixto</button>
+            <button type="button" onclick="setBlitzMode('irregular')" data-bmode="irregular" class="blitz-mode-btn px-3 py-1.5 rounded-xl text-xs font-bold bg-slate-100 text-slate-700">Irregulares</button>
+            <button type="button" onclick="setBlitzMode('ed')" data-bmode="ed" class="blitz-mode-btn px-3 py-1.5 rounded-xl text-xs font-bold bg-slate-100 text-slate-700">Sonidos -ed</button>
+          </div>
+
+          <div id="blitz-idle" class="text-center py-4 space-y-3">
+            <div class="text-4xl">⚡</div>
+            <p class="text-xs text-slate-600">Tienes 60 segundos para acertar tantos verbos como puedas. Cada acierto seguido suma combo.</p>
+            <button type="button" onclick="startBlitzGame()" class="min-h-[48px] px-8 py-3 rounded-2xl bg-indigo-600 hover:bg-indigo-700 text-white font-black text-sm shadow-sm active:scale-95">▶ ¡Empezar Reto 60s!</button>
+          </div>
+
+          <div id="blitz-play" class="hidden space-y-4">
+            <div class="grid grid-cols-3 gap-2 text-center">
+              <div class="bg-slate-50 border border-slate-200 rounded-xl p-2"><div id="blitz-time" class="text-lg font-black text-rose-600">60s</div><div class="text-[10px] font-bold text-slate-500">Tiempo</div></div>
+              <div class="bg-slate-50 border border-slate-200 rounded-xl p-2"><div id="blitz-score" class="text-lg font-black text-indigo-700">0</div><div class="text-[10px] font-bold text-slate-500">Puntos</div></div>
+              <div class="bg-slate-50 border border-slate-200 rounded-xl p-2"><div id="blitz-combo" class="text-lg font-black text-amber-600">🔥 x0</div><div class="text-[10px] font-bold text-slate-500">Combo</div></div>
+            </div>
+            <div class="text-center space-y-1 py-2">
+              <div id="blitz-prompt" class="text-xs font-bold text-slate-500">¿Cuál es el pasado de...</div>
+              <div id="blitz-word" class="text-3xl font-black text-slate-900">Catch</div>
+            </div>
+            <div id="blitz-options" class="grid grid-cols-3 gap-2"></div>
+            <div id="blitz-feedback" class="text-xs font-extrabold text-center min-h-[20px]"></div>
+          </div>
+
+          <div id="blitz-over" class="hidden text-center py-4 space-y-3">
+            <div class="text-4xl">🏆</div>
+            <div class="text-lg font-black text-slate-900">¡Tiempo terminado!</div>
+            <div class="flex justify-center gap-3 text-xs font-black">
+              <span class="px-3 py-1.5 rounded-xl bg-indigo-50 text-indigo-800">Puntos: <span id="blitz-final-score">0</span></span>
+              <span class="px-3 py-1.5 rounded-xl bg-amber-50 text-amber-800">Récord: <span id="blitz-final-best">0</span></span>
+              <span id="blitz-final-xp" class="px-3 py-1.5 rounded-xl bg-emerald-50 text-emerald-800">+10 XP</span>
+            </div>
+            <button type="button" onclick="startBlitzGame()" class="min-h-[46px] px-7 py-2.5 rounded-2xl bg-indigo-600 text-white font-black text-sm active:scale-95">↺ Jugar otra vez</button>
+          </div>
+        </div>
+
+        <!-- 2) 🎙️ Práctica de Pronunciación con Micrófono -->
+        <div id="pro-speak-view" class="hidden bg-white rounded-2xl border border-slate-200 p-4 sm:p-5 space-y-4">
+          <div class="flex items-center justify-between gap-2">
+            <div>
+              <h3 class="font-extrabold text-sm sm:text-base text-slate-900">🎙️ Pronunciación en Vivo (Micrófono)</h3>
+              <p class="text-xs text-slate-500">Escucha la frase, toca el micrófono y dila en voz alta en inglés.</p>
+            </div>
+            <span id="speak-counter" class="px-2.5 py-1 rounded-full bg-teal-50 text-teal-800 text-xs font-black shrink-0">1 / 10</span>
+          </div>
+
+          <div class="bg-slate-50 border border-slate-200 rounded-2xl p-4 space-y-2.5">
+            <span id="speak-level-badge" class="inline-block px-2 py-0.5 rounded-md bg-teal-600 text-white text-[10px] font-black">B3</span>
+            <div id="speak-target-en" class="text-base sm:text-lg font-black text-slate-900 leading-snug"></div>
+            <div id="speak-target-es" class="text-xs text-slate-500 font-medium"></div>
+            <div class="flex flex-wrap gap-2 pt-1">
+              <button type="button" onclick="speakCurrentTarget(1.0)" class="min-h-[42px] px-3.5 py-1.5 rounded-xl bg-indigo-600 text-white text-xs font-bold active:scale-95">🔊 Escuchar</button>
+              <button type="button" onclick="speakCurrentTarget(0.72)" class="min-h-[42px] px-3.5 py-1.5 rounded-xl bg-indigo-50 text-indigo-700 border border-indigo-200 text-xs font-bold active:scale-95">🐢 Lento</button>
+            </div>
+          </div>
+
+          <input id="speak-custom-input" type="text" placeholder="✍️ Opcional: escribe tu propia frase en inglés para probar..." class="w-full px-3 py-2.5 rounded-xl border border-slate-200 bg-slate-50 text-xs font-semibold" />
+
+          <button id="speak-mic-btn" type="button" onclick="startSpeakingPractice()" class="w-full min-h-[50px] px-4 py-3 rounded-2xl bg-teal-600 hover:bg-teal-700 text-white font-black text-sm shadow-sm active:scale-[0.99] transition">
+            🎙️ Hablar en inglés
+          </button>
+
+          <div id="speak-result-box" class="hidden bg-slate-50 border border-slate-200 rounded-2xl p-3.5 text-xs space-y-1.5"></div>
+
+          <div class="grid grid-cols-2 gap-2">
+            <button type="button" onclick="prevSpeakingPhrase()" class="min-h-[42px] rounded-xl bg-white border border-slate-200 font-bold text-xs active:scale-95">← Anterior</button>
+            <button type="button" onclick="nextSpeakingPhrase()" class="min-h-[42px] rounded-xl bg-indigo-600 text-white font-bold text-xs active:scale-95">Siguiente →</button>
+          </div>
+        </div>
+
+        <!-- 3) 🗣️ Mini-Diálogos Interactivos (Roleplay) -->
+        <div id="pro-roleplay-view" class="hidden bg-white rounded-2xl border border-slate-200 p-4 sm:p-5 space-y-3.5">
+          <div class="flex flex-wrap items-center justify-between gap-2">
+            <div>
+              <h3 class="font-extrabold text-sm sm:text-base text-slate-900">🗣️ Mini-Diálogos Interactivos</h3>
+              <p class="text-xs text-slate-500">Practica conversaciones reales con audio turno por turno.</p>
+            </div>
+            <button type="button" onclick="toggleRoleplayEs()" class="px-3 py-1.5 rounded-xl bg-amber-50 border border-amber-200 text-amber-800 text-xs font-extrabold active:scale-95">🇪🇸 Traducción</button>
+          </div>
+
+          <label class="flex items-center gap-2 bg-slate-50 border border-slate-200 rounded-xl px-3 py-2">
+            <span class="text-xs font-extrabold text-slate-500 shrink-0">🎬 Escena:</span>
+            <select id="rp-scenario-select" onchange="startRoleplay(this.value)" class="flex-1 bg-transparent text-xs font-extrabold text-slate-800 focus:outline-none"></select>
+          </label>
+
+          <div id="rp-chat-log" class="space-y-2.5 min-h-[140px]"></div>
+          <div id="rp-feedback" class="hidden"></div>
+          <div id="rp-options-box" class="space-y-2 pt-1"></div>
+        </div>
+
+        <!-- 4) 🎧 Entrenador de Oído / Dictado -->
+        <div id="pro-dictation-view" class="hidden bg-white rounded-2xl border border-slate-200 p-4 sm:p-5 space-y-3.5">
+          <div class="flex items-center justify-between gap-2">
+            <div>
+              <h3 class="font-extrabold text-sm sm:text-base text-slate-900">🎧 Entrenador de Oído (Dictado)</h3>
+              <p class="text-xs text-slate-500">Escucha la frase en inglés y escribe exactamente lo que oyes.</p>
+            </div>
+            <span id="dict-counter" class="px-2.5 py-1 rounded-full bg-indigo-50 text-indigo-700 text-xs font-black shrink-0">1 / 12</span>
+          </div>
+
+          <div class="flex flex-wrap gap-1.5">
+            <button type="button" onclick="initDictationTrainer('all')" data-dfilter="all" class="dict-filter-btn px-3 py-1.5 rounded-xl text-xs font-bold bg-indigo-600 text-white">Mixto</button>
+            <button type="button" onclick="initDictationTrainer('time')" data-dfilter="time" class="dict-filter-btn px-3 py-1.5 rounded-xl text-xs font-bold bg-slate-100 text-slate-700">La Hora</button>
+            <button type="button" onclick="initDictationTrainer('past')" data-dfilter="past" class="dict-filter-btn px-3 py-1.5 rounded-xl text-xs font-bold bg-slate-100 text-slate-700">Simple Past</button>
+            <button type="button" onclick="initDictationTrainer('b1b2')" data-dfilter="b1b2" class="dict-filter-btn px-3 py-1.5 rounded-xl text-xs font-bold bg-slate-100 text-slate-700">B1 / B2</button>
+          </div>
+
+          <div class="flex gap-2">
+            <button type="button" onclick="playDictationAudio(1.0)" class="flex-1 min-h-[48px] px-4 py-2.5 rounded-2xl bg-indigo-600 hover:bg-indigo-700 text-white font-black text-sm active:scale-95">🔊 Escuchar Frase</button>
+            <button type="button" onclick="playDictationAudio(0.7)" class="min-h-[48px] px-4 py-2.5 rounded-2xl bg-indigo-50 text-indigo-700 border border-indigo-200 font-black text-sm active:scale-95">🐢 Lento</button>
+          </div>
+
+          <input id="dict-input" type="text" placeholder="Escribe aquí en inglés lo que escuchaste..." class="w-full px-3.5 py-3 rounded-xl border border-slate-200 bg-slate-50 text-sm font-semibold" />
+
+          <div id="dict-feedback" class="hidden"></div>
+
+          <div class="grid grid-cols-2 gap-2">
+            <button type="button" onclick="checkDictationAnswer()" class="min-h-[46px] rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white font-black text-xs active:scale-95">✓ Comprobar</button>
+            <button type="button" onclick="nextDictationItem()" class="min-h-[46px] rounded-xl bg-indigo-600 hover:bg-indigo-700 text-white font-black text-xs active:scale-95">Siguiente →</button>
           </div>
         </div>
       </div>
@@ -2145,5 +2323,6 @@
   <div id="toast" class="fixed top-20 left-1/2 -translate-x-1/2 z-50 hidden bg-slate-900 text-white text-xs font-bold px-4 py-2.5 rounded-full shadow-lg"></div>
 
   <script src="/js/app.js"></script>
+  <script src="/js/pro-features.js"></script>
 </body>
 </html>

@@ -195,12 +195,14 @@ function switchPracticeSub(sub) {
     lesson: 'practice-lesson-view',
     cards: 'practice-cards-view',
     quiz: 'practice-quiz-view',
+    pro: 'practice-pro-view',
     reinforce: 'practice-reinforce-view'
   };
   const btns = {
     lesson: 'subtab-lesson',
     cards: 'subtab-cards',
     quiz: 'subtab-quiz',
+    pro: 'subtab-pro',
     reinforce: 'subtab-reinforce'
   };
   Object.keys(views).forEach(k => {
@@ -210,8 +212,8 @@ function switchPracticeSub(sub) {
     if (viewEl) viewEl.classList.toggle('hidden', !active);
     if (btnEl) {
       btnEl.className = active
-        ? `flex flex-col sm:flex-row items-center justify-center gap-0.5 sm:gap-1.5 min-h-[48px] sm:min-h-[42px] px-1 rounded-xl font-extrabold transition bg-white ${k === 'lesson' ? 'text-emerald-700' : 'text-indigo-700'} shadow-sm`
-        : 'flex flex-col sm:flex-row items-center justify-center gap-0.5 sm:gap-1.5 min-h-[48px] sm:min-h-[42px] px-1 rounded-xl font-extrabold transition text-slate-600';
+        ? `flex flex-col sm:flex-row items-center justify-center gap-0.5 sm:gap-1 min-h-[48px] sm:min-h-[42px] px-1 rounded-xl font-extrabold transition bg-white ${k === 'lesson' ? 'text-emerald-700' : k === 'pro' ? 'text-teal-700' : 'text-indigo-700'} shadow-sm`
+        : 'flex flex-col sm:flex-row items-center justify-center gap-0.5 sm:gap-1 min-h-[48px] sm:min-h-[42px] px-1 rounded-xl font-extrabold transition text-slate-600';
     }
   });
 }
@@ -1122,6 +1124,11 @@ function getAllFlashcards() {
 
 function getFilteredFlashcards() {
   const all = getAllFlashcards();
+  if (currentVocabCat === '__HARD__') {
+    const hard = state.hardCards || {};
+    const list = all.filter(c => hard[c.en]);
+    return list.length ? list : all;
+  }
   return currentVocabCat === 'Todas' ? all : all.filter(c => c.cat === currentVocabCat);
 }
 
@@ -1129,6 +1136,7 @@ function renderVocabCategories() {
   const all = getAllFlashcards();
   const counts = {};
   all.forEach(c => { counts[c.cat] = (counts[c.cat] || 0) + 1; });
+  const hardCount = Object.keys(state.hardCards || {}).length;
   const cats = ['Todas', ...Object.keys(counts)];
   const el = document.getElementById('vocab-categories');
   if (!el) return;
@@ -1136,6 +1144,7 @@ function renderVocabCategories() {
     <label class="flex items-center gap-2 bg-white border border-slate-200 rounded-xl px-3 py-2 shadow-sm">
       <span class="text-xs font-extrabold text-slate-500 shrink-0">📂 Tema:</span>
       <select onchange="selectVocabCat(this.value)" class="flex-1 bg-transparent text-xs sm:text-sm font-extrabold text-slate-800 focus:outline-none cursor-pointer">
+        ${hardCount > 0 ? `<option value="__HARD__" ${currentVocabCat === '__HARD__' ? 'selected' : ''}>🔥 Mis Difíciles (${hardCount})</option>` : ''}
         ${cats.map(c => {
           const count = c === 'Todas' ? all.length : counts[c];
           const label = c === 'Todas' ? `Todas las categorías (${count})` : `${c} (${count})`;
@@ -1160,6 +1169,10 @@ function renderVocabContent() {
   if (!cards.length) return;
   if (currentCardIndex >= cards.length) currentCardIndex = 0;
   const card = cards[currentCardIndex];
+  const micRes = document.getElementById('fc-mic-result');
+  if (micRes) { micRes.classList.add('hidden'); micRes.innerHTML = ''; }
+  const micBtn = document.getElementById('fc-mic-btn');
+  if (micBtn) micBtn.textContent = '🎙️ Pronunciar';
   document.getElementById('fc-cat').textContent = card.cat;
   document.getElementById('fc-en').textContent = card.en;
   document.getElementById('fc-pron').textContent = card.pron || '';
