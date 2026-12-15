@@ -401,6 +401,14 @@ function renderB3PastVerbs() {
             </div>
             <span class="shrink-0 text-xs">🔊</span>
           </button>
+          ${v.qEn ? `
+          <button type="button" onclick="speak('${escapeAttr(v.qEn)}')" class="w-full text-left bg-indigo-50 hover:bg-indigo-100/70 border border-indigo-200 rounded-xl px-2.5 py-2 flex items-start justify-between gap-2 active:scale-[0.99] transition">
+            <div class="min-w-0">
+              <div class="text-[11px] font-extrabold text-indigo-950">❓ ${escapeHtml(v.qEn)}</div>
+              <div class="text-[10px] text-indigo-800/80">${escapeHtml(v.qEs || '')}</div>
+            </div>
+            <span class="shrink-0 text-xs">🔊</span>
+          </button>` : ''}
         </div>
       </div>
     `;

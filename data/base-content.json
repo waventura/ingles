@@ -1643,6 +1643,72 @@
       "tip": "Combina verbos irregulares (woke up, ate, went, bought) con regulares (-ed: worked /t/, played /d/, visited /id/) y horas en formato de 12 hrs.",
       "ansEn": "Yesterday was a very productive day. First, I woke up at half past six, brushed my teeth, and drank a cup of coffee. After that, I worked on my computer and finished my tasks before noon. In the afternoon, I visited my grandmother, bought some fruit at the market, and cooked dinner. Finally, at quarter past nine, I watched a movie, called my best friend, and went to bed at ten thirty.",
       "ansEs": "Ayer fue un día muy productivo. Primero, me desperté a las seis y media, me cepillé los dientes y tomé una taza de café. Después, trabajé en mi computadora y terminé mis tareas antes del mediodía. En la tarde, visité a mi abuela, compré algo de fruta en el mercado y cociné la cena. Finalmente, a las nueve y cuarto vi una película, llamé a mi mejor amigo y me fui a dormir a las diez y media."
+    },
+    {
+      "num": 38,
+      "level": "B3",
+      "tense": "La Hora & Rutina",
+      "q": "What time do you usually wake up and go to bed?",
+      "qEs": "¿A qué hora te despiertas y te acuestas normalmente?",
+      "formula": "On weekdays, I usually wake up at [hora] and start work/class at [hora]. In the evening, I eat dinner around [hora] and go to bed at [hora]. On weekends, I don't wake up early.",
+      "keywords": [
+        {
+          "en": "at six thirty",
+          "es": "a las 6:30"
+        },
+        {
+          "en": "quarter past seven",
+          "es": "7:15"
+        },
+        {
+          "en": "around noon",
+          "es": "alrededor del mediodía"
+        },
+        {
+          "en": "quarter to ten",
+          "es": "9:45"
+        },
+        {
+          "en": "on weekdays",
+          "es": "entre semana"
+        }
+      ],
+      "tip": "Siempre usa la preposición \"at\" antes de una hora exacta (at 6:30, at noon, at midnight).",
+      "ansEn": "On weekdays, I usually wake up at half past six and take a quick shower. I leave home at quarter past seven and start my day at eight o'clock. In the afternoon, I have lunch around noon. Finally, I eat dinner at seven o'clock and go to bed at quarter to ten. On weekends, I don't wake up early; I sleep until nine o'clock.",
+      "ansEs": "Entre semana normalmente me despierto a las seis y media y tomo una ducha rápida. Salgo de casa a las siete y cuarto y empiezo mi día a las ocho en punto. En la tarde almuerzo alrededor del mediodía. Finalmente ceno a las siete en punto y me acuesto a las diez menos cuarto. Los fines de semana no me despierto temprano; duermo hasta las nueve."
+    },
+    {
+      "num": 39,
+      "level": "B3",
+      "tense": "Simple Past (Fin de semana)",
+      "q": "Tell me about your last weekend.",
+      "qEs": "Cuéntame sobre tu último fin de semana.",
+      "formula": "Last weekend was [adjetivo]. On Saturday, I [verbo pasado] and [verbo pasado]. I didn't [verbo base]. On Sunday, I visited [persona/lugar] and we [verbo pasado].",
+      "keywords": [
+        {
+          "en": "last weekend",
+          "es": "el fin de semana pasado"
+        },
+        {
+          "en": "went out",
+          "es": "salí"
+        },
+        {
+          "en": "didn't work",
+          "es": "no trabajé"
+        },
+        {
+          "en": "visited",
+          "es": "visité (/id/)"
+        },
+        {
+          "en": "spent time",
+          "es": "pasé tiempo"
+        }
+      ],
+      "tip": "Incluye al menos una oración negativa con \"didn't + verbo base\" (I didn't work / I didn't wake up early) para demostrar dominio del pasado.",
+      "ansEn": "Last weekend was really relaxing. On Saturday morning, I didn't wake up early; I slept until nine o'clock. After that, I cleaned my room, bought groceries, and cooked lunch at home. In the evening, I met my friends and we watched a great movie. On Sunday, I visited my family, we ate together at noon, and I didn't work at all.",
+      "ansEs": "El fin de semana pasado fue muy relajante. El sábado por la mañana no me desperté temprano; dormí hasta las nueve en punto. Después limpié mi cuarto, compré víveres y cociné el almuerzo en casa. Por la noche me reuní con mis amigos y vimos una gran película. El domingo visité a mi familia, comimos juntos al mediodía y no trabajé nada."
     }
   ],
   "baseFlashcards": [
@@ -2490,6 +2556,118 @@
       "es": "Aprender de memoria",
       "ex": "You need to learn irregular verbs by heart.",
       "exEs": "Necesitas aprender los verbos irregulares de memoria."
+    },
+    {
+      "cat": "Simple Past (B3)",
+      "en": "Went",
+      "pron": "/uent/",
+      "es": "Fue / Fui (pasado de Go)",
+      "ex": "She went to the supermarket at noon.",
+      "exEs": "Ella fue al supermercado al mediodía.",
+      "uses": [
+        "Negativo: She didn't go to the party.",
+        "Pregunta: Where did you go yesterday?"
+      ]
+    },
+    {
+      "cat": "Simple Past (B3)",
+      "en": "Saw",
+      "pron": "/so/",
+      "es": "Vio / Vi (pasado de See)",
+      "ex": "I saw my best friend at the mall.",
+      "exEs": "Vi a mi mejor amigo en el centro comercial.",
+      "uses": [
+        "Negativo: We didn't see the movie.",
+        "Pregunta: Did you see my keys?"
+      ]
+    },
+    {
+      "cat": "Simple Past (B3)",
+      "en": "Made",
+      "pron": "/meid/",
+      "es": "Hizo / Preparó (pasado de Make)",
+      "ex": "My mom made pancakes this morning.",
+      "exEs": "Mi mamá preparó panqueques esta mañana.",
+      "uses": [
+        "Negativo: I didn't make any mistakes.",
+        "Pregunta: Did you make coffee?"
+      ]
+    },
+    {
+      "cat": "Simple Past (B3)",
+      "en": "Took",
+      "pron": "/tuk/",
+      "es": "Tomó / Llevó (pasado de Take)",
+      "ex": "She took a shower at seven o'clock.",
+      "exEs": "Ella se duchó a las siete en punto.",
+      "uses": [
+        "Negativo: We didn't take a taxi.",
+        "Pregunta: How long did it take?"
+      ]
+    },
+    {
+      "cat": "Simple Past (B3)",
+      "en": "Left",
+      "pron": "/left/",
+      "es": "Salió / Dejó (pasado de Leave)",
+      "ex": "We left the office at five thirty.",
+      "exEs": "Salimos de la oficina a las 5:30.",
+      "uses": [
+        "Negativo: He didn't leave his keys here.",
+        "Pregunta: What time did you leave home?"
+      ]
+    },
+    {
+      "cat": "Simple Past (B3)",
+      "en": "Met",
+      "pron": "/met/",
+      "es": "Conoció / Se reunió (pasado de Meet)",
+      "ex": "I met my coworkers for lunch.",
+      "exEs": "Me reuní con mis compañeros para almorzar.",
+      "uses": [
+        "Negativo: We didn't meet the manager.",
+        "Pregunta: Where did you meet him?"
+      ]
+    },
+    {
+      "cat": "Simple Past (B3)",
+      "en": "Spoke",
+      "pron": "/spouk/",
+      "es": "Habló / Hablé (pasado de Speak)",
+      "ex": "I spoke English with a tourist.",
+      "exEs": "Hablé inglés con un turista.",
+      "uses": [
+        "Negativo: She didn't speak in the meeting.",
+        "Pregunta: Did you speak with the teacher?"
+      ]
+    },
+    {
+      "cat": "Simple Past (B3)",
+      "en": "Read (past)",
+      "pron": "/red/",
+      "es": "Leyó / Leí (se escribe igual, suena /red/)",
+      "ex": "I read two chapters before sleeping.",
+      "exEs": "Leí dos capítulos antes de dormir.",
+      "uses": [
+        "Negativo: He didn't read (/riid/) the email.",
+        "Pregunta: Did you read (/riid/) the story?"
+      ]
+    },
+    {
+      "cat": "La Hora (B3)",
+      "en": "At noon",
+      "pron": "/at nun/",
+      "es": "Al mediodía (12:00 PM)",
+      "ex": "We ate lunch together at noon.",
+      "exEs": "Almorzamos juntos al mediodía."
+    },
+    {
+      "cat": "La Hora (B3)",
+      "en": "On time / Sharp",
+      "pron": "/on taim - sharp/",
+      "es": "A tiempo / En punto (exacto)",
+      "ex": "The class starts at eight o'clock sharp.",
+      "exEs": "La clase empieza a las ocho en punto exactas."
     }
   ],
   "quizBank": [
@@ -3296,6 +3474,78 @@
       "ans": 1,
       "exp": "Los pasados irregulares son: Wake → Woke, Catch → Caught, Buy → Bought.",
       "es": "\"Despertó / Tomó (atrapó) / Compró.\""
+    },
+    {
+      "level": "B3",
+      "q": "Elige la forma negativa correcta con el verbo To Be en pasado:",
+      "opts": [
+        "I didn't was late yesterday.",
+        "I wasn't late yesterday.",
+        "I not was late yesterday."
+      ],
+      "ans": 1,
+      "exp": "El verbo To Be en pasado (was/were) NUNCA usa didn't; su negativo es wasn't / weren't.",
+      "es": "\"No llegué tarde ayer.\""
+    },
+    {
+      "level": "B3",
+      "q": "¿Cómo se pregunta correctamente en Simple Past?",
+      "opts": [
+        "Did you went to work yesterday?",
+        "Did you go to work yesterday?",
+        "Do you went to work yesterday?"
+      ],
+      "ans": 1,
+      "exp": "En preguntas con \"Did\", el verbo principal siempre va en forma base: Did you go...?",
+      "es": "\"¿Fuiste al trabajo ayer?\""
+    },
+    {
+      "level": "B3",
+      "q": "¿Cómo se dice la hora 7:05 con el método digital?",
+      "opts": [
+        "Seven five",
+        "Seven oh-five",
+        "Five to seven"
+      ],
+      "ans": 1,
+      "exp": "Para minutos del :01 al :09 en método digital, el cero se pronuncia \"oh\": Seven oh-five.",
+      "es": "\"Las siete y cinco.\""
+    },
+    {
+      "level": "B3",
+      "q": "¿Qué hora es \"A quarter to ten\"?",
+      "opts": [
+        "10:15",
+        "9:45",
+        "10:45"
+      ],
+      "ans": 1,
+      "exp": "\"A quarter to ten\" significa que faltan 15 minutos para las 10, es decir 9:45.",
+      "es": "\"Un cuarto para las diez (9:45).\""
+    },
+    {
+      "level": "B3",
+      "q": "¿Qué preposición se usa siempre antes de una hora exacta? \"The meeting starts ___ 9:00 AM.\"",
+      "opts": [
+        "in",
+        "on",
+        "at"
+      ],
+      "ans": 2,
+      "exp": "Con horas exactas, noon y midnight siempre usamos \"at\": at 9:00 AM, at noon, at midnight.",
+      "es": "\"La reunión empieza a las 9:00 AM.\""
+    },
+    {
+      "level": "B3",
+      "q": "¿Cuál es el pasado simple de \"Leave\", \"Meet\" y \"Speak\"?",
+      "opts": [
+        "Left / Met / Spoke",
+        "Leaved / Meeted / Speaked",
+        "Leave / Meet / Spoken"
+      ],
+      "ans": 0,
+      "exp": "Son verbos irregulares: Leave → Left, Meet → Met, Speak → Spoke.",
+      "es": "\"Salió / Conoció / Habló.\""
     }
   ],
   "homework": {
@@ -3940,6 +4190,71 @@
         ],
         "hint": "Drink es un verbo irregular en pasado simple.",
         "exp": "El pasado simple irregular de drink es drank."
+      },
+      {
+        "level": "B3",
+        "topic": "Simple Past (To Be -)",
+        "sentence": "Mark ___ at home yesterday morning; he was at the office.",
+        "answer": "wasn't",
+        "options": [
+          "didn't",
+          "wasn't",
+          "weren't"
+        ],
+        "hint": "To Be en pasado con he/she/it no usa didn't.",
+        "exp": "El negativo de was es wasn't (Mark wasn't at home)."
+      },
+      {
+        "level": "B3",
+        "topic": "Simple Past (?)",
+        "sentence": "Did you ___ your homework last night?",
+        "answer": "finish",
+        "options": [
+          "finished",
+          "finish",
+          "finishing"
+        ],
+        "hint": "Después de Did el verbo va en forma base.",
+        "exp": "Con Did el verbo vuelve a su forma base: Did you finish...?"
+      },
+      {
+        "level": "B3",
+        "topic": "La Hora (Preposición)",
+        "sentence": "We watched a movie ___ 8:00 PM last night.",
+        "answer": "at",
+        "options": [
+          "in",
+          "on",
+          "at"
+        ],
+        "hint": "Preposición para horas exactas.",
+        "exp": "Siempre usamos \"at\" con horas exactas: at 8:00 PM."
+      },
+      {
+        "level": "B3",
+        "topic": "Simple Past (Irregular)",
+        "sentence": "I ___ my best friend at the mall yesterday.",
+        "answer": "saw",
+        "options": [
+          "seed",
+          "saw",
+          "seen"
+        ],
+        "hint": "Pasado simple irregular de see.",
+        "exp": "El pasado simple de see es saw."
+      },
+      {
+        "level": "B3",
+        "topic": "Simple Past (-)",
+        "sentence": "We didn't ___ to the party because we were tired.",
+        "answer": "go",
+        "options": [
+          "went",
+          "go",
+          "gone"
+        ],
+        "hint": "Después de didn't el verbo va en forma base.",
+        "exp": "Con didn't el verbo vuelve a forma base: didn't go."
       }
     ],
     "miniChallenges": [
@@ -4351,6 +4666,76 @@
           "seven."
         ],
         "exp": "Quarter past seven = 7:15. Arrived se pronuncia /a-ráivd/ sin sílaba extra."
+      },
+      {
+        "level": "B3",
+        "topic": "Simple Past (?)",
+        "promptEs": "Ordena: \"¿Te despertaste temprano ayer?\"",
+        "words": [
+          "Did",
+          "you",
+          "wake",
+          "up",
+          "early",
+          "yesterday?"
+        ],
+        "exp": "Pregunta en pasado: Did + sujeto + verbo base + complemento."
+      },
+      {
+        "level": "B3",
+        "topic": "Simple Past (-)",
+        "promptEs": "Ordena: \"No trabajé el domingo pasado.\"",
+        "words": [
+          "I",
+          "didn't",
+          "work",
+          "last",
+          "Sunday."
+        ],
+        "exp": "Negativo: Sujeto + didn't + verbo base (work)."
+      },
+      {
+        "level": "B3",
+        "topic": "Simple Past (To Be -)",
+        "promptEs": "Ordena: \"No llegué tarde a clase.\"",
+        "words": [
+          "I",
+          "wasn't",
+          "late",
+          "for",
+          "class."
+        ],
+        "exp": "Con To Be en pasado usamos wasn't / weren't (nunca didn't)."
+      },
+      {
+        "level": "B3",
+        "topic": "La Hora (B3)",
+        "promptEs": "Ordena: \"La clase empieza a las ocho y media.\"",
+        "words": [
+          "The",
+          "class",
+          "starts",
+          "at",
+          "half",
+          "past",
+          "eight."
+        ],
+        "exp": "Usamos \"at\" antes de la hora: at half past eight (8:30)."
+      },
+      {
+        "level": "B3",
+        "topic": "Simple Past (+)",
+        "promptEs": "Ordena: \"Ella tomó un taxi a las seis en punto.\"",
+        "words": [
+          "She",
+          "took",
+          "a",
+          "taxi",
+          "at",
+          "six",
+          "o'clock."
+        ],
+        "exp": "Pasado irregular de take = took. Hora exacta con at."
       }
     ]
   },
@@ -6310,7 +6695,9 @@
       "posEn": "I was very tired yesterday.",
       "posEs": "Estuve muy cansado ayer.",
       "negEn": "I wasn't late for class.",
-      "negEs": "No llegué tarde a clase."
+      "negEs": "No llegué tarde a clase.",
+      "qEn": "Were you at home yesterday?",
+      "qEs": "¿Estuviste en casa ayer?"
     },
     {
       "base": "wake up",
@@ -6321,7 +6708,9 @@
       "posEn": "I woke up at half past six.",
       "posEs": "Me desperté a las 6:30.",
       "negEn": "I didn't wake up early on Sunday.",
-      "negEs": "No me desperté temprano el domingo."
+      "negEs": "No me desperté temprano el domingo.",
+      "qEn": "Did you wake up early today?",
+      "qEs": "¿Te despertaste temprano hoy?"
     },
     {
       "base": "go",
@@ -6332,7 +6721,9 @@
       "posEn": "She went to the supermarket at noon.",
       "posEs": "Ella fue al supermercado al mediodía.",
       "negEn": "She didn't go to the party last night.",
-      "negEs": "Ella no fue a la fiesta anoche."
+      "negEs": "Ella no fue a la fiesta anoche.",
+      "qEn": "Where did you go last weekend?",
+      "qEs": "¿A dónde fuiste el fin de semana pasado?"
     },
     {
       "base": "come",
@@ -6343,7 +6734,9 @@
       "posEn": "He came to my house yesterday.",
       "posEs": "Él vino a mi casa ayer.",
       "negEn": "He didn't come to the meeting.",
-      "negEs": "Él no vino a la reunión."
+      "negEs": "Él no vino a la reunión.",
+      "qEn": "Did he come to class yesterday?",
+      "qEs": "¿Vino él a clase ayer?"
     },
     {
       "base": "eat",
@@ -6354,7 +6747,9 @@
       "posEn": "We ate chicken salad for lunch.",
       "posEs": "Comimos ensalada de pollo en el almuerzo.",
       "negEn": "They didn't eat breakfast at home.",
-      "negEs": "No desayunaron en casa."
+      "negEs": "No desayunaron en casa.",
+      "qEn": "What did you eat for lunch?",
+      "qEs": "¿Qué comiste en el almuerzo?"
     },
     {
       "base": "drink",
@@ -6365,7 +6760,9 @@
       "posEn": "She drank a cup of coffee before class.",
       "posEs": "Ella tomó una taza de café antes de clase.",
       "negEn": "I didn't drink soda yesterday.",
-      "negEs": "No tomé refresco ayer."
+      "negEs": "No tomé refresco ayer.",
+      "qEn": "Did you drink coffee this morning?",
+      "qEs": "¿Tomaste café esta mañana?"
     },
     {
       "base": "buy",
@@ -6376,7 +6773,9 @@
       "posEn": "He bought a new notebook for class.",
       "posEs": "Compró un cuaderno nuevo para clase.",
       "negEn": "She didn't buy the tickets at noon.",
-      "negEs": "Ella no compró los boletos al mediodía."
+      "negEs": "Ella no compró los boletos al mediodía.",
+      "qEn": "What did you buy at the store?",
+      "qEs": "¿Qué compraste en la tienda?"
     },
     {
       "base": "catch",
@@ -6387,7 +6786,9 @@
       "posEn": "Mark caught the bus at quarter to seven.",
       "posEs": "Mark tomó el autobús a las 6:45.",
       "negEn": "I didn't catch the early train.",
-      "negEs": "No alcancé el tren temprano."
+      "negEs": "No alcancé el tren temprano.",
+      "qEn": "Did you catch the bus on time?",
+      "qEs": "¿Tomaste el autobús a tiempo?"
     },
     {
       "base": "sleep",
@@ -6398,7 +6799,9 @@
       "posEn": "I slept eight hours last night.",
       "posEs": "Dormí ocho horas anoche.",
       "negEn": "He didn't sleep well yesterday.",
-      "negEs": "Él no durmió bien ayer."
+      "negEs": "Él no durmió bien ayer.",
+      "qEn": "How many hours did you sleep last night?",
+      "qEs": "¿Cuántas horas dormiste anoche?"
     },
     {
       "base": "have",
@@ -6409,7 +6812,9 @@
       "posEn": "We had a great time at the beach.",
       "posEs": "Pasamos un gran momento en la playa.",
       "negEn": "I didn't have enough time to finish.",
-      "negEs": "No tuve suficiente tiempo para terminar."
+      "negEs": "No tuve suficiente tiempo para terminar.",
+      "qEn": "Did you have a good day yesterday?",
+      "qEs": "¿Tuviste un buen día ayer?"
     },
     {
       "base": "do",
@@ -6420,7 +6825,9 @@
       "posEn": "I did my English homework last night.",
       "posEs": "Hice mi tarea de inglés anoche.",
       "negEn": "He didn't do the exercises yesterday.",
-      "negEs": "Él no hizo los ejercicios ayer."
+      "negEs": "Él no hizo los ejercicios ayer.",
+      "qEn": "What did you do yesterday afternoon?",
+      "qEs": "¿Qué hiciste ayer por la tarde?"
     },
     {
       "base": "make",
@@ -6431,7 +6838,9 @@
       "posEn": "My mom made pancakes this morning.",
       "posEs": "Mi mamá preparó panqueques esta mañana.",
       "negEn": "I didn't make any mistakes on the test.",
-      "negEs": "No cometí ningún error en el examen."
+      "negEs": "No cometí ningún error en el examen.",
+      "qEn": "Did you make dinner last night?",
+      "qEs": "¿Preparaste la cena anoche?"
     },
     {
       "base": "take",
@@ -6442,7 +6851,9 @@
       "posEn": "She took a shower at seven o'clock.",
       "posEs": "Ella se duchó a las siete en punto.",
       "negEn": "We didn't take a taxi to work.",
-      "negEs": "No tomamos un taxi al trabajo."
+      "negEs": "No tomamos un taxi al trabajo.",
+      "qEn": "Did you take a bus or a taxi?",
+      "qEs": "¿Tomaste un autobús o un taxi?"
     },
     {
       "base": "give",
@@ -6453,7 +6864,9 @@
       "posEn": "The teacher gave us a lot of examples.",
       "posEs": "El profesor nos dio muchos ejemplos.",
       "negEn": "He didn't give me his phone number.",
-      "negEs": "Él no me dio su número de teléfono."
+      "negEs": "Él no me dio su número de teléfono.",
+      "qEn": "Did she give you the homework?",
+      "qEs": "¿Te dio ella la tarea?"
     },
     {
       "base": "get",
@@ -6464,7 +6877,9 @@
       "posEn": "I got home at six fifteen.",
       "posEs": "Llegué a casa a las 6:15.",
       "negEn": "She didn't get my message yesterday.",
-      "negEs": "Ella no recibió mi mensaje ayer."
+      "negEs": "Ella no recibió mi mensaje ayer.",
+      "qEn": "What time did you get home?",
+      "qEs": "¿A qué hora llegaste a casa?"
     },
     {
       "base": "see",
@@ -6475,7 +6890,9 @@
       "posEn": "I saw my best friend at the mall.",
       "posEs": "Vi a mi mejor amigo en el centro comercial.",
       "negEn": "We didn't see the movie last week.",
-      "negEs": "No vimos la película la semana pasada."
+      "negEs": "No vimos la película la semana pasada.",
+      "qEn": "Did you see your friends last weekend?",
+      "qEs": "¿Viste a tus amigos el fin de semana pasado?"
     },
     {
       "base": "say",
@@ -6486,7 +6903,9 @@
       "posEn": "She said hello to everyone.",
       "posEs": "Ella saludó a todos.",
       "negEn": "He didn't say anything about the trip.",
-      "negEs": "Él no dijo nada sobre el viaje."
+      "negEs": "Él no dijo nada sobre el viaje.",
+      "qEn": "What did the teacher say?",
+      "qEs": "¿Qué dijo el profesor?"
     },
     {
       "base": "tell",
@@ -6497,7 +6916,9 @@
       "posEn": "My friend told me a funny story.",
       "posEs": "Mi amigo me contó una historia graciosa.",
       "negEn": "They didn't tell me the time.",
-      "negEs": "No me dijeron la hora."
+      "negEs": "No me dijeron la hora.",
+      "qEn": "Did he tell you the news?",
+      "qEs": "¿Te contó él las noticias?"
     },
     {
       "base": "speak",
@@ -6508,7 +6929,9 @@
       "posEn": "I spoke English with a tourist.",
       "posEs": "Hablé inglés con un turista.",
       "negEn": "She didn't speak during the meeting.",
-      "negEs": "Ella no habló durante la reunión."
+      "negEs": "Ella no habló durante la reunión.",
+      "qEn": "Did you speak English in class?",
+      "qEs": "¿Hablaste inglés en clase?"
     },
     {
       "base": "write",
@@ -6519,7 +6942,9 @@
       "posEn": "Mark wrote several emails at work.",
       "posEs": "Mark escribió varios correos en el trabajo.",
       "negEn": "I didn't write down the address.",
-      "negEs": "No anoté la dirección."
+      "negEs": "No anoté la dirección.",
+      "qEn": "Did you write the email yesterday?",
+      "qEs": "¿Escribiste el correo ayer?"
     },
     {
       "base": "read",
@@ -6530,7 +6955,9 @@
       "posEn": "I read two chapters before sleeping.",
       "posEs": "Leí dos capítulos antes de dormir.",
       "negEn": "He didn't read the instructions carefully.",
-      "negEs": "Él no leyó las instrucciones con cuidado."
+      "negEs": "Él no leyó las instrucciones con cuidado.",
+      "qEn": "Did you read the story before class?",
+      "qEs": "¿Leíste la historia antes de clase?"
     },
     {
       "base": "feel",
@@ -6541,7 +6968,9 @@
       "posEn": "She felt happy after the exam.",
       "posEs": "Ella se sintió feliz después del examen.",
       "negEn": "I didn't feel tired this morning.",
-      "negEs": "No me sentí cansado esta mañana."
+      "negEs": "No me sentí cansado esta mañana.",
+      "qEn": "How did you feel after the test?",
+      "qEs": "¿Cómo te sentiste después del examen?"
     },
     {
       "base": "leave",
@@ -6552,7 +6981,9 @@
       "posEn": "We left the office at five thirty.",
       "posEs": "Salimos de la oficina a las 5:30.",
       "negEn": "He didn't leave his keys on the table.",
-      "negEs": "Él no dejó sus llaves en la mesa."
+      "negEs": "Él no dejó sus llaves en la mesa.",
+      "qEn": "What time did you leave work?",
+      "qEs": "¿A qué hora saliste del trabajo?"
     },
     {
       "base": "meet",
@@ -6563,7 +6994,9 @@
       "posEn": "I met my coworkers for lunch.",
       "posEs": "Me reuní con mis compañeros para almorzar.",
       "negEn": "We didn't meet the new manager yet.",
-      "negEs": "Aún no conocimos al nuevo gerente."
+      "negEs": "Aún no conocimos al nuevo gerente.",
+      "qEn": "Where did you meet your friends?",
+      "qEs": "¿Dónde te reuniste con tus amigos?"
     },
     {
       "base": "drive",
@@ -6574,7 +7007,9 @@
       "posEn": "My dad drove to the airport early.",
       "posEs": "Mi papá manejó al aeropuerto temprano.",
       "negEn": "I didn't drive because of the traffic.",
-      "negEs": "No manejé por el tráfico."
+      "negEs": "No manejé por el tráfico.",
+      "qEn": "Did you drive to work this morning?",
+      "qEs": "¿Manejaste al trabajo esta mañana?"
     },
     {
       "base": "spend",
@@ -6585,7 +7020,9 @@
       "posEn": "We spent the weekend with family.",
       "posEs": "Pasamos el fin de semana en familia.",
       "negEn": "She didn't spend much money yesterday.",
-      "negEs": "Ella no gastó mucho dinero ayer."
+      "negEs": "Ella no gastó mucho dinero ayer.",
+      "qEn": "How did you spend your weekend?",
+      "qEs": "¿Cómo pasaste tu fin de semana?"
     },
     {
       "base": "think",
@@ -6596,7 +7033,9 @@
       "posEn": "I thought the class was at eight.",
       "posEs": "Pensé que la clase era a las ocho.",
       "negEn": "He didn't think about that option.",
-      "negEs": "Él no pensó en esa opción."
+      "negEs": "Él no pensó en esa opción.",
+      "qEn": "What did you think about the movie?",
+      "qEs": "¿Qué pensaste de la película?"
     },
     {
       "base": "know",
@@ -6607,7 +7046,9 @@
       "posEn": "She knew all the answers in the quiz.",
       "posEs": "Ella sabía todas las respuestas del quiz.",
       "negEn": "I didn't know the exact time.",
-      "negEs": "No sabía la hora exacta."
+      "negEs": "No sabía la hora exacta.",
+      "qEn": "Did you know the answer?",
+      "qEs": "¿Sabías la respuesta?"
     },
     {
       "base": "work",
@@ -6619,7 +7060,9 @@
       "posEn": "Mark worked on a report all morning.",
       "posEs": "Mark trabajó en un informe toda la mañana.",
       "negEn": "I didn't work on Sunday.",
-      "negEs": "No trabajé el domingo."
+      "negEs": "No trabajé el domingo.",
+      "qEn": "Did you work late yesterday?",
+      "qEs": "¿Trabajaste hasta tarde ayer?"
     },
     {
       "base": "watch",
@@ -6631,7 +7074,9 @@
       "posEn": "We watched a movie at 8:00 pm.",
       "posEs": "Vimos una película a las 8:00 pm.",
       "negEn": "She didn't watch TV last night.",
-      "negEs": "Ella no vio televisión anoche."
+      "negEs": "Ella no vio televisión anoche.",
+      "qEn": "What movie did you watch last night?",
+      "qEs": "¿Qué película viste anoche?"
     },
     {
       "base": "cook",
@@ -6643,7 +7088,9 @@
       "posEn": "He cooked a simple dinner at home.",
       "posEs": "Él cocinó una cena sencilla en casa.",
       "negEn": "We didn't cook because we ordered pizza.",
-      "negEs": "No cocinamos porque pedimos pizza."
+      "negEs": "No cocinamos porque pedimos pizza.",
+      "qEn": "What did you cook for dinner?",
+      "qEs": "¿Qué cocinaste para la cena?"
     },
     {
       "base": "finish",
@@ -6655,7 +7102,9 @@
       "posEn": "You finished your presentation early.",
       "posEs": "Terminaste tu presentación temprano.",
       "negEn": "They didn't finish the project on time.",
-      "negEs": "No terminaron el proyecto a tiempo."
+      "negEs": "No terminaron el proyecto a tiempo.",
+      "qEn": "Did you finish your homework on time?",
+      "qEs": "¿Terminaste tu tarea a tiempo?"
     },
     {
       "base": "call",
@@ -6667,7 +7116,9 @@
       "posEn": "I called my mom at quarter past six.",
       "posEs": "Llamé a mi mamá a las 6:15.",
       "negEn": "You didn't call me at five o'clock.",
-      "negEs": "No me llamaste a las cinco en punto."
+      "negEs": "No me llamaste a las cinco en punto.",
+      "qEn": "Did you call your mom yesterday?",
+      "qEs": "¿Llamaste a tu mamá ayer?"
     },
     {
       "base": "clean",
@@ -6679,7 +7130,9 @@
       "posEn": "She cleaned her room yesterday afternoon.",
       "posEs": "Ella limpió su cuarto ayer por la tarde.",
       "negEn": "He didn't clean the kitchen last night.",
-      "negEs": "Él no limpió la cocina anoche."
+      "negEs": "Él no limpió la cocina anoche.",
+      "qEn": "Did you clean your room on Saturday?",
+      "qEs": "¿Limpiaste tu cuarto el sábado?"
     },
     {
       "base": "play",
@@ -6691,7 +7144,9 @@
       "posEn": "They played soccer after school.",
       "posEs": "Jugaron fútbol después de clases.",
       "negEn": "I didn't play video games yesterday.",
-      "negEs": "No jugué videojuegos ayer."
+      "negEs": "No jugué videojuegos ayer.",
+      "qEn": "Did you play soccer last weekend?",
+      "qEs": "¿Jugaste fútbol el fin de semana pasado?"
     },
     {
       "base": "arrive",
@@ -6703,7 +7158,9 @@
       "posEn": "They arrived at the station at 7:15.",
       "posEs": "Llegaron a la estación a las 7:15.",
       "negEn": "The bus didn't arrive on time.",
-      "negEs": "El autobús no llegó a tiempo."
+      "negEs": "El autobús no llegó a tiempo.",
+      "qEn": "What time did they arrive at the station?",
+      "qEs": "¿A qué hora llegaron a la estación?"
     },
     {
       "base": "visit",
@@ -6715,7 +7172,9 @@
       "posEn": "I visited my grandmother yesterday.",
       "posEs": "Visité a mi abuela ayer.",
       "negEn": "We didn't visit the museum last week.",
-      "negEs": "No visitamos el museo la semana pasada."
+      "negEs": "No visitamos el museo la semana pasada.",
+      "qEn": "Who did you visit last Sunday?",
+      "qEs": "¿A quién visitaste el domingo pasado?"
     },
     {
       "base": "start",
@@ -6727,7 +7186,9 @@
       "posEn": "The class started at half past eight.",
       "posEs": "La clase empezó a las 8:30.",
       "negEn": "It didn't start raining until noon.",
-      "negEs": "No empezó a llover hasta el mediodía."
+      "negEs": "No empezó a llover hasta el mediodía.",
+      "qEn": "What time did the class start?",
+      "qEs": "¿A qué hora empezó la clase?"
     },
     {
       "base": "need",
@@ -6739,7 +7200,9 @@
       "posEn": "I needed extra practice for the exam.",
       "posEs": "Necesité práctica extra para el examen.",
       "negEn": "She didn't need any help.",
-      "negEs": "Ella no necesitó ayuda."
+      "negEs": "Ella no necesitó ayuda.",
+      "qEn": "Did you need help with the exercise?",
+      "qEs": "¿Necesitaste ayuda con el ejercicio?"
     },
     {
       "base": "want",
@@ -6751,7 +7214,9 @@
       "posEn": "He wanted to buy a new jacket.",
       "posEs": "Él quería comprar una chaqueta nueva.",
       "negEn": "We didn't want to stay until midnight.",
-      "negEs": "No quisimos quedarnos hasta medianoche."
+      "negEs": "No quisimos quedarnos hasta medianoche.",
+      "qEn": "Did you want to go to the party?",
+      "qEs": "¿Querías ir a la fiesta?"
     }
   ]
 }
