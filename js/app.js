@@ -343,6 +343,70 @@ function toggleB3ReadingEs() {
   document.getElementById('b3-reading-es')?.classList.toggle('hidden');
 }
 
+let currentB3VerbFilter = 'all';
+
+function setB3VerbFilter(f) {
+  currentB3VerbFilter = f || 'all';
+  document.querySelectorAll('.b3vfilter-btn').forEach(btn => {
+    const active = btn.dataset.b3vfilter === currentB3VerbFilter;
+    btn.className = active
+      ? 'b3vfilter-btn px-3 py-1.5 rounded-xl text-xs font-bold bg-indigo-600 text-white'
+      : 'b3vfilter-btn px-3 py-1.5 rounded-xl text-xs font-bold bg-slate-100 text-slate-700';
+  });
+  renderB3PastVerbs();
+}
+
+function renderB3PastVerbs() {
+  const el = document.getElementById('b3-past-verbs-list');
+  if (!el) return;
+  const verbs = BASE_DATA.b3PastVerbs || [];
+  const q = (document.getElementById('b3-verb-search')?.value || '').trim().toLowerCase();
+  const filtered = verbs.filter(v => {
+    if (currentB3VerbFilter !== 'all' && v.type !== currentB3VerbFilter) return false;
+    if (!q) return true;
+    return [v.base, v.past, v.es, v.posEn, v.negEn].some(s => (s || '').toLowerCase().includes(q));
+  });
+
+  if (!filtered.length) {
+    el.innerHTML = `<div class="sm:col-span-2 text-center py-4 text-xs text-slate-400 font-bold">No se encontraron verbos con "${escapeHtml(q)}".</div>`;
+    return;
+  }
+
+  el.innerHTML = filtered.map(v => {
+    const isIrreg = v.type === 'irregular';
+    const badge = isIrreg
+      ? `<span class="px-2 py-0.5 rounded-md bg-purple-100 text-purple-800 text-[10px] font-black">Irregular</span>`
+      : `<span class="px-2 py-0.5 rounded-md bg-sky-100 text-sky-800 text-[10px] font-black">Regular ${escapeHtml(v.edSound || '-ed')}</span>`;
+    return `
+      <div class="bg-slate-50 border border-slate-200 rounded-2xl p-3 space-y-2">
+        <div class="flex items-start justify-between gap-2">
+          <button type="button" onclick="speak('${escapeAttr(v.base + '. ' + v.past + '.')}')" class="text-left min-w-0 active:scale-[0.99]">
+            <div class="font-black text-sm text-slate-900">${escapeHtml(v.base)} → <span class="text-indigo-700">${escapeHtml(v.past)}</span> 🔊</div>
+            <div class="text-[11px] text-slate-500"><span class="font-mono text-slate-400">${escapeHtml(v.pron || '')}</span> • ${escapeHtml(v.es)}</div>
+          </button>
+          <div class="shrink-0">${badge}</div>
+        </div>
+        <div class="space-y-1.5">
+          <button type="button" onclick="speak('${escapeAttr(v.posEn)}')" class="w-full text-left bg-emerald-50 hover:bg-emerald-100/70 border border-emerald-200 rounded-xl px-2.5 py-2 flex items-start justify-between gap-2 active:scale-[0.99] transition">
+            <div class="min-w-0">
+              <div class="text-[11px] font-extrabold text-emerald-950">✅ ${escapeHtml(v.posEn)}</div>
+              <div class="text-[10px] text-emerald-800/80">${escapeHtml(v.posEs)}</div>
+            </div>
+            <span class="shrink-0 text-xs">🔊</span>
+          </button>
+          <button type="button" onclick="speak('${escapeAttr(v.negEn)}')" class="w-full text-left bg-rose-50 hover:bg-rose-100/70 border border-rose-200 rounded-xl px-2.5 py-2 flex items-start justify-between gap-2 active:scale-[0.99] transition">
+            <div class="min-w-0">
+              <div class="text-[11px] font-extrabold text-rose-950">❌ ${escapeHtml(v.negEn)}</div>
+              <div class="text-[10px] text-rose-800/80">${escapeHtml(v.negEs)}</div>
+            </div>
+            <span class="shrink-0 text-xs">🔊</span>
+          </button>
+        </div>
+      </div>
+    `;
+  }).join('');
+}
+
 function switchReinforceSub(sub) {
   const views = {
     builder: 'ref-builder-view',
@@ -2845,6 +2909,7 @@ function renderAllDynamic() {
   renderRoutineVerbsAndSongVocab();
   renderB2Extra();
   renderCefrModules();
+  renderB3PastVerbs();
   renderHomeworkScript();
   renderHomeworkAudios();
   updateTimerDisplay();

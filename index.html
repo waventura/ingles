@@ -1599,6 +1599,26 @@
           </div>
         </details>
 
+        <!-- Diccionario Interactivo: 40 Verbos en Pasado Simple (+ / - / Ejemplos) -->
+        <details open class="bg-white rounded-2xl border-2 border-indigo-200 shadow-sm overflow-hidden">
+          <summary class="p-4 flex items-center justify-between cursor-pointer select-none min-h-[54px] bg-indigo-50/60">
+            <div class="min-w-0">
+              <div class="font-extrabold text-sm text-indigo-950">📚 40 Verbos en Pasado (+ Afirmativo, - Negativo y Ejemplos)</div>
+              <div class="text-[11px] text-indigo-700 font-medium">Toca cada ejemplo para oírlo 🔊 • Filtra por Irregulares o Regulares</div>
+            </div>
+            <span class="chevron text-indigo-500 text-xs shrink-0 ml-2">▼</span>
+          </summary>
+          <div class="px-4 pb-4 space-y-3 border-t border-indigo-100 pt-3 text-xs">
+            <div class="flex flex-wrap items-center gap-1.5">
+              <button type="button" onclick="setB3VerbFilter('all')" data-b3vfilter="all" class="b3vfilter-btn px-3 py-1.5 rounded-xl text-xs font-bold bg-indigo-600 text-white">Todos (40)</button>
+              <button type="button" onclick="setB3VerbFilter('irregular')" data-b3vfilter="irregular" class="b3vfilter-btn px-3 py-1.5 rounded-xl text-xs font-bold bg-slate-100 text-slate-700">Irregulares (28)</button>
+              <button type="button" onclick="setB3VerbFilter('regular')" data-b3vfilter="regular" class="b3vfilter-btn px-3 py-1.5 rounded-xl text-xs font-bold bg-slate-100 text-slate-700">Regulares -ed (12)</button>
+            </div>
+            <input id="b3-verb-search" type="search" oninput="renderB3PastVerbs()" placeholder="🔍 Buscar verbo en inglés o español (ej. went, comprar, work)..." class="w-full px-3 py-2 rounded-xl border border-slate-200 bg-slate-50 text-xs font-semibold focus:outline-none focus:border-indigo-400" />
+            <div id="b3-past-verbs-list" class="grid grid-cols-1 sm:grid-cols-2 gap-2.5"></div>
+          </div>
+        </details>
+
         <!-- Lectura de Tarea: Mark's Day Yesterday -->
         <details class="bg-white rounded-2xl border-2 border-teal-200 shadow-sm overflow-hidden">
           <summary class="p-4 flex items-center justify-between cursor-pointer select-none min-h-[54px] bg-teal-50/60">
