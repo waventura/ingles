@@ -99,6 +99,16 @@
       "id": "b2_12",
       "level": "B2",
       "title": "12. Comparativos y Superlativos"
+    },
+    {
+      "id": "b3_1",
+      "level": "B3",
+      "title": "1. What time is it? (La Hora en Inglés)"
+    },
+    {
+      "id": "b3_2",
+      "level": "B3",
+      "title": "2. Simple Past (Regulares, Irregulares y Pronunciación -ed)"
     }
   ],
   "connectors": [
@@ -1592,6 +1602,47 @@
       "tip": "\"Next year\" no lleva preposición (no digas \"in next year\").",
       "ansEn": "Next year, I am going to keep studying English and get a better job. Also, I am going to save money and travel to another country.",
       "ansEs": "El próximo año voy a seguir estudiando inglés y conseguir un mejor empleo. Además, voy a ahorrar dinero y viajar a otro país."
+    },
+    {
+      "num": 37,
+      "level": "B3",
+      "tense": "Simple Past & La Hora",
+      "q": "What did you do yesterday?",
+      "qEs": "¿Qué hiciste ayer?",
+      "formula": "Yesterday was a [adjetivo] day. First, I woke up at [hora] and [verbo pasado]. After that, I [verbo pasado]. In the afternoon, I [verbo pasado]. Finally, at [hora] I [verbo pasado] and went to bed.",
+      "keywords": [
+        {
+          "en": "woke up",
+          "es": "me desperté"
+        },
+        {
+          "en": "half past six",
+          "es": "las 6:30"
+        },
+        {
+          "en": "worked",
+          "es": "trabajé (/t/)"
+        },
+        {
+          "en": "visited",
+          "es": "visité (/id/)"
+        },
+        {
+          "en": "bought",
+          "es": "compré"
+        },
+        {
+          "en": "watched",
+          "es": "vi / miré (/t/)"
+        },
+        {
+          "en": "slept",
+          "es": "dormí"
+        }
+      ],
+      "tip": "Combina verbos irregulares (woke up, ate, went, bought) con regulares (-ed: worked /t/, played /d/, visited /id/) y horas en formato de 12 hrs.",
+      "ansEn": "Yesterday was a very productive day. First, I woke up at half past six, brushed my teeth, and drank a cup of coffee. After that, I worked on my computer and finished my tasks before noon. In the afternoon, I visited my grandmother, bought some fruit at the market, and cooked dinner. Finally, at quarter past nine, I watched a movie, called my best friend, and went to bed at ten thirty.",
+      "ansEs": "Ayer fue un día muy productivo. Primero, me desperté a las seis y media, me cepillé los dientes y tomé una taza de café. Después, trabajé en mi computadora y terminé mis tareas antes del mediodía. En la tarde, visité a mi abuela, compré algo de fruta en el mercado y cociné la cena. Finalmente, a las nueve y cuarto vi una película, llamé a mi mejor amigo y me fui a dormir a las diez y media."
     }
   ],
   "baseFlashcards": [
@@ -2318,6 +2369,127 @@
         "Duración de tiempo: It takes 10 minutes.",
         "Acciones diarias: take a shower / take a break / take notes."
       ]
+    },
+    {
+      "cat": "La Hora (B3)",
+      "en": "Quarter past",
+      "pron": "/kuór-ter past/",
+      "es": "Y cuarto (15 minutos pasados de la hora)",
+      "ex": "They arrived at the station at quarter past seven.",
+      "exEs": "Ellos llegaron a la estación a las siete y cuarto (7:15)."
+    },
+    {
+      "cat": "La Hora (B3)",
+      "en": "Half past",
+      "pron": "/jaf past/",
+      "es": "Y media (30 minutos pasados de la hora)",
+      "ex": "My English class starts at half past eight.",
+      "exEs": "Mi clase de inglés empieza a las ocho y media (8:30)."
+    },
+    {
+      "cat": "La Hora (B3)",
+      "en": "Quarter to",
+      "pron": "/kuór-ter tu/",
+      "es": "Un cuarto para... (faltan 15 minutos)",
+      "ex": "It is a quarter to eight right now.",
+      "exEs": "Falta un cuarto para las ocho ahora mismo (7:45)."
+    },
+    {
+      "cat": "La Hora (B3)",
+      "en": "Midnight",
+      "pron": "/míd-nait/",
+      "es": "Medianoche (12:00 AM)",
+      "ex": "We did not stay until midnight at the party.",
+      "exEs": "No nos quedamos hasta la medianoche en la fiesta."
+    },
+    {
+      "cat": "Simple Past (B3)",
+      "en": "Woke up",
+      "pron": "/uóuk ap/",
+      "es": "Se despertó / Me desperté (pasado de Wake up)",
+      "ex": "I woke up at seven oh-five yesterday.",
+      "exEs": "Me desperté a las siete y cinco ayer.",
+      "uses": [
+        "Presente: I wake up at 6:30 every day.",
+        "Negativo: I did not wake up early on Sunday.",
+        "Pregunta: Did you wake up early yesterday?"
+      ]
+    },
+    {
+      "cat": "Simple Past (B3)",
+      "en": "Bought",
+      "pron": "/bot/",
+      "es": "Compró / Compré (pasado de Buy)",
+      "ex": "He bought a new notebook for his science course.",
+      "exEs": "Él compró un cuaderno nuevo para su curso de ciencias.",
+      "uses": [
+        "Negativo: She did not buy the tickets at noon.",
+        "Pregunta: Did you buy coffee this morning?"
+      ]
+    },
+    {
+      "cat": "Simple Past (B3)",
+      "en": "Caught",
+      "pron": "/kot/",
+      "es": "Tomó / Atrapó (pasado de Catch)",
+      "ex": "Mark caught the bus at quarter to eight.",
+      "exEs": "Mark tomó el autobús a las ocho menos cuarto.",
+      "uses": [
+        "Transporte: I caught the train just in time.",
+        "Atrapó / Entendió: She caught the ball / I caught a cold."
+      ]
+    },
+    {
+      "cat": "Simple Past (B3)",
+      "en": "Ate",
+      "pron": "/eit/",
+      "es": "Comió / Comí (pasado de Eat)",
+      "ex": "We ate lunch together at noon.",
+      "exEs": "Almorzamos juntos al mediodía.",
+      "uses": [
+        "Negativo: They did not eat breakfast before leaving home.",
+        "Pregunta: What did you eat for lunch?"
+      ]
+    },
+    {
+      "cat": "Simple Past (B3)",
+      "en": "Drank",
+      "pron": "/drank/",
+      "es": "Bebió / Tomó (pasado de Drink)",
+      "ex": "She drank a cup of coffee before class.",
+      "exEs": "Ella tomó una taza de café antes de clase.",
+      "uses": [
+        "Negativo: He did not drink soda yesterday.",
+        "Pregunta: Did you drink enough water today?"
+      ]
+    },
+    {
+      "cat": "Simple Past (B3)",
+      "en": "Slept",
+      "pron": "/slept/",
+      "es": "Durmió / Dormí (pasado de Sleep)",
+      "ex": "I slept eight hours last night.",
+      "exEs": "Dormí ocho horas anoche.",
+      "uses": [
+        "Negativo: I did not sleep well last night.",
+        "Pregunta: How many hours did you sleep?"
+      ]
+    },
+    {
+      "cat": "Simple Past (B3)",
+      "en": "By the way",
+      "pron": "/bai de uéi/",
+      "es": "Por cierto / A propósito",
+      "ex": "By the way, did you finish your homework?",
+      "exEs": "Por cierto, ¿terminaste tu tarea?"
+    },
+    {
+      "cat": "Simple Past (B3)",
+      "en": "Learn by heart",
+      "pron": "/lern bai jart/",
+      "es": "Aprender de memoria",
+      "ex": "You need to learn irregular verbs by heart.",
+      "exEs": "Necesitas aprender los verbos irregulares de memoria."
     }
   ],
   "quizBank": [
@@ -3052,6 +3224,78 @@
       "ans": 1,
       "exp": "En preguntas indirectas la segunda parte usa orden afirmativo: where the station is.",
       "es": "\"¿Podrías decirme dónde está la estación?\""
+    },
+    {
+      "level": "B3",
+      "q": "¿Cómo se dice correctamente las 8:00 de la noche en inglés cotidiano?",
+      "opts": [
+        "It is 20:00 o'clock.",
+        "It is eight o'clock in the evening / 8:00 PM.",
+        "It is 8:00 PM at night."
+      ],
+      "ans": 1,
+      "exp": "En inglés cotidiano se usa formato de 12 horas (AM/PM) y nunca se mezcla PM con \"at night\" en la misma frase.",
+      "es": "\"Son las ocho de la noche.\""
+    },
+    {
+      "level": "B3",
+      "q": "¿Qué hora exacta es \"Quarter past seven\"?",
+      "opts": [
+        "7:15",
+        "6:45",
+        "7:45"
+      ],
+      "ans": 0,
+      "exp": "\"Quarter past\" significa 15 minutos pasados de la hora: quarter past seven = 7:15.",
+      "es": "\"Las siete y cuarto.\""
+    },
+    {
+      "level": "B3",
+      "q": "¿Qué hora exacta es \"Half past eight\"?",
+      "opts": [
+        "7:30",
+        "8:30",
+        "8:15"
+      ],
+      "ans": 1,
+      "exp": "\"Half past\" significa y media (30 minutos pasados de la hora): half past eight = 8:30.",
+      "es": "\"Las ocho y media.\""
+    },
+    {
+      "level": "B3",
+      "q": "¿En cuál de estos verbos regulares la terminación \"-ed\" se pronuncia con sílaba extra /id/?",
+      "opts": [
+        "Worked & Played",
+        "Wanted, Needed & Visited",
+        "Helped & Called"
+      ],
+      "ans": 1,
+      "exp": "Solo se agrega sílaba extra /id/ cuando el verbo termina en sonido /t/ o /d/ (wan-tid, nee-did, vi-si-tid).",
+      "es": "\"Quiso, necesitó y visitó (terminación /id/).\""
+    },
+    {
+      "level": "B3",
+      "q": "Elige la oración negativa correcta en Simple Past:",
+      "opts": [
+        "She didn't bought the tickets at noon.",
+        "She didn't buy the tickets at noon.",
+        "She not bought the tickets at noon."
+      ],
+      "ans": 1,
+      "exp": "Regla de oro: cuando usas \"did\" o \"didn't\", el verbo principal siempre vuelve a su forma base (buy).",
+      "es": "\"Ella no compró los boletos al mediodía.\""
+    },
+    {
+      "level": "B3",
+      "q": "¿Cuál es el pasado simple irregular correcto de \"Wake\", \"Catch\" y \"Buy\"?",
+      "opts": [
+        "Waked / Catched / Buyed",
+        "Woke / Caught / Bought",
+        "Woken / Caught / Brought"
+      ],
+      "ans": 1,
+      "exp": "Los pasados irregulares son: Wake → Woke, Catch → Caught, Buy → Bought.",
+      "es": "\"Despertó / Tomó (atrapó) / Compró.\""
     }
   ],
   "homework": {
@@ -3657,6 +3901,45 @@
         ],
         "hint": "En \"look forward to\", \"to\" es preposición (lleva -ing).",
         "exp": "Look forward to siempre va seguido de sustantivo o verbo en -ing."
+      },
+      {
+        "level": "B3",
+        "topic": "Simple Past (Negativo)",
+        "sentence": "They did not ___ breakfast before leaving home.",
+        "answer": "eat",
+        "options": [
+          "ate",
+          "eat",
+          "eaten"
+        ],
+        "hint": "Después de did not / didn't el verbo va en forma base.",
+        "exp": "Regla de oro: con did / didn't el verbo siempre vuelve a su forma base (eat)."
+      },
+      {
+        "level": "B3",
+        "topic": "La Hora (Analógico)",
+        "sentence": "It is 7:45, so it is a quarter ___ eight.",
+        "answer": "to",
+        "options": [
+          "past",
+          "to",
+          "after"
+        ],
+        "hint": "Para indicar los minutos que faltan para la siguiente hora usamos \"to\".",
+        "exp": "7:45 = A quarter to eight (faltan 15 minutos para las 8)."
+      },
+      {
+        "level": "B3",
+        "topic": "Simple Past (Irregular)",
+        "sentence": "She ___ a cup of coffee before class yesterday.",
+        "answer": "drank",
+        "options": [
+          "drinked",
+          "drank",
+          "drunk"
+        ],
+        "hint": "Drink es un verbo irregular en pasado simple.",
+        "exp": "El pasado simple irregular de drink es drank."
       }
     ],
     "miniChallenges": [
@@ -4024,6 +4307,50 @@
           "earlier."
         ],
         "exp": "3° Condicional: If + had + participio, ... would have + participio."
+      },
+      {
+        "level": "B3",
+        "topic": "Simple Past (+)",
+        "promptEs": "Ordena: \"Ayer por la tarde visité a mi abuela.\"",
+        "words": [
+          "I",
+          "visited",
+          "my",
+          "grandmother",
+          "yesterday",
+          "afternoon."
+        ],
+        "exp": "En afirmativo de Simple Past usamos visited (/ví-si-tid/) y la expresión de tiempo al final."
+      },
+      {
+        "level": "B3",
+        "topic": "Simple Past (-)",
+        "promptEs": "Ordena: \"Ella no compró los boletos al mediodía.\"",
+        "words": [
+          "She",
+          "did",
+          "not",
+          "buy",
+          "the",
+          "tickets",
+          "at",
+          "noon."
+        ],
+        "exp": "Con did not (didn't) el verbo regresa a su forma base: buy."
+      },
+      {
+        "level": "B3",
+        "topic": "La Hora (B3)",
+        "promptEs": "Ordena: \"Ellos llegaron a las siete y cuarto.\"",
+        "words": [
+          "They",
+          "arrived",
+          "at",
+          "quarter",
+          "past",
+          "seven."
+        ],
+        "exp": "Quarter past seven = 7:15. Arrived se pronuncia /a-ráivd/ sin sílaba extra."
       }
     ]
   },

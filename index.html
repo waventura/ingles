@@ -3,13 +3,13 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-  <title>Inglés B1 &amp; B2 Prácticas</title>
-  <meta name="description" content="Guía interactiva de estudio de Inglés B1 &amp; B2 sincronizada automáticamente con Google Classroom." />
+  <title>Inglés B1, B2 &amp; B3 Prácticas</title>
+  <meta name="description" content="Guía interactiva de estudio de Inglés B1, B2 &amp; B3 con audio, flashcards, quiz y práctica diaria." />
   <meta name="theme-color" content="#4f46e5" />
   <meta name="mobile-web-app-capable" content="yes" />
   <meta name="apple-mobile-web-app-capable" content="yes" />
   <meta name="apple-mobile-web-app-status-bar-style" content="default" />
-  <meta name="apple-mobile-web-app-title" content="Inglés B1/B2" />
+  <meta name="apple-mobile-web-app-title" content="Inglés B1-B3" />
   <link rel="manifest" href="/manifest.json" />
   <link rel="icon" type="image/svg+xml" href="/icon.svg" />
   <link rel="apple-touch-icon" href="/icon.svg" />
@@ -88,7 +88,7 @@
         </div>
         <div class="min-w-0">
           <h1 class="font-extrabold text-sm sm:text-base text-slate-900 truncate leading-tight">
-            Inglés B1 &amp; B2 Prácticas
+            Inglés B1, B2 &amp; B3 Prácticas
           </h1>
           <p class="text-[11px] text-slate-500 font-medium truncate">
             Guía Interactiva • Speaking &amp; Gramática
@@ -102,6 +102,7 @@
         <button onclick="switchTab('classroom')" data-nav="classroom" class="hidden px-2.5 py-1.5 rounded-lg text-xs font-bold transition">📚 Classroom</button>
         <button onclick="switchTab('b1')" data-nav="b1" class="nav-btn px-2.5 py-1.5 rounded-lg text-xs font-bold transition">📘 B1</button>
         <button onclick="switchTab('b2')" data-nav="b2" class="nav-btn px-2.5 py-1.5 rounded-lg text-xs font-bold transition">🚀 B2</button>
+        <button onclick="switchTab('b3')" data-nav="b3" class="nav-btn px-2.5 py-1.5 rounded-lg text-xs font-bold transition">🎓 B3</button>
         <button onclick="switchTab('qbank')" data-nav="qbank" class="nav-btn px-2.5 py-1.5 rounded-lg text-xs font-bold transition">🎙️ Q-Bank</button>
         <button onclick="switchTab('practice')" data-nav="practice" class="nav-btn px-2.5 py-1.5 rounded-lg text-xs font-bold transition">🎯 Práctica</button>
       </nav>
@@ -138,14 +139,14 @@
             <span class="inline-block px-2.5 py-0.5 rounded-full bg-white/20 text-[11px] font-bold tracking-wide uppercase mb-2">
               Tu Panel de Estudio
             </span>
-            <h2 class="text-xl sm:text-2xl font-black leading-tight">Inglés B1 &amp; B2 Prácticas</h2>
+            <h2 class="text-xl sm:text-2xl font-black leading-tight">Inglés B1, B2 &amp; B3 Prácticas</h2>
             <p class="text-xs sm:text-sm text-indigo-100 mt-1">
               Toca cualquier frase con 🔊 para escuchar la pronunciación en inglés y practica tus respuestas paso a paso.
             </p>
           </div>
           <div class="text-right shrink-0">
             <div id="progress-percent" class="text-2xl sm:text-3xl font-black">0%</div>
-            <div id="progress-count" class="text-[11px] text-indigo-100 font-semibold">0/20 temas</div>
+            <div id="progress-count" class="text-[11px] text-indigo-100 font-semibold">0/22 temas</div>
           </div>
         </div>
         <div class="w-full h-2.5 bg-white/25 rounded-full overflow-hidden mt-4">
@@ -156,10 +157,10 @@
             ⚡ Lección Diaria
           </button>
           <button onclick="switchTab('qbank')" id="home-qbank-btn" class="min-h-[44px] bg-white/15 hover:bg-white/25 text-white font-bold text-xs rounded-xl px-2 py-2 border border-white/25 active:scale-95 transition">
-            🎙️ 36 Preguntas
+            🎙️ 37 Preguntas
           </button>
           <button onclick="switchTab('practice'); switchPracticeSub('quiz');" id="home-quiz-btn" class="min-h-[44px] bg-white/15 hover:bg-white/25 text-white font-bold text-xs rounded-xl px-2 py-2 border border-white/25 active:scale-95 transition">
-            🎯 Quiz (61)
+            🎯 Quiz (67)
           </button>
         </div>
       </div>
@@ -181,10 +182,11 @@
         <div class="w-full h-3 bg-slate-100 rounded-full overflow-hidden">
           <div id="daily-xp-bar" class="h-full bg-gradient-to-r from-emerald-500 to-lime-400 rounded-full transition-all duration-500" style="width: 0%"></div>
         </div>
-        <div class="grid grid-cols-1 sm:grid-cols-3 gap-2">
-          <button onclick="openDuoLesson('all')" class="min-h-[42px] bg-emerald-600 hover:bg-emerald-700 text-white font-black text-xs rounded-xl px-3 py-2 active:scale-95 transition">▶ Lección Mixta (8 retos)</button>
-          <button onclick="openDuoLesson('B1')" class="min-h-[42px] bg-indigo-50 hover:bg-indigo-100 text-indigo-700 border border-indigo-200 font-bold text-xs rounded-xl px-3 py-2 active:scale-95 transition">📘 Solo B1</button>
-          <button onclick="openDuoLesson('B2')" class="min-h-[42px] bg-purple-50 hover:bg-purple-100 text-purple-700 border border-purple-200 font-bold text-xs rounded-xl px-3 py-2 active:scale-95 transition">🚀 Solo B2</button>
+        <div class="grid grid-cols-2 sm:grid-cols-4 gap-2">
+          <button onclick="openDuoLesson('all')" class="col-span-2 sm:col-span-1 min-h-[42px] bg-emerald-600 hover:bg-emerald-700 text-white font-black text-xs rounded-xl px-3 py-2 active:scale-95 transition">▶ Mixta (8 retos)</button>
+          <button onclick="openDuoLesson('B1')" class="min-h-[42px] bg-indigo-50 hover:bg-indigo-100 text-indigo-700 border border-indigo-200 font-bold text-xs rounded-xl px-2 py-2 active:scale-95 transition">📘 Solo B1</button>
+          <button onclick="openDuoLesson('B2')" class="min-h-[42px] bg-purple-50 hover:bg-purple-100 text-purple-700 border border-purple-200 font-bold text-xs rounded-xl px-2 py-2 active:scale-95 transition">🚀 Solo B2</button>
+          <button onclick="openDuoLesson('B3')" class="min-h-[42px] bg-teal-50 hover:bg-teal-100 text-teal-700 border border-teal-200 font-bold text-xs rounded-xl px-2 py-2 active:scale-95 transition">🎓 Solo B3</button>
         </div>
       </div>
 
@@ -1266,6 +1268,390 @@
     </section>
 
     <!-- ======================================================= -->
+    <!-- PESTAÑA B3: BASIC 3 - WEEK 1 (LA HORA & SIMPLE PAST)    -->
+    <!-- ======================================================= -->
+    <section id="tab-b3" class="tab-panel hidden space-y-3">
+      <div class="bg-gradient-to-r from-teal-600 to-emerald-600 text-white rounded-2xl p-4 sm:p-5 shadow-md">
+        <span class="px-2.5 py-0.5 rounded-full bg-white/20 text-[11px] font-bold uppercase">Módulo B3 • Week 1</span>
+        <h2 class="text-lg sm:text-xl font-black mt-1">🎓 La Hora (What time is it?) &amp; Simple Past</h2>
+        <p class="text-xs text-teal-50 mt-1">Domina el reloj en inglés (AM/PM, digital y tradicional) y el pasado simple con los 3 sonidos de -ed, verbos irregulares y lectura guiada.</p>
+      </div>
+
+      <!-- Sub-navegación B3 -->
+      <div class="grid grid-cols-2 gap-1.5 bg-slate-200/80 p-1 rounded-2xl">
+        <button id="subtab-b3-time" onclick="switchB3Sub('time')" class="min-h-[44px] rounded-xl font-extrabold text-xs transition bg-white text-teal-700 shadow-sm">🕐 1. La Hora</button>
+        <button id="subtab-b3-past" onclick="switchB3Sub('past')" class="min-h-[44px] rounded-xl font-extrabold text-xs transition text-slate-600">⏪ 2. Simple Past</button>
+      </div>
+
+      <!-- ===================================== -->
+      <!-- SUB-VISTA B3-1: WHAT TIME IS IT?      -->
+      <!-- ===================================== -->
+      <div id="b3-time-view" class="space-y-3">
+
+        <!-- Simulador Interactivo del Reloj -->
+        <div class="bg-white rounded-2xl border-2 border-teal-200 shadow-sm p-4 space-y-3">
+          <div class="flex items-center justify-between gap-2">
+            <div>
+              <h3 class="font-black text-sm sm:text-base text-slate-900">⏱️ Simulador Interactivo: ¿Cómo se dice esta hora?</h3>
+              <p class="text-xs text-slate-500">Elige una hora o toca un ejemplo rápido para ver y escuchar ambos métodos.</p>
+            </div>
+            <span id="b3-clock-display" class="px-3 py-1 rounded-xl bg-teal-600 text-white font-mono font-black text-sm shrink-0">10:20 AM</span>
+          </div>
+
+          <!-- Selectores de hora -->
+          <div class="grid grid-cols-3 gap-2">
+            <label class="bg-slate-50 border border-slate-200 rounded-xl px-2.5 py-1.5 text-[11px] font-bold text-slate-500 flex flex-col">
+              Hora (1-12)
+              <select id="b3-clock-h" onchange="updateB3Clock()" class="bg-transparent text-slate-900 font-black text-sm focus:outline-none">
+                <option value="1">1</option><option value="2">2</option><option value="3">3</option><option value="4">4</option>
+                <option value="5">5</option><option value="6">6</option><option value="7">7</option><option value="8">8</option>
+                <option value="9">9</option><option value="10" selected>10</option><option value="11">11</option><option value="12">12</option>
+              </select>
+            </label>
+            <label class="bg-slate-50 border border-slate-200 rounded-xl px-2.5 py-1.5 text-[11px] font-bold text-slate-500 flex flex-col">
+              Minutos
+              <select id="b3-clock-m" onchange="updateB3Clock()" class="bg-transparent text-slate-900 font-black text-sm focus:outline-none">
+                <option value="0">:00</option><option value="5">:05</option><option value="10">:10</option><option value="15">:15</option>
+                <option value="20" selected>:20</option><option value="25">:25</option><option value="30">:30</option><option value="35">:35</option>
+                <option value="40">:40</option><option value="45">:45</option><option value="50">:50</option><option value="55">:55</option>
+              </select>
+            </label>
+            <label class="bg-slate-50 border border-slate-200 rounded-xl px-2.5 py-1.5 text-[11px] font-bold text-slate-500 flex flex-col">
+              Período
+              <select id="b3-clock-p" onchange="updateB3Clock()" class="bg-transparent text-slate-900 font-black text-sm focus:outline-none">
+                <option value="AM" selected>AM</option>
+                <option value="PM">PM</option>
+              </select>
+            </label>
+          </div>
+
+          <!-- Resultado Digital vs Tradicional -->
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-2">
+            <button type="button" onclick="speakB3Clock('digital')" class="text-left bg-teal-50 hover:bg-teal-100/80 border border-teal-200 rounded-xl p-3 space-y-1 active:scale-[0.99] transition">
+              <div class="flex items-center justify-between text-[11px] font-black text-teal-800 uppercase">
+                <span>📱 Método Digital</span><span>🔊</span>
+              </div>
+              <div id="b3-clock-digital" class="text-sm font-black text-slate-900">It's ten twenty.</div>
+            </button>
+            <button type="button" onclick="speakB3Clock('analog')" class="text-left bg-indigo-50 hover:bg-indigo-100/80 border border-indigo-200 rounded-xl p-3 space-y-1 active:scale-[0.99] transition">
+              <div class="flex items-center justify-between text-[11px] font-black text-indigo-800 uppercase">
+                <span>🕰️ Método Tradicional</span><span>🔊</span>
+              </div>
+              <div id="b3-clock-analog" class="text-sm font-black text-slate-900">It's twenty past ten.</div>
+            </button>
+          </div>
+
+          <!-- Atajos de clase -->
+          <div class="flex flex-wrap gap-1.5">
+            <button type="button" onclick="setB3Clock(8,0,'AM')" class="px-2.5 py-1 rounded-lg bg-slate-100 hover:bg-teal-100 text-xs font-bold text-slate-700">8:00 AM</button>
+            <button type="button" onclick="setB3Clock(7,5,'AM')" class="px-2.5 py-1 rounded-lg bg-slate-100 hover:bg-teal-100 text-xs font-bold text-slate-700">7:05 AM</button>
+            <button type="button" onclick="setB3Clock(6,15,'AM')" class="px-2.5 py-1 rounded-lg bg-slate-100 hover:bg-teal-100 text-xs font-bold text-slate-700">6:15 AM</button>
+            <button type="button" onclick="setB3Clock(8,30,'AM')" class="px-2.5 py-1 rounded-lg bg-slate-100 hover:bg-teal-100 text-xs font-bold text-slate-700">8:30 AM</button>
+            <button type="button" onclick="setB3Clock(7,45,'PM')" class="px-2.5 py-1 rounded-lg bg-slate-100 hover:bg-teal-100 text-xs font-bold text-slate-700">7:45 PM</button>
+            <button type="button" onclick="setB3Clock(12,0,'PM')" class="px-2.5 py-1 rounded-lg bg-slate-100 hover:bg-teal-100 text-xs font-bold text-slate-700">12:00 PM (Noon)</button>
+            <button type="button" onclick="setB3Clock(12,0,'AM')" class="px-2.5 py-1 rounded-lg bg-slate-100 hover:bg-teal-100 text-xs font-bold text-slate-700">12:00 AM (Midnight)</button>
+          </div>
+        </div>
+
+        <!-- Regla 1: Formato 12 horas -->
+        <details open class="bg-white rounded-2xl border border-slate-200 shadow-sm overflow-hidden">
+          <summary class="p-4 flex items-center justify-between cursor-pointer select-none min-h-[54px]">
+            <span class="font-extrabold text-sm text-slate-900">1️⃣ Regla 1: Formato de 12 horas (AM / PM)</span>
+            <span class="chevron text-slate-400 text-xs">▼</span>
+          </summary>
+          <div class="px-4 pb-4 space-y-3 border-t border-slate-100 pt-3 text-xs">
+            <p class="text-slate-600 leading-relaxed">
+              En inglés cotidiano <strong>NO se usa el formato de 24 horas</strong> (<em>"15:00"</em> ni <em>"20:00"</em>). Se usa <strong>AM</strong> (mañana/madrugada) y <strong>PM</strong> (tarde/noche), o momentos del día:
+            </p>
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-2">
+              <button onclick="speak('Four o\'clock in the morning.')" class="text-left bg-slate-50 hover:bg-teal-50 border border-slate-200 rounded-xl p-3 flex items-center justify-between gap-2 active:scale-[0.99]">
+                <div><div class="font-black text-slate-900">4:00 AM → Four o'clock in the morning.</div><div class="text-[11px] text-slate-500">Cuatro de la madrugada</div></div>
+                <span>🔊</span>
+              </button>
+              <button onclick="speak('Three o\'clock in the afternoon.')" class="text-left bg-slate-50 hover:bg-teal-50 border border-slate-200 rounded-xl p-3 flex items-center justify-between gap-2 active:scale-[0.99]">
+                <div><div class="font-black text-slate-900">3:00 PM → Three o'clock in the afternoon.</div><div class="text-[11px] text-slate-500">Tres de la tarde</div></div>
+                <span>🔊</span>
+              </button>
+              <button onclick="speak('Twelve o\'clock. Noon.')" class="text-left bg-slate-50 hover:bg-teal-50 border border-slate-200 rounded-xl p-3 flex items-center justify-between gap-2 active:scale-[0.99]">
+                <div><div class="font-black text-slate-900">12:00 PM → Twelve o'clock / Noon</div><div class="text-[11px] text-slate-500">Mediodía</div></div>
+                <span>🔊</span>
+              </button>
+              <button onclick="speak('Midnight.')" class="text-left bg-slate-50 hover:bg-teal-50 border border-slate-200 rounded-xl p-3 flex items-center justify-between gap-2 active:scale-[0.99]">
+                <div><div class="font-black text-slate-900">12:00 AM → Midnight</div><div class="text-[11px] text-slate-500">Medianoche</div></div>
+                <span>🔊</span>
+              </button>
+            </div>
+            <div class="bg-rose-50 border border-rose-200 rounded-xl p-3 text-rose-900">
+              <strong>⚠️ Error común:</strong> Nunca mezcles <code>AM/PM</code> con <code>in the morning / at night</code> en la misma oración.<br />
+              ❌ <em>8:00 PM at night</em> &nbsp;→&nbsp; ✅ <strong>8:00 PM</strong> o <strong>eight o'clock at night</strong>.
+            </div>
+          </div>
+        </details>
+
+        <!-- Regla 2: Método Digital -->
+        <details class="bg-white rounded-2xl border border-slate-200 shadow-sm overflow-hidden">
+          <summary class="p-4 flex items-center justify-between cursor-pointer select-none min-h-[54px]">
+            <span class="font-extrabold text-sm text-slate-900">2️⃣ Regla 2: Método Digital (Hora + Minutos)</span>
+            <span class="chevron text-slate-400 text-xs">▼</span>
+          </summary>
+          <div class="px-4 pb-4 space-y-3 border-t border-slate-100 pt-3 text-xs">
+            <div class="bg-teal-50 border border-teal-200 rounded-xl p-2.5 font-mono text-teal-900 font-bold">
+              Fórmula: It's + hora + minutos
+            </div>
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-2">
+              <button onclick="speak('It is ten twenty.')" class="text-left bg-slate-50 hover:bg-teal-50 border border-slate-200 rounded-xl p-3 flex items-center justify-between gap-2">
+                <div><div class="font-black text-slate-900">10:20 → Ten twenty</div><div class="text-[11px] text-slate-500">Diez y veinte</div></div><span>🔊</span>
+              </button>
+              <button onclick="speak('It is nine thirty-five.')" class="text-left bg-slate-50 hover:bg-teal-50 border border-slate-200 rounded-xl p-3 flex items-center justify-between gap-2">
+                <div><div class="font-black text-slate-900">9:35 → Nine thirty-five</div><div class="text-[11px] text-slate-500">Nueve y treinta y cinco</div></div><span>🔊</span>
+              </button>
+              <button onclick="speak('It is one fifteen.')" class="text-left bg-slate-50 hover:bg-teal-50 border border-slate-200 rounded-xl p-3 flex items-center justify-between gap-2">
+                <div><div class="font-black text-slate-900">1:15 → One fifteen</div><div class="text-[11px] text-slate-500">Una y quince</div></div><span>🔊</span>
+              </button>
+              <button onclick="speak('It is eight o\'clock.')" class="text-left bg-slate-50 hover:bg-teal-50 border border-slate-200 rounded-xl p-3 flex items-center justify-between gap-2">
+                <div><div class="font-black text-slate-900">8:00 → Eight o'clock</div><div class="text-[11px] text-slate-500">Truco :00 → o'clock (en punto)</div></div><span>🔊</span>
+              </button>
+              <button onclick="speak('It is seven oh-five.')" class="sm:col-span-2 text-left bg-amber-50 hover:bg-amber-100/70 border border-amber-200 rounded-xl p-3 flex items-center justify-between gap-2">
+                <div><div class="font-black text-amber-950">7:05 → Seven oh-five</div><div class="text-[11px] text-amber-800">Truco :01–:09 → El cero se pronuncia "oh" (/ou/)</div></div><span>🔊</span>
+              </button>
+            </div>
+          </div>
+        </details>
+
+        <!-- Regla 3: Método Tradicional / Analógico -->
+        <details class="bg-white rounded-2xl border border-slate-200 shadow-sm overflow-hidden">
+          <summary class="p-4 flex items-center justify-between cursor-pointer select-none min-h-[54px]">
+            <span class="font-extrabold text-sm text-slate-900">3️⃣ Regla 3: Método Tradicional (past / after y to)</span>
+            <span class="chevron text-slate-400 text-xs">▼</span>
+          </summary>
+          <div class="px-4 pb-4 space-y-3 border-t border-slate-100 pt-3 text-xs">
+            <p class="text-slate-600">Primero van los <strong>minutos</strong> y después la <strong>hora</strong>. Usa <strong>past / after</strong> (min 1–30) y <strong>to</strong> para los minutos que faltan para la hora siguiente (min 31–59).</p>
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-2">
+              <button onclick="speak('Ten past five. Ten after five.')" class="text-left bg-slate-50 hover:bg-indigo-50 border border-slate-200 rounded-xl p-3 flex items-center justify-between gap-2">
+                <div><div class="font-black text-slate-900">5:10 → Ten past five / Ten after five</div><div class="text-[11px] text-slate-500">Diez pasados de las cinco</div></div><span>🔊</span>
+              </button>
+              <button onclick="speak('Quarter past six. Quarter after six.')" class="text-left bg-slate-50 hover:bg-indigo-50 border border-slate-200 rounded-xl p-3 flex items-center justify-between gap-2">
+                <div><div class="font-black text-slate-900">6:15 → Quarter past six / Quarter after six</div><div class="text-[11px] text-slate-500">Las seis y cuarto</div></div><span>🔊</span>
+              </button>
+              <button onclick="speak('Half past eight. Eight thirty.')" class="text-left bg-slate-50 hover:bg-indigo-50 border border-slate-200 rounded-xl p-3 flex items-center justify-between gap-2">
+                <div><div class="font-black text-slate-900">8:30 → Half past eight / Eight thirty</div><div class="text-[11px] text-slate-500">Las ocho y media</div></div><span>🔊</span>
+              </button>
+              <button onclick="speak('A quarter to eight.')" class="text-left bg-purple-50 hover:bg-purple-100/70 border border-purple-200 rounded-xl p-3 flex items-center justify-between gap-2">
+                <div><div class="font-black text-purple-950">7:45 → A quarter to eight</div><div class="text-[11px] text-purple-800">Faltan 15 minutos para las 8</div></div><span>🔊</span>
+              </button>
+            </div>
+          </div>
+        </details>
+      </div>
+
+      <!-- ===================================== -->
+      <!-- SUB-VISTA B3-2: SIMPLE PAST           -->
+      <!-- ===================================== -->
+      <div id="b3-past-view" class="hidden space-y-3">
+
+        <!-- Cuándo se usa + Expresiones -->
+        <div class="bg-white rounded-2xl border border-slate-200 shadow-sm p-4 space-y-2.5 text-xs">
+          <div class="font-black text-sm text-slate-900">📌 ¿Cuándo se usa el Simple Past?</div>
+          <p class="text-slate-600 leading-relaxed">Para acciones que empezaron y <strong>terminaron</strong> en el pasado. Toca las expresiones clave para escucharlas:</p>
+          <div class="flex flex-wrap gap-1.5">
+            <button onclick="speak('yesterday')" class="px-2.5 py-1.5 rounded-xl bg-teal-50 border border-teal-200 font-bold text-teal-900 active:scale-95">🔊 yesterday <span class="font-normal text-teal-700">(ayer)</span></button>
+            <button onclick="speak('last night')" class="px-2.5 py-1.5 rounded-xl bg-teal-50 border border-teal-200 font-bold text-teal-900 active:scale-95">🔊 last night <span class="font-normal text-teal-700">(anoche)</span></button>
+            <button onclick="speak('last week')" class="px-2.5 py-1.5 rounded-xl bg-teal-50 border border-teal-200 font-bold text-teal-900 active:scale-95">🔊 last week <span class="font-normal text-teal-700">(la semana pasada)</span></button>
+            <button onclick="speak('two days ago')" class="px-2.5 py-1.5 rounded-xl bg-teal-50 border border-teal-200 font-bold text-teal-900 active:scale-95">🔊 two days ago <span class="font-normal text-teal-700">(hace 2 días)</span></button>
+            <button onclick="speak('this morning')" class="px-2.5 py-1.5 rounded-xl bg-teal-50 border border-teal-200 font-bold text-teal-900 active:scale-95">🔊 this morning <span class="font-normal text-teal-700">(esta mañana)</span></button>
+          </div>
+        </div>
+
+        <!-- Estructuras Gramaticales Oficiales -->
+        <details open class="bg-white rounded-2xl border border-slate-200 shadow-sm overflow-hidden">
+          <summary class="p-4 flex items-center justify-between cursor-pointer select-none min-h-[54px]">
+            <span class="font-extrabold text-sm text-slate-900">📐 Estructuras Oficiales (+ / - / ?)</span>
+            <span class="chevron text-slate-400 text-xs">▼</span>
+          </summary>
+          <div class="px-4 pb-4 space-y-3 border-t border-slate-100 pt-3 text-xs">
+            <div class="bg-amber-50 border border-amber-200 rounded-xl p-3 text-amber-950">
+              <strong>⚠️ Regla de oro:</strong> Cuando aparece <strong>did</strong> o <strong>didn't</strong>, el verbo vuelve a su <strong>forma base</strong> (<em>attend, eat, buy, stay, call</em>). Nunca digas <em>❌ didn't bought</em>.
+            </div>
+
+            <!-- Positivo -->
+            <div class="space-y-1.5">
+              <div class="font-black text-emerald-700">✅ Positive (+): <span class="font-mono font-semibold text-slate-700">Subject + Verb in past + Complement</span></div>
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-1.5">
+                <button onclick="speak('I visited my grandmother yesterday afternoon.')" class="text-left bg-emerald-50/60 hover:bg-emerald-100/60 border border-emerald-200 rounded-xl p-2.5 flex justify-between gap-2"><div><strong>I visited my grandmother yesterday afternoon.</strong><div class="text-[11px] text-slate-500">Visité a mi abuela ayer por la tarde.</div></div><span>🔊</span></button>
+                <button onclick="speak('She drank a cup of coffee before class.')" class="text-left bg-emerald-50/60 hover:bg-emerald-100/60 border border-emerald-200 rounded-xl p-2.5 flex justify-between gap-2"><div><strong>She drank a cup of coffee before class.</strong><div class="text-[11px] text-slate-500">Ella tomó una taza de café antes de clase.</div></div><span>🔊</span></button>
+                <button onclick="speak('We watched a movie at 8:00 pm last night.')" class="text-left bg-emerald-50/60 hover:bg-emerald-100/60 border border-emerald-200 rounded-xl p-2.5 flex justify-between gap-2"><div><strong>We watched a movie at 8:00 pm last night.</strong><div class="text-[11px] text-slate-500">Vimos una película a las 8:00 pm anoche.</div></div><span>🔊</span></button>
+                <button onclick="speak('They arrived at the station at quarter past seven.')" class="text-left bg-emerald-50/60 hover:bg-emerald-100/60 border border-emerald-200 rounded-xl p-2.5 flex justify-between gap-2"><div><strong>They arrived at the station at quarter past seven.</strong><div class="text-[11px] text-slate-500">Llegaron a la estación a las 7:15.</div></div><span>🔊</span></button>
+                <button onclick="speak('He bought a new notebook for his science course.')" class="text-left bg-emerald-50/60 hover:bg-emerald-100/60 border border-emerald-200 rounded-xl p-2.5 flex justify-between gap-2"><div><strong>He bought a new notebook for his science course.</strong><div class="text-[11px] text-slate-500">Compró un cuaderno nuevo para su curso de ciencias.</div></div><span>🔊</span></button>
+                <button onclick="speak('You finished your presentation early this morning.')" class="text-left bg-emerald-50/60 hover:bg-emerald-100/60 border border-emerald-200 rounded-xl p-2.5 flex justify-between gap-2"><div><strong>You finished your presentation early this morning.</strong><div class="text-[11px] text-slate-500">Terminaste tu presentación temprano esta mañana.</div></div><span>🔊</span></button>
+              </div>
+            </div>
+
+            <!-- Negativo -->
+            <div class="space-y-1.5">
+              <div class="font-black text-rose-700">❌ Negative (-): <span class="font-mono font-semibold text-slate-700">Subject + did not (didn't) + Verb (base)</span></div>
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-1.5">
+                <button onclick="speak('He did not attend the morning session yesterday.')" class="text-left bg-rose-50/60 hover:bg-rose-100/60 border border-rose-200 rounded-xl p-2.5 flex justify-between gap-2"><div><strong>He did not attend the morning session yesterday.</strong><div class="text-[11px] text-slate-500">No asistió a la sesión de la mañana ayer.</div></div><span>🔊</span></button>
+                <button onclick="speak('They did not eat breakfast before leaving home.')" class="text-left bg-rose-50/60 hover:bg-rose-100/60 border border-rose-200 rounded-xl p-2.5 flex justify-between gap-2"><div><strong>They did not eat breakfast before leaving home.</strong><div class="text-[11px] text-slate-500">No desayunaron antes de salir de casa.</div></div><span>🔊</span></button>
+                <button onclick="speak('She did not buy the tickets at noon.')" class="text-left bg-rose-50/60 hover:bg-rose-100/60 border border-rose-200 rounded-xl p-2.5 flex justify-between gap-2"><div><strong>She did not buy the tickets at noon.</strong><div class="text-[11px] text-slate-500">Ella no compró los boletos al mediodía.</div></div><span>🔊</span></button>
+                <button onclick="speak('We did not stay until midnight at the party.')" class="text-left bg-rose-50/60 hover:bg-rose-100/60 border border-rose-200 rounded-xl p-2.5 flex justify-between gap-2"><div><strong>We did not stay until midnight at the party.</strong><div class="text-[11px] text-slate-500">No nos quedamos hasta la medianoche en la fiesta.</div></div><span>🔊</span></button>
+                <button onclick="speak('You did not call me at five o\'clock.')" class="sm:col-span-2 text-left bg-rose-50/60 hover:bg-rose-100/60 border border-rose-200 rounded-xl p-2.5 flex justify-between gap-2"><div><strong>You did not call me at five o'clock.</strong><div class="text-[11px] text-slate-500">No me llamaste a las cinco en punto.</div></div><span>🔊</span></button>
+              </div>
+            </div>
+
+            <!-- Preguntas -->
+            <div class="space-y-1.5">
+              <div class="font-black text-indigo-700">❓ Questions (?): <span class="font-mono font-semibold text-slate-700">Did + Subject + Verb (base) + ?</span></div>
+              <button onclick="speak('Did you wake up early yesterday? Yes, I did. No, I didn\'t.')" class="w-full text-left bg-indigo-50/70 hover:bg-indigo-100/70 border border-indigo-200 rounded-xl p-3 flex justify-between gap-2">
+                <div>
+                  <strong>Did you wake up early yesterday? → Yes, I did. / No, I didn't.</strong>
+                  <div class="text-[11px] text-slate-500">¿Te despertaste temprano ayer? → Sí. / No.</div>
+                </div>
+                <span>🔊</span>
+              </button>
+            </div>
+          </div>
+        </details>
+
+        <!-- Los 3 Sonidos Finales de -ed -->
+        <details class="bg-white rounded-2xl border border-slate-200 shadow-sm overflow-hidden">
+          <summary class="p-4 flex items-center justify-between cursor-pointer select-none min-h-[54px]">
+            <span class="font-extrabold text-sm text-slate-900">🔊 Los 3 Sonidos de Verbos Regulares (-ed)</span>
+            <span class="chevron text-slate-400 text-xs">▼</span>
+          </summary>
+          <div class="px-4 pb-4 space-y-3 border-t border-slate-100 pt-3 text-xs">
+            <p class="text-slate-600">Se escribe agregando <strong>-ed</strong> (o solo <strong>-d</strong> si termina en <em>e</em>), pero se pronuncia de 3 formas distintas. Toca cualquier verbo para escucharlo:</p>
+
+            <!-- /t/ -->
+            <div class="bg-sky-50 border border-sky-200 rounded-xl p-3 space-y-2">
+              <div class="font-black text-sky-900">1. Sonido /t/ <span class="font-semibold text-sky-700">(sin sílaba extra — sonido sordo)</span></div>
+              <div class="flex flex-wrap gap-1.5">
+                <button onclick="speak('Helped')" class="px-2.5 py-1.5 rounded-lg bg-white border border-sky-200 font-bold text-slate-800">🔊 Helped <span class="font-mono text-[10px] text-sky-700">/jelpt/</span></button>
+                <button onclick="speak('Worked')" class="px-2.5 py-1.5 rounded-lg bg-white border border-sky-200 font-bold text-slate-800">🔊 Worked <span class="font-mono text-[10px] text-sky-700">/uórkt/</span></button>
+                <button onclick="speak('Walked')" class="px-2.5 py-1.5 rounded-lg bg-white border border-sky-200 font-bold text-slate-800">🔊 Walked <span class="font-mono text-[10px] text-sky-700">/uókt/</span></button>
+                <button onclick="speak('Looked')" class="px-2.5 py-1.5 rounded-lg bg-white border border-sky-200 font-bold text-slate-800">🔊 Looked <span class="font-mono text-[10px] text-sky-700">/lukt/</span></button>
+                <button onclick="speak('Cooked')" class="px-2.5 py-1.5 rounded-lg bg-white border border-sky-200 font-bold text-slate-800">🔊 Cooked <span class="font-mono text-[10px] text-sky-700">/kukt/</span></button>
+                <button onclick="speak('Watched')" class="px-2.5 py-1.5 rounded-lg bg-white border border-sky-200 font-bold text-slate-800">🔊 Watched <span class="font-mono text-[10px] text-sky-700">/uócht/</span></button>
+                <button onclick="speak('Kissed')" class="px-2.5 py-1.5 rounded-lg bg-white border border-sky-200 font-bold text-slate-800">🔊 Kissed <span class="font-mono text-[10px] text-sky-700">/kist/</span></button>
+                <button onclick="speak('Finished')" class="px-2.5 py-1.5 rounded-lg bg-white border border-sky-200 font-bold text-slate-800">🔊 Finished <span class="font-mono text-[10px] text-sky-700">/fí-nisht/</span></button>
+                <button onclick="speak('Brushed')" class="px-2.5 py-1.5 rounded-lg bg-white border border-sky-200 font-bold text-slate-800">🔊 Brushed <span class="font-mono text-[10px] text-sky-700">/brasht/</span></button>
+              </div>
+            </div>
+
+            <!-- /d/ -->
+            <div class="bg-emerald-50 border border-emerald-200 rounded-xl p-3 space-y-2">
+              <div class="font-black text-emerald-900">2. Sonido /d/ <span class="font-semibold text-emerald-700">(sin sílaba extra — sonido vibrante)</span></div>
+              <div class="flex flex-wrap gap-1.5">
+                <button onclick="speak('Called')" class="px-2.5 py-1.5 rounded-lg bg-white border border-emerald-200 font-bold text-slate-800">🔊 Called <span class="font-mono text-[10px] text-emerald-700">/kold/</span></button>
+                <button onclick="speak('Cleaned')" class="px-2.5 py-1.5 rounded-lg bg-white border border-emerald-200 font-bold text-slate-800">🔊 Cleaned <span class="font-mono text-[10px] text-emerald-700">/klind/</span></button>
+                <button onclick="speak('Filled')" class="px-2.5 py-1.5 rounded-lg bg-white border border-emerald-200 font-bold text-slate-800">🔊 Filled <span class="font-mono text-[10px] text-emerald-700">/fild/</span></button>
+                <button onclick="speak('Followed')" class="px-2.5 py-1.5 rounded-lg bg-white border border-emerald-200 font-bold text-slate-800">🔊 Followed <span class="font-mono text-[10px] text-emerald-700">/fó-loud/</span></button>
+                <button onclick="speak('Offered')" class="px-2.5 py-1.5 rounded-lg bg-white border border-emerald-200 font-bold text-slate-800">🔊 Offered <span class="font-mono text-[10px] text-emerald-700">/ó-ferd/</span></button>
+                <button onclick="speak('Loved')" class="px-2.5 py-1.5 rounded-lg bg-white border border-emerald-200 font-bold text-slate-800">🔊 Loved <span class="font-mono text-[10px] text-emerald-700">/lovd/</span></button>
+                <button onclick="speak('Played')" class="px-2.5 py-1.5 rounded-lg bg-white border border-emerald-200 font-bold text-slate-800">🔊 Played <span class="font-mono text-[10px] text-emerald-700">/pléid/</span></button>
+                <button onclick="speak('Arrived')" class="px-2.5 py-1.5 rounded-lg bg-white border border-emerald-200 font-bold text-slate-800">🔊 Arrived <span class="font-mono text-[10px] text-emerald-700">/a-ráivd/</span></button>
+              </div>
+            </div>
+
+            <!-- /id/ -->
+            <div class="bg-amber-50 border border-amber-200 rounded-xl p-3 space-y-2">
+              <div class="font-black text-amber-900">3. Sonido /id/ <span class="font-semibold text-amber-700">(CON sílaba extra — solo tras sonido t o d)</span></div>
+              <div class="flex flex-wrap gap-1.5">
+                <button onclick="speak('Accepted')" class="px-2.5 py-1.5 rounded-lg bg-white border border-amber-200 font-bold text-slate-800">🔊 Accepted <span class="font-mono text-[10px] text-amber-700">/ak-sép-tid/</span></button>
+                <button onclick="speak('Needed')" class="px-2.5 py-1.5 rounded-lg bg-white border border-amber-200 font-bold text-slate-800">🔊 Needed <span class="font-mono text-[10px] text-amber-700">/ní-did/</span></button>
+                <button onclick="speak('Wanted')" class="px-2.5 py-1.5 rounded-lg bg-white border border-amber-200 font-bold text-slate-800">🔊 Wanted <span class="font-mono text-[10px] text-amber-700">/uán-tid/</span></button>
+                <button onclick="speak('Repeated')" class="px-2.5 py-1.5 rounded-lg bg-white border border-amber-200 font-bold text-slate-800">🔊 Repeated <span class="font-mono text-[10px] text-amber-700">/ri-pí-tid/</span></button>
+                <button onclick="speak('Dated')" class="px-2.5 py-1.5 rounded-lg bg-white border border-amber-200 font-bold text-slate-800">🔊 Dated <span class="font-mono text-[10px] text-amber-700">/déi-tid/</span></button>
+                <button onclick="speak('Ended')" class="px-2.5 py-1.5 rounded-lg bg-white border border-amber-200 font-bold text-slate-800">🔊 Ended <span class="font-mono text-[10px] text-amber-700">/én-did/</span></button>
+                <button onclick="speak('Expected')" class="px-2.5 py-1.5 rounded-lg bg-white border border-amber-200 font-bold text-slate-800">🔊 Expected <span class="font-mono text-[10px] text-amber-700">/ik-spék-tid/</span></button>
+                <button onclick="speak('Visited')" class="px-2.5 py-1.5 rounded-lg bg-white border border-amber-200 font-bold text-slate-800">🔊 Visited <span class="font-mono text-[10px] text-amber-700">/ví-si-tid/</span></button>
+                <button onclick="speak('Started')" class="px-2.5 py-1.5 rounded-lg bg-white border border-amber-200 font-bold text-slate-800">🔊 Started <span class="font-mono text-[10px] text-amber-700">/stár-tid/</span></button>
+                <button onclick="speak('Completed')" class="px-2.5 py-1.5 rounded-lg bg-white border border-amber-200 font-bold text-slate-800">🔊 Completed <span class="font-mono text-[10px] text-amber-700">/kom-plí-tid/</span></button>
+              </div>
+            </div>
+          </div>
+        </details>
+
+        <!-- Verbos Irregulares de Clase -->
+        <details class="bg-white rounded-2xl border border-slate-200 shadow-sm overflow-hidden">
+          <summary class="p-4 flex items-center justify-between cursor-pointer select-none min-h-[54px]">
+            <span class="font-extrabold text-sm text-slate-900">⚡ Verbos Irregulares de Clase (Aprender de memoria)</span>
+            <span class="chevron text-slate-400 text-xs">▼</span>
+          </summary>
+          <div class="px-4 pb-4 space-y-2.5 border-t border-slate-100 pt-3 text-xs">
+            <p class="text-slate-600">No siguen la regla de <code>-ed</code>. Toca cada tarjeta para escuchar Presente → Pasado:</p>
+            <div class="grid grid-cols-2 sm:grid-cols-3 gap-2">
+              <button onclick="speak('Wake. Woke.')" class="text-left bg-purple-50/70 hover:bg-purple-100 border border-purple-200 rounded-xl p-2.5"><div class="font-black text-purple-950">Wake → Woke 🔊</div><div class="text-[11px] text-slate-500">Despertar</div></button>
+              <button onclick="speak('Come. Came.')" class="text-left bg-purple-50/70 hover:bg-purple-100 border border-purple-200 rounded-xl p-2.5"><div class="font-black text-purple-950">Come → Came 🔊</div><div class="text-[11px] text-slate-500">Venir</div></button>
+              <button onclick="speak('Give. Gave.')" class="text-left bg-purple-50/70 hover:bg-purple-100 border border-purple-200 rounded-xl p-2.5"><div class="font-black text-purple-950">Give → Gave 🔊</div><div class="text-[11px] text-slate-500">Dar</div></button>
+              <button onclick="speak('Feed. Fed.')" class="text-left bg-purple-50/70 hover:bg-purple-100 border border-purple-200 rounded-xl p-2.5"><div class="font-black text-purple-950">Feed → Fed 🔊</div><div class="text-[11px] text-slate-500">Alimentar</div></button>
+              <button onclick="speak('Have. Had.')" class="text-left bg-purple-50/70 hover:bg-purple-100 border border-purple-200 rounded-xl p-2.5"><div class="font-black text-purple-950">Have → Had 🔊</div><div class="text-[11px] text-slate-500">Tener</div></button>
+              <button onclick="speak('Do. Did.')" class="text-left bg-purple-50/70 hover:bg-purple-100 border border-purple-200 rounded-xl p-2.5"><div class="font-black text-purple-950">Do → Did 🔊</div><div class="text-[11px] text-slate-500">Hacer</div></button>
+              <button onclick="speak('Be. Was. Were.')" class="text-left bg-indigo-50/70 hover:bg-indigo-100 border border-indigo-200 rounded-xl p-2.5"><div class="font-black text-indigo-950">Be → Was / Were 🔊</div><div class="text-[11px] text-slate-500">Ser / Estar</div></button>
+              <button onclick="speak('Drink. Drank.')" class="text-left bg-indigo-50/70 hover:bg-indigo-100 border border-indigo-200 rounded-xl p-2.5"><div class="font-black text-indigo-950">Drink → Drank 🔊</div><div class="text-[11px] text-slate-500">Beber</div></button>
+              <button onclick="speak('Catch. Caught.')" class="text-left bg-indigo-50/70 hover:bg-indigo-100 border border-indigo-200 rounded-xl p-2.5"><div class="font-black text-indigo-950">Catch → Caught 🔊</div><div class="text-[11px] text-slate-500">Tomar / Atrapar</div></button>
+              <button onclick="speak('Eat. Ate.')" class="text-left bg-indigo-50/70 hover:bg-indigo-100 border border-indigo-200 rounded-xl p-2.5"><div class="font-black text-indigo-950">Eat → Ate 🔊</div><div class="text-[11px] text-slate-500">Comer</div></button>
+              <button onclick="speak('Write. Wrote.')" class="text-left bg-indigo-50/70 hover:bg-indigo-100 border border-indigo-200 rounded-xl p-2.5"><div class="font-black text-indigo-950">Write → Wrote 🔊</div><div class="text-[11px] text-slate-500">Escribir</div></button>
+              <button onclick="speak('Feel. Felt.')" class="text-left bg-indigo-50/70 hover:bg-indigo-100 border border-indigo-200 rounded-xl p-2.5"><div class="font-black text-indigo-950">Feel → Felt 🔊</div><div class="text-[11px] text-slate-500">Sentir</div></button>
+              <button onclick="speak('Go. Went.')" class="text-left bg-indigo-50/70 hover:bg-indigo-100 border border-indigo-200 rounded-xl p-2.5"><div class="font-black text-indigo-950">Go → Went 🔊</div><div class="text-[11px] text-slate-500">Ir</div></button>
+              <button onclick="speak('Buy. Bought.')" class="text-left bg-indigo-50/70 hover:bg-indigo-100 border border-indigo-200 rounded-xl p-2.5"><div class="font-black text-indigo-950">Buy → Bought 🔊</div><div class="text-[11px] text-slate-500">Comprar</div></button>
+              <button onclick="speak('Sleep. Slept.')" class="text-left bg-indigo-50/70 hover:bg-indigo-100 border border-indigo-200 rounded-xl p-2.5"><div class="font-black text-indigo-950">Sleep → Slept 🔊</div><div class="text-[11px] text-slate-500">Dormir</div></button>
+            </div>
+          </div>
+        </details>
+
+        <!-- Lectura de Tarea: Mark's Day Yesterday -->
+        <details class="bg-white rounded-2xl border-2 border-teal-200 shadow-sm overflow-hidden">
+          <summary class="p-4 flex items-center justify-between cursor-pointer select-none min-h-[54px] bg-teal-50/60">
+            <span class="font-extrabold text-sm text-teal-950">📖 Lectura de Tarea: Mark's Day Yesterday</span>
+            <span class="chevron text-teal-600 text-xs">▼</span>
+          </summary>
+          <div class="px-4 pb-4 space-y-3 border-t border-teal-100 pt-3 text-xs">
+            <div class="flex flex-wrap gap-2">
+              <button type="button" onclick="speakB3Reading()" class="min-h-[40px] px-3.5 py-1.5 rounded-xl bg-teal-600 hover:bg-teal-700 text-white font-extrabold active:scale-95 transition">🔊 Escuchar Lectura Completa</button>
+              <button type="button" onclick="toggleB3ReadingEs()" class="min-h-[40px] px-3.5 py-1.5 rounded-xl bg-amber-50 hover:bg-amber-100 text-amber-800 border border-amber-200 font-extrabold active:scale-95 transition">🇪🇸 Ver / Ocultar Traducción</button>
+            </div>
+
+            <div id="b3-reading-en" class="bg-slate-50 border border-slate-200 rounded-xl p-3.5 leading-relaxed text-slate-800 space-y-2">
+              <p>Yesterday was a very busy day for Mark. He <strong>woke up</strong> at half past six, <strong>brushed</strong> his teeth, and <strong>drank</strong> a cup of hot coffee. He <strong>did not eat</strong> breakfast at home because he <strong>was</strong> late, so he <strong>caught</strong> the bus at quarter to seven and <strong>bought</strong> a sandwich on the way to work.</p>
+              <p>At the office, he <strong>worked</strong> on a report, <strong>wrote</strong> several emails, and <strong>finished</strong> his meeting before noon. For lunch, he <strong>ate</strong> chicken salad and <strong>drank</strong> orange juice with his coworkers. In the afternoon, he <strong>visited</strong> a client and <strong>felt</strong> a little tired.</p>
+              <p>Finally, Mark <strong>went</strong> home at six fifteen, <strong>cooked</strong> a simple dinner, and <strong>watched</strong> a movie. He <strong>did not stay</strong> up until midnight; he <strong>went</strong> to bed at ten o'clock and <strong>slept</strong> very well.</p>
+            </div>
+
+            <div id="b3-reading-es" class="hidden bg-amber-50/70 border border-amber-200 rounded-xl p-3.5 leading-relaxed text-slate-700 space-y-2">
+              <div class="font-black text-amber-900">🇪🇸 Traducción al Español</div>
+              <p>Ayer fue un día muy ocupado para Mark. Se despertó a las seis y media, se cepilló los dientes y tomó una taza de café caliente. No desayunó en casa porque iba tarde, así que tomó el autobús a las siete menos cuarto (6:45) y compró un sándwich camino al trabajo.</p>
+              <p>En la oficina, trabajó en un informe, escribió varios correos electrónicos y terminó su reunión antes del mediodía. Para el almuerzo, comió ensalada de pollo y tomó jugo de naranja con sus compañeros. En la tarde, visitó a un cliente y se sintió un poco cansado.</p>
+              <p>Finalmente, Mark fue a casa a las seis y cuarto (6:15), cocinó una cena sencilla y vio una película. No se quedó despierto hasta la medianoche; se acostó a las diez en punto y durmió muy bien.</p>
+            </div>
+
+            <!-- Preguntas de comprensión -->
+            <div class="space-y-2 pt-1">
+              <div class="font-black text-slate-800">❓ Preguntas de Comprensión (toca para ver y oír la respuesta)</div>
+              <details class="bg-slate-50 border border-slate-200 rounded-xl p-2.5">
+                <summary class="font-bold text-slate-800 cursor-pointer flex justify-between gap-2"><span>1. What time did Mark wake up?</span><span class="text-teal-600 shrink-0">Ver</span></summary>
+                <button onclick="speak('He woke up at half past six.')" class="mt-2 w-full text-left bg-white border border-teal-200 rounded-lg p-2 font-bold text-teal-900 flex justify-between">
+                  <span>He woke up at half past six (6:30). <span class="font-normal text-slate-500">(Se despertó a las 6:30)</span></span><span>🔊</span>
+                </button>
+              </details>
+              <details class="bg-slate-50 border border-slate-200 rounded-xl p-2.5">
+                <summary class="font-bold text-slate-800 cursor-pointer flex justify-between gap-2"><span>2. Did he have breakfast at home?</span><span class="text-teal-600 shrink-0">Ver</span></summary>
+                <button onclick="speak('No, he did not. He bought a sandwich on the way to work.')" class="mt-2 w-full text-left bg-white border border-teal-200 rounded-lg p-2 font-bold text-teal-900 flex justify-between">
+                  <span>No, he didn't. He bought a sandwich on the way to work. <span class="font-normal text-slate-500">(No, compró un sándwich en camino)</span></span><span>🔊</span>
+                </button>
+              </details>
+              <details class="bg-slate-50 border border-slate-200 rounded-xl p-2.5">
+                <summary class="font-bold text-slate-800 cursor-pointer flex justify-between gap-2"><span>3. What did he eat for lunch?</span><span class="text-teal-600 shrink-0">Ver</span></summary>
+                <button onclick="speak('He ate chicken salad and drank orange juice.')" class="mt-2 w-full text-left bg-white border border-teal-200 rounded-lg p-2 font-bold text-teal-900 flex justify-between">
+                  <span>He ate chicken salad and drank orange juice. <span class="font-normal text-slate-500">(Comió ensalada de pollo y tomó jugo de naranja)</span></span><span>🔊</span>
+                </button>
+              </details>
+            </div>
+          </div>
+        </details>
+      </div>
+    </section>
+
+    <!-- ======================================================= -->
     <!-- PESTAÑA 5: QUESTION BANK (PREGUNTAS + TAREA 45s)        -->
     <!-- ======================================================= -->
     <section id="tab-qbank" class="tab-panel hidden space-y-4">
@@ -1337,6 +1723,7 @@
           <button onclick="setQBankFilter('all')" data-qbfilter="all" class="qbfilter-btn shrink-0 px-3 py-1.5 rounded-xl text-xs font-bold bg-indigo-600 text-white">Todas</button>
           <button onclick="setQBankFilter('B1')" data-qbfilter="B1" class="qbfilter-btn shrink-0 px-3 py-1.5 rounded-xl text-xs font-bold bg-slate-100 text-slate-700">📘 B1 (Will / Going To)</button>
           <button onclick="setQBankFilter('B2')" data-qbfilter="B2" class="qbfilter-btn shrink-0 px-3 py-1.5 rounded-xl text-xs font-bold bg-slate-100 text-slate-700">🚀 B2 (Rutinas)</button>
+          <button onclick="setQBankFilter('B3')" data-qbfilter="B3" class="qbfilter-btn shrink-0 px-3 py-1.5 rounded-xl text-xs font-bold bg-slate-100 text-slate-700">🎓 B3 (Pasado / Hora)</button>
           <button id="qbfilter-classroom-btn" onclick="setQBankFilter('Classroom')" data-qbfilter="Classroom" class="hidden qbfilter-btn shrink-0 px-3 py-1.5 rounded-xl text-xs font-bold bg-emerald-50 text-emerald-700 border border-emerald-200">📚 Classroom</button>
         </div>
         <div class="flex gap-2">
@@ -1393,6 +1780,7 @@
             <button onclick="startDuoLesson('all')" data-duofilter="all" class="duofilter-btn px-2.5 py-1.5 rounded-lg text-xs font-bold bg-emerald-600 text-white">Mixto</button>
             <button onclick="startDuoLesson('B1')" data-duofilter="B1" class="duofilter-btn px-2.5 py-1.5 rounded-lg text-xs font-bold bg-white text-slate-700">B1</button>
             <button onclick="startDuoLesson('B2')" data-duofilter="B2" class="duofilter-btn px-2.5 py-1.5 rounded-lg text-xs font-bold bg-white text-slate-700">B2</button>
+            <button onclick="startDuoLesson('B3')" data-duofilter="B3" class="duofilter-btn px-2.5 py-1.5 rounded-lg text-xs font-bold bg-white text-slate-700">B3</button>
           </div>
           <div class="flex items-center gap-2 text-xs font-black">
             <span id="duo-hearts" class="text-rose-500">❤️❤️❤️</span>
@@ -1522,6 +1910,7 @@
             <button onclick="startQuiz('all')" data-qfilter="all" class="qfilter-btn px-3 py-1.5 rounded-xl text-xs font-bold bg-indigo-600 text-white">Todos</button>
             <button onclick="startQuiz('B1')" data-qfilter="B1" class="qfilter-btn px-3 py-1.5 rounded-xl text-xs font-bold bg-white border border-slate-200 text-slate-700">Solo B1</button>
             <button onclick="startQuiz('B2')" data-qfilter="B2" class="qfilter-btn px-3 py-1.5 rounded-xl text-xs font-bold bg-white border border-slate-200 text-slate-700">Solo B2</button>
+            <button onclick="startQuiz('B3')" data-qfilter="B3" class="qfilter-btn px-3 py-1.5 rounded-xl text-xs font-bold bg-white border border-slate-200 text-slate-700">Solo B3</button>
             <button id="qfilter-classroom-btn" onclick="startQuiz('Classroom')" data-qfilter="Classroom" class="hidden qfilter-btn px-3 py-1.5 rounded-xl text-xs font-bold bg-white border border-emerald-200 text-emerald-700">📚 Classroom</button>
           </div>
           <span id="quiz-progress-label" class="text-xs font-extrabold text-slate-500">Pregunta 1</span>
@@ -1627,6 +2016,7 @@
             <button onclick="startFillBlanks('all')" data-fbfilter="all" class="fbfilter-btn px-3 py-1 rounded-xl text-xs font-bold bg-indigo-600 text-white">Todos</button>
             <button onclick="startFillBlanks('B1')" data-fbfilter="B1" class="fbfilter-btn px-3 py-1 rounded-xl text-xs font-bold bg-slate-100 text-slate-700">B1</button>
             <button onclick="startFillBlanks('B2')" data-fbfilter="B2" class="fbfilter-btn px-3 py-1 rounded-xl text-xs font-bold bg-slate-100 text-slate-700">B2</button>
+            <button onclick="startFillBlanks('B3')" data-fbfilter="B3" class="fbfilter-btn px-3 py-1 rounded-xl text-xs font-bold bg-slate-100 text-slate-700">B3</button>
             <button id="fbfilter-classroom-btn" onclick="startFillBlanks('Classroom')" data-fbfilter="Classroom" class="hidden fbfilter-btn px-3 py-1 rounded-xl text-xs font-bold bg-emerald-50 text-emerald-700 border border-emerald-200">📚 Classroom</button>
           </div>
 
@@ -1678,7 +2068,7 @@
   <!-- BARRA INFERIOR MÓVIL (APP NATIVA)                         -->
   <!-- ========================================================= -->
   <nav class="md:hidden fixed bottom-0 inset-x-0 z-40 nav-safe bg-white/95 backdrop-blur-md border-t border-slate-200 shadow-[0_-4px_16px_rgba(0,0,0,0.05)]">
-    <div class="grid grid-cols-5 h-16 max-w-lg mx-auto">
+    <div class="grid grid-cols-6 h-16 max-w-lg mx-auto">
       <button onclick="switchTab('home')" data-nav="home" class="nav-btn flex flex-col items-center justify-center gap-0.5 text-[10px] font-bold text-slate-500">
         <span class="text-base">🏠</span><span>Inicio</span>
       </button>
@@ -1690,6 +2080,9 @@
       </button>
       <button onclick="switchTab('b2')" data-nav="b2" class="nav-btn flex flex-col items-center justify-center gap-0.5 text-[10px] font-bold text-slate-500">
         <span class="text-base">🚀</span><span>B2</span>
+      </button>
+      <button onclick="switchTab('b3')" data-nav="b3" class="nav-btn flex flex-col items-center justify-center gap-0.5 text-[10px] font-bold text-slate-500">
+        <span class="text-base">🎓</span><span>B3</span>
       </button>
       <button onclick="switchTab('qbank')" data-nav="qbank" class="nav-btn flex flex-col items-center justify-center gap-0.5 text-[10px] font-bold text-slate-500">
         <span class="text-base">🎙️</span><span>Q-Bank</span>

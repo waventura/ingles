@@ -244,6 +244,105 @@ function switchB2Sub(sub) {
     : 'min-h-[44px] rounded-xl font-extrabold text-xs transition text-slate-600';
 }
 
+function switchB3Sub(sub) {
+  const isTime = sub === 'time';
+  document.getElementById('b3-time-view')?.classList.toggle('hidden', !isTime);
+  document.getElementById('b3-past-view')?.classList.toggle('hidden', isTime);
+  const bTime = document.getElementById('subtab-b3-time');
+  const bPast = document.getElementById('subtab-b3-past');
+  if (bTime) bTime.className = isTime
+    ? 'min-h-[44px] rounded-xl font-extrabold text-xs transition bg-white text-teal-700 shadow-sm'
+    : 'min-h-[44px] rounded-xl font-extrabold text-xs transition text-slate-600';
+  if (bPast) bPast.className = !isTime
+    ? 'min-h-[44px] rounded-xl font-extrabold text-xs transition bg-white text-emerald-700 shadow-sm'
+    : 'min-h-[44px] rounded-xl font-extrabold text-xs transition text-slate-600';
+}
+
+const B3_NUM_WORDS = {
+  1: 'one', 2: 'two', 3: 'three', 4: 'four', 5: 'five', 6: 'six',
+  7: 'seven', 8: 'eight', 9: 'nine', 10: 'ten', 11: 'eleven', 12: 'twelve',
+  15: 'fifteen', 20: 'twenty', 25: 'twenty-five', 30: 'thirty', 35: 'thirty-five',
+  40: 'forty', 45: 'forty-five', 50: 'fifty', 55: 'fifty-five'
+};
+
+function getB3ClockTexts_(h, m, p) {
+  const hWord = B3_NUM_WORDS[h] || String(h);
+  const nextH = h === 12 ? 1 : h + 1;
+  const nextHWord = B3_NUM_WORDS[nextH] || String(nextH);
+
+  let digital = '';
+  let analog = '';
+
+  if (m === 0) {
+    if (h === 12 && p === 'PM') {
+      digital = "It's twelve o'clock (Noon).";
+      analog = "It's noon (mediodía).";
+    } else if (h === 12 && p === 'AM') {
+      digital = "It's twelve o'clock (Midnight).";
+      analog = "It's midnight (medianoche).";
+    } else {
+      const part = p === 'AM' ? 'in the morning' : (h >= 6 ? 'in the evening' : 'in the afternoon');
+      digital = `It's ${hWord} o'clock.`;
+      analog = `It's ${hWord} o'clock ${part}.`;
+    }
+  } else {
+    const mDig = m < 10 ? `oh-${B3_NUM_WORDS[m]}` : (B3_NUM_WORDS[m] || String(m));
+    digital = `It's ${hWord} ${mDig}.`;
+
+    if (m === 15) analog = `It's quarter past ${hWord}.`;
+    else if (m === 30) analog = `It's half past ${hWord}.`;
+    else if (m === 45) analog = `It's a quarter to ${nextHWord}.`;
+    else if (m < 30) analog = `It's ${B3_NUM_WORDS[m]} past ${hWord}.`;
+    else analog = `It's ${B3_NUM_WORDS[60 - m]} to ${nextHWord}.`;
+  }
+  return { digital, analog };
+}
+
+function updateB3Clock() {
+  const hEl = document.getElementById('b3-clock-h');
+  const mEl = document.getElementById('b3-clock-m');
+  const pEl = document.getElementById('b3-clock-p');
+  if (!hEl || !mEl || !pEl) return;
+  const h = parseInt(hEl.value, 10) || 10;
+  const m = parseInt(mEl.value, 10) || 0;
+  const p = pEl.value || 'AM';
+  const disp = document.getElementById('b3-clock-display');
+  const digEl = document.getElementById('b3-clock-digital');
+  const anaEl = document.getElementById('b3-clock-analog');
+  if (disp) disp.textContent = `${h}:${String(m).padStart(2, '0')} ${p}`;
+  const { digital, analog } = getB3ClockTexts_(h, m, p);
+  if (digEl) digEl.textContent = digital;
+  if (anaEl) anaEl.textContent = analog;
+}
+
+function setB3Clock(h, m, p) {
+  const hEl = document.getElementById('b3-clock-h');
+  const mEl = document.getElementById('b3-clock-m');
+  const pEl = document.getElementById('b3-clock-p');
+  if (hEl) hEl.value = String(h);
+  if (mEl) mEl.value = String(m);
+  if (pEl) pEl.value = p;
+  updateB3Clock();
+  speakB3Clock('analog');
+}
+
+function speakB3Clock(mode) {
+  const el = document.getElementById(mode === 'digital' ? 'b3-clock-digital' : 'b3-clock-analog');
+  if (!el) return;
+  const clean = el.textContent.replace(/\s*\([^)]*\)/g, '').trim();
+  speak(clean);
+}
+
+function speakB3Reading() {
+  const el = document.getElementById('b3-reading-en');
+  if (!el) return;
+  speak(el.innerText.replace(/\s+/g, ' ').trim());
+}
+
+function toggleB3ReadingEs() {
+  document.getElementById('b3-reading-es')?.classList.toggle('hidden');
+}
+
 function switchReinforceSub(sub) {
   const views = {
     builder: 'ref-builder-view',
@@ -343,7 +442,7 @@ function renderChecklists() {
     return `
       <label class="flex items-center gap-2.5 p-2.5 rounded-xl border cursor-pointer transition min-h-[46px] ${checked ? 'bg-emerald-50 border-emerald-200' : 'bg-slate-50 border-slate-200'}">
         <input type="checkbox" ${checked ? 'checked' : ''} onchange="toggleTopic('${t.id}')" class="w-4 h-4 accent-emerald-600 rounded" />
-        <span class="px-1.5 py-0.5 rounded text-[10px] font-black ${t.level === 'B1' ? 'bg-indigo-100 text-indigo-700' : 'bg-purple-100 text-purple-700'}">${t.level}</span>
+        <span class="px-1.5 py-0.5 rounded text-[10px] font-black ${t.level === 'B1' ? 'bg-indigo-100 text-indigo-700' : t.level === 'B3' ? 'bg-teal-100 text-teal-800' : 'bg-purple-100 text-purple-700'}">${t.level}</span>
         <span class="text-xs font-semibold ${checked ? 'line-through text-emerald-800' : 'text-slate-700'}">${escapeHtml(t.title)}</span>
       </label>
     `;
@@ -836,7 +935,7 @@ function renderQuestionBank() {
         <div class="flex items-start justify-between gap-2">
           <div class="space-y-1 min-w-0">
             <div class="flex flex-wrap items-center gap-1.5">
-              <span class="px-2 py-0.5 rounded-md ${item.fromClassroom ? 'bg-emerald-600' : item.level === 'B1' ? 'bg-blue-600' : 'bg-indigo-600'} text-white text-[10px] font-black">${item.fromClassroom ? '📚 Classroom' : item.level + ' #' + item.num}</span>
+              <span class="px-2 py-0.5 rounded-md ${item.fromClassroom ? 'bg-emerald-600' : item.level === 'B1' ? 'bg-blue-600' : item.level === 'B3' ? 'bg-teal-600' : 'bg-indigo-600'} text-white text-[10px] font-black">${item.fromClassroom ? '📚 Classroom' : item.level + ' #' + item.num}</span>
               <span class="px-2 py-0.5 rounded-md bg-purple-100 text-purple-800 text-[10px] font-bold">${escapeHtml(item.tense)}</span>
             </div>
             <h4 class="font-extrabold text-sm text-slate-900 leading-snug">${escapeHtml(item.q)}</h4>
@@ -2393,12 +2492,15 @@ function openDuoLesson(filter) {
 function buildDuoSteps_(filter) {
   const steps = [];
   const allCards = (BASE_DATA.baseFlashcards || []).filter(c => c.en && c.es && !c.en.includes('→') && !c.en.includes('vs.'));
+  const filteredCards = filter === 'B3'
+    ? allCards.filter(c => c.cat && c.cat.includes('(B3)'))
+    : allCards;
   const allBuilders = ((BASE_DATA.reinforcement && BASE_DATA.reinforcement.sentenceBuilder) || []).filter(s => filter === 'all' || s.level === filter);
   const allFills = getAllFillBlanks().filter(f => filter === 'all' || f.level === filter);
   const allQuiz = getAllQuizQuestions().filter(q => filter === 'all' || q.level === filter);
 
   // 2 Listening exercises
-  const listenPool = shuffleArr_(allCards);
+  const listenPool = shuffleArr_(filteredCards.length >= 3 ? filteredCards : allCards);
   listenPool.slice(0, 2).forEach(card => {
     const distractors = shuffleArr_(allCards.filter(c => c.es !== card.es)).slice(0, 2).map(c => c.es);
     const opts = shuffleArr_([card.es, ...distractors]);
