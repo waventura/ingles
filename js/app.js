@@ -247,17 +247,99 @@ function switchB2Sub(sub) {
 }
 
 function switchB3Sub(sub) {
-  const isTime = sub === 'time';
-  document.getElementById('b3-time-view')?.classList.toggle('hidden', !isTime);
-  document.getElementById('b3-past-view')?.classList.toggle('hidden', isTime);
-  const bTime = document.getElementById('subtab-b3-time');
-  const bPast = document.getElementById('subtab-b3-past');
-  if (bTime) bTime.className = isTime
-    ? 'min-h-[44px] rounded-xl font-extrabold text-xs transition bg-white text-teal-700 shadow-sm'
-    : 'min-h-[44px] rounded-xl font-extrabold text-xs transition text-slate-600';
-  if (bPast) bPast.className = !isTime
-    ? 'min-h-[44px] rounded-xl font-extrabold text-xs transition bg-white text-emerald-700 shadow-sm'
-    : 'min-h-[44px] rounded-xl font-extrabold text-xs transition text-slate-600';
+  const views = { time: 'b3-time-view', past: 'b3-past-view', bank: 'b3-bank-view' };
+  const btns = { time: 'subtab-b3-time', past: 'subtab-b3-past', bank: 'subtab-b3-bank' };
+  Object.keys(views).forEach(k => {
+    const active = k === sub;
+    document.getElementById(views[k])?.classList.toggle('hidden', !active);
+    const btn = document.getElementById(btns[k]);
+    if (btn) {
+      btn.className = active
+        ? `min-h-[44px] rounded-xl font-extrabold text-xs transition bg-white ${k === 'time' ? 'text-teal-700' : k === 'past' ? 'text-emerald-700' : 'text-indigo-700'} shadow-sm px-1.5`
+        : 'min-h-[44px] rounded-xl font-extrabold text-xs transition text-slate-600 px-1.5';
+    }
+  });
+  if (sub === 'bank') renderB3VerbBank();
+}
+
+let currentB3BankFilter = 'all';
+
+function setB3BankFilter(f) {
+  currentB3BankFilter = f || 'all';
+  document.querySelectorAll('.b3bank-filter-btn').forEach(btn => {
+    const active = btn.dataset.bankf === currentB3BankFilter;
+    btn.className = active
+      ? 'b3bank-filter-btn px-2.5 py-1.5 rounded-xl text-xs font-bold bg-indigo-600 text-white'
+      : 'b3bank-filter-btn px-2.5 py-1.5 rounded-xl text-xs font-bold bg-slate-100 text-slate-700';
+  });
+  renderB3VerbBank();
+}
+
+function renderB3VerbBank() {
+  const el = document.getElementById('b3-verb-bank-list');
+  const countEl = document.getElementById('b3-bank-count');
+  if (!el) return;
+
+  const regs = (BASE_DATA.b3RegularVerbs || []).map(v => ({
+    kind: 'regular',
+    base: v.base,
+    past: v.past,
+    part: v.past,
+    es: v.es,
+    sound: v.sound
+  }));
+  const irregs = (BASE_DATA.b3IrregularVerbs || []).map(v => ({
+    kind: 'irregular',
+    base: v.base,
+    past: v.past,
+    part: v.part,
+    es: v.es,
+    sound: ''
+  }));
+
+  let list = [];
+  if (currentB3BankFilter === 'all') list = [...irregs, ...regs];
+  else if (currentB3BankFilter === 'irregular') list = irregs;
+  else if (currentB3BankFilter === '/id/') list = regs.filter(v => v.sound === '/id/');
+  else if (currentB3BankFilter === '/t/') list = regs.filter(v => v.sound === '/t/');
+  else if (currentB3BankFilter === '/d/') list = regs.filter(v => v.sound === '/d/');
+
+  const q = (document.getElementById('b3-bank-search')?.value || '').trim().toLowerCase();
+  if (q) {
+    list = list.filter(v =>
+      [v.base, v.past, v.part, v.es, v.sound].some(s => (s || '').toLowerCase().includes(q))
+    );
+  }
+
+  if (countEl) countEl.textContent = `Mostrando ${list.length} verbos`;
+  if (!list.length) {
+    el.innerHTML = `<div class="sm:col-span-2 text-center py-6 text-xs text-slate-400 font-bold">No se encontraron verbos con "${escapeHtml(q)}".</div>`;
+    return;
+  }
+
+  el.innerHTML = list.map(v => {
+    const isIrreg = v.kind === 'irregular';
+    const speakText = isIrreg
+      ? `${v.base.replace(/\([^)]*\)/g, '')}. ${v.past.replace(/\//g, ', ')}. ${v.part.replace(/\//g, ', ')}.`
+      : `${v.base}. ${v.past}.`;
+    const badge = isIrreg
+      ? `<span class="px-2 py-0.5 rounded-md bg-purple-100 text-purple-800 text-[10px] font-black shrink-0">Irregular</span>`
+      : `<span class="px-2 py-0.5 rounded-md ${v.sound === '/id/' ? 'bg-amber-100 text-amber-800' : v.sound === '/t/' ? 'bg-sky-100 text-sky-800' : 'bg-emerald-100 text-emerald-800'} text-[10px] font-black shrink-0">Reg ${escapeHtml(v.sound)}</span>`;
+    return `
+      <button type="button" onclick="speak('${escapeAttr(speakText)}')" class="text-left bg-slate-50 hover:bg-indigo-50/70 border border-slate-200 rounded-xl p-2.5 flex items-start justify-between gap-2 active:scale-[0.99] transition">
+        <div class="min-w-0 space-y-0.5">
+          <div class="font-black text-xs sm:text-sm text-slate-900">
+            ${escapeHtml(v.base)} → <span class="text-indigo-700">${escapeHtml(v.past)}</span>${isIrreg ? ` <span class="text-slate-400 font-bold text-[11px]">/ ${escapeHtml(v.part)}</span>` : ''}
+          </div>
+          <div class="text-[11px] text-slate-500">${escapeHtml(v.es)}</div>
+        </div>
+        <div class="flex flex-col items-end gap-1 shrink-0">
+          ${badge}
+          <span class="text-xs">🔊</span>
+        </div>
+      </button>
+    `;
+  }).join('');
 }
 
 const B3_NUM_WORDS = {
@@ -904,14 +986,14 @@ function updateTimerDisplay() {
   const disp = document.getElementById('timer-display');
   const status = document.getElementById('timer-status');
   disp.textContent = `${m}:${s}`;
-  if (timerSeconds >= 45) {
+  if (timerSeconds >= 60) {
     disp.classList.remove('text-white');
     disp.classList.add('text-emerald-400');
-    status.textContent = '🎉 ¡Meta de 45s alcanzada! Sigue cerrando tu idea.';
+    status.textContent = '🎉 ¡Meta de 1:00 min alcanzada! Sigue cerrando tu idea.';
   } else {
     disp.classList.add('text-white');
     disp.classList.remove('text-emerald-400');
-    status.textContent = `Faltan ${45 - timerSeconds}s para la meta de 45s`;
+    status.textContent = `Faltan ${60 - timerSeconds}s para la meta de 01:00`;
   }
 }
 function toggleTimer() {
@@ -927,7 +1009,7 @@ function toggleTimer() {
     timerInterval = setInterval(() => {
       timerSeconds++;
       updateTimerDisplay();
-      if (timerSeconds === 45 && navigator.vibrate) navigator.vibrate([120, 60, 120]);
+      if (timerSeconds === 60 && navigator.vibrate) navigator.vibrate([120, 60, 120]);
     }, 1000);
   }
 }
@@ -2931,6 +3013,7 @@ function renderAllDynamic() {
   renderB2Extra();
   renderCefrModules();
   renderB3PastVerbs();
+  renderB3VerbBank();
   renderHomeworkScript();
   renderHomeworkAudios();
   updateTimerDisplay();

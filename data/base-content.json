@@ -109,6 +109,11 @@
       "id": "b3_2",
       "level": "B3",
       "title": "2. Simple Past (Regulares, Irregulares y Pronunciación -ed)"
+    },
+    {
+      "id": "b3_3",
+      "level": "B3",
+      "title": "3. Banco Completo de Verbos (Irregulares + Regulares /t/, /d/, /id/)"
     }
   ],
   "connectors": [
@@ -2668,6 +2673,42 @@
       "es": "A tiempo / En punto (exacto)",
       "ex": "The class starts at eight o'clock sharp.",
       "exEs": "La clase empieza a las ocho en punto exactas."
+    },
+    {
+      "cat": "Simple Past (B3)",
+      "en": "Write → Wrote",
+      "pron": "/rait - rout/",
+      "es": "Escribir → Escribió",
+      "ex": "She wrote 3 pages of notes last weekend.",
+      "exEs": "Ella escribió 3 páginas de apuntes el fin de semana pasado.",
+      "uses": [
+        "Negativo: I didn't write the report yesterday.",
+        "Pregunta: Did you write your notes?"
+      ]
+    },
+    {
+      "cat": "Simple Past (B3)",
+      "en": "Feel → Felt",
+      "pron": "/fiil - felt/",
+      "es": "Sentir → Sintió",
+      "ex": "Mark felt a little tired in the afternoon.",
+      "exEs": "Mark se sintió un poco cansado en la tarde.",
+      "uses": [
+        "Negativo: I didn't feel nervous in the exam.",
+        "Pregunta: How did you feel yesterday?"
+      ]
+    },
+    {
+      "cat": "Simple Past (B3)",
+      "en": "Teach → Taught",
+      "pron": "/tich - tot/",
+      "es": "Enseñar → Enseñó",
+      "ex": "The teacher taught us the three -ed sounds.",
+      "exEs": "El profesor nos enseñó los tres sonidos de -ed.",
+      "uses": [
+        "Negativo: He didn't teach on Sunday.",
+        "Familia -aught: catch → caught, teach → taught."
+      ]
     }
   ],
   "quizBank": [
@@ -3546,6 +3587,30 @@
       "ans": 0,
       "exp": "Son verbos irregulares: Leave → Left, Meet → Met, Speak → Spoke.",
       "es": "\"Salió / Conoció / Habló.\""
+    },
+    {
+      "level": "B3",
+      "q": "¿Qué hora exacta es \"Half past ten\"? (We had a meeting at half past ten)",
+      "opts": [
+        "10:15",
+        "10:30",
+        "9:30"
+      ],
+      "ans": 1,
+      "exp": "\"Half past\" siempre significa y media: half past ten = 10:30.",
+      "es": "\"Tuvimos una reunión a las diez y media.\""
+    },
+    {
+      "level": "B3",
+      "q": "Completa correctamente en pasado negativo: \"The train ___ on time this morning.\"",
+      "opts": [
+        "did not left",
+        "did not leave",
+        "not left"
+      ],
+      "ans": 1,
+      "exp": "Regla de oro: cuando aparece \"did not / didn't\", el verbo vuelve a su forma base (leave).",
+      "es": "\"El tren no salió a tiempo esta mañana.\""
     }
   ],
   "homework": {
@@ -7217,6 +7282,1372 @@
       "negEs": "No quisimos quedarnos hasta medianoche.",
       "qEn": "Did you want to go to the party?",
       "qEs": "¿Querías ir a la fiesta?"
+    }
+  ],
+  "b3RegularVerbs": [
+    {
+      "base": "Accept",
+      "past": "Accepted",
+      "es": "Aceptar",
+      "sound": "/id/"
+    },
+    {
+      "base": "Count",
+      "past": "Counted",
+      "es": "Contar",
+      "sound": "/id/"
+    },
+    {
+      "base": "Date",
+      "past": "Dated",
+      "es": "Citar",
+      "sound": "/id/"
+    },
+    {
+      "base": "End",
+      "past": "Ended",
+      "es": "Terminar",
+      "sound": "/id/"
+    },
+    {
+      "base": "Expect",
+      "past": "Expected",
+      "es": "Esperar",
+      "sound": "/id/"
+    },
+    {
+      "base": "Intend",
+      "past": "Intended",
+      "es": "Intentar",
+      "sound": "/id/"
+    },
+    {
+      "base": "Need",
+      "past": "Needed",
+      "es": "Necesitar",
+      "sound": "/id/"
+    },
+    {
+      "base": "Plant",
+      "past": "Planted",
+      "es": "Plantar",
+      "sound": "/id/"
+    },
+    {
+      "base": "Point",
+      "past": "Pointed",
+      "es": "Señalar",
+      "sound": "/id/"
+    },
+    {
+      "base": "Rent",
+      "past": "Rented",
+      "es": "Rentar",
+      "sound": "/id/"
+    },
+    {
+      "base": "Repeat",
+      "past": "Repeated",
+      "es": "Repetir",
+      "sound": "/id/"
+    },
+    {
+      "base": "Resist",
+      "past": "Resisted",
+      "es": "Resistir",
+      "sound": "/id/"
+    },
+    {
+      "base": "Start",
+      "past": "Started",
+      "es": "Empezar",
+      "sound": "/id/"
+    },
+    {
+      "base": "Visit",
+      "past": "Visited",
+      "es": "Visitar",
+      "sound": "/id/"
+    },
+    {
+      "base": "Wait",
+      "past": "Waited",
+      "es": "Esperar",
+      "sound": "/id/"
+    },
+    {
+      "base": "Want",
+      "past": "Wanted",
+      "es": "Querer",
+      "sound": "/id/"
+    },
+    {
+      "base": "Ask",
+      "past": "Asked",
+      "es": "Preguntar",
+      "sound": "/t/"
+    },
+    {
+      "base": "Cook",
+      "past": "Cooked",
+      "es": "Cocinar",
+      "sound": "/t/"
+    },
+    {
+      "base": "Dance",
+      "past": "Danced",
+      "es": "Bailar",
+      "sound": "/t/"
+    },
+    {
+      "base": "Dress",
+      "past": "Dressed",
+      "es": "Vestir",
+      "sound": "/t/"
+    },
+    {
+      "base": "Erase",
+      "past": "Erased",
+      "es": "Borrar",
+      "sound": "/t/"
+    },
+    {
+      "base": "Finish",
+      "past": "Finished",
+      "es": "Terminar",
+      "sound": "/t/"
+    },
+    {
+      "base": "Help",
+      "past": "Helped",
+      "es": "Ayudar",
+      "sound": "/t/"
+    },
+    {
+      "base": "Jump",
+      "past": "Jumped",
+      "es": "Brincar / Saltar",
+      "sound": "/t/"
+    },
+    {
+      "base": "Kiss",
+      "past": "Kissed",
+      "es": "Besar",
+      "sound": "/t/"
+    },
+    {
+      "base": "Like",
+      "past": "Liked",
+      "es": "Gustar",
+      "sound": "/t/"
+    },
+    {
+      "base": "Look",
+      "past": "Looked",
+      "es": "Mirar",
+      "sound": "/t/"
+    },
+    {
+      "base": "Miss",
+      "past": "Missed",
+      "es": "Extrañar",
+      "sound": "/t/"
+    },
+    {
+      "base": "Practice",
+      "past": "Practiced",
+      "es": "Practicar",
+      "sound": "/t/"
+    },
+    {
+      "base": "Push",
+      "past": "Pushed",
+      "es": "Empujar",
+      "sound": "/t/"
+    },
+    {
+      "base": "Shop",
+      "past": "Shopped",
+      "es": "Comprar",
+      "sound": "/t/"
+    },
+    {
+      "base": "Smoke",
+      "past": "Smoked",
+      "es": "Fumar",
+      "sound": "/t/"
+    },
+    {
+      "base": "Stop",
+      "past": "Stopped",
+      "es": "Detener",
+      "sound": "/t/"
+    },
+    {
+      "base": "Talk",
+      "past": "Talked",
+      "es": "Hablar",
+      "sound": "/t/"
+    },
+    {
+      "base": "Use",
+      "past": "Used",
+      "es": "Usar",
+      "sound": "/t/"
+    },
+    {
+      "base": "Walk",
+      "past": "Walked",
+      "es": "Caminar",
+      "sound": "/t/"
+    },
+    {
+      "base": "Wash",
+      "past": "Washed",
+      "es": "Lavar",
+      "sound": "/t/"
+    },
+    {
+      "base": "Watch",
+      "past": "Watched",
+      "es": "Ver / Mirar",
+      "sound": "/t/"
+    },
+    {
+      "base": "Wish",
+      "past": "Wished",
+      "es": "Desear",
+      "sound": "/t/"
+    },
+    {
+      "base": "Work",
+      "past": "Worked",
+      "es": "Trabajar",
+      "sound": "/t/"
+    },
+    {
+      "base": "Answer",
+      "past": "Answered",
+      "es": "Responder",
+      "sound": "/d/"
+    },
+    {
+      "base": "Arrive",
+      "past": "Arrived",
+      "es": "Llegar / Arribar",
+      "sound": "/d/"
+    },
+    {
+      "base": "Belong",
+      "past": "Belonged",
+      "es": "Pertenecer",
+      "sound": "/d/"
+    },
+    {
+      "base": "Call",
+      "past": "Called",
+      "es": "Llamar",
+      "sound": "/d/"
+    },
+    {
+      "base": "Change",
+      "past": "Changed",
+      "es": "Cambiar",
+      "sound": "/d/"
+    },
+    {
+      "base": "Clean",
+      "past": "Cleaned",
+      "es": "Limpiar",
+      "sound": "/d/"
+    },
+    {
+      "base": "Climb",
+      "past": "Climbed",
+      "es": "Escalar",
+      "sound": "/d/"
+    },
+    {
+      "base": "Close",
+      "past": "Closed",
+      "es": "Cerrar",
+      "sound": "/d/"
+    },
+    {
+      "base": "Consider",
+      "past": "Considered",
+      "es": "Considerar",
+      "sound": "/d/"
+    },
+    {
+      "base": "Dare",
+      "past": "Dared",
+      "es": "Retar",
+      "sound": "/d/"
+    },
+    {
+      "base": "Deliver",
+      "past": "Delivered",
+      "es": "Entregar",
+      "sound": "/d/"
+    },
+    {
+      "base": "Enjoy",
+      "past": "Enjoyed",
+      "es": "Disfrutar",
+      "sound": "/d/"
+    },
+    {
+      "base": "Fill",
+      "past": "Filled",
+      "es": "Llenar",
+      "sound": "/d/"
+    },
+    {
+      "base": "Follow",
+      "past": "Followed",
+      "es": "Seguir",
+      "sound": "/d/"
+    },
+    {
+      "base": "Hurry",
+      "past": "Hurried",
+      "es": "Apurar / Darse prisa",
+      "sound": "/d/"
+    },
+    {
+      "base": "Learn",
+      "past": "Learned",
+      "es": "Aprender",
+      "sound": "/d/"
+    },
+    {
+      "base": "Listen",
+      "past": "Listened",
+      "es": "Escuchar",
+      "sound": "/d/"
+    },
+    {
+      "base": "Live",
+      "past": "Lived",
+      "es": "Vivir",
+      "sound": "/d/"
+    },
+    {
+      "base": "Love",
+      "past": "Loved",
+      "es": "Amar",
+      "sound": "/d/"
+    },
+    {
+      "base": "Name",
+      "past": "Named",
+      "es": "Nombrar",
+      "sound": "/d/"
+    },
+    {
+      "base": "Offer",
+      "past": "Offered",
+      "es": "Ofrecer",
+      "sound": "/d/"
+    },
+    {
+      "base": "Open",
+      "past": "Opened",
+      "es": "Abrir",
+      "sound": "/d/"
+    },
+    {
+      "base": "Order",
+      "past": "Ordered",
+      "es": "Ordenar",
+      "sound": "/d/"
+    },
+    {
+      "base": "Plan",
+      "past": "Planned",
+      "es": "Planear",
+      "sound": "/d/"
+    },
+    {
+      "base": "Play",
+      "past": "Played",
+      "es": "Jugar",
+      "sound": "/d/"
+    },
+    {
+      "base": "Rain",
+      "past": "Rained",
+      "es": "Llover",
+      "sound": "/d/"
+    },
+    {
+      "base": "Remember",
+      "past": "Remembered",
+      "es": "Recordar",
+      "sound": "/d/"
+    },
+    {
+      "base": "Show",
+      "past": "Showed",
+      "es": "Mostrar",
+      "sound": "/d/"
+    },
+    {
+      "base": "Stay",
+      "past": "Stayed",
+      "es": "Permanecer",
+      "sound": "/d/"
+    },
+    {
+      "base": "Study",
+      "past": "Studied",
+      "es": "Estudiar",
+      "sound": "/d/"
+    },
+    {
+      "base": "Travel",
+      "past": "Traveled",
+      "es": "Viajar",
+      "sound": "/d/"
+    },
+    {
+      "base": "Try",
+      "past": "Tried",
+      "es": "Intentar / Tratar",
+      "sound": "/d/"
+    },
+    {
+      "base": "Turn",
+      "past": "Turned",
+      "es": "Voltear / Dar vuelta",
+      "sound": "/d/"
+    }
+  ],
+  "b3IrregularVerbs": [
+    {
+      "base": "Arise",
+      "past": "Arose",
+      "part": "Arisen",
+      "es": "Surgir, Levantarse"
+    },
+    {
+      "base": "Awake",
+      "past": "Awoke",
+      "part": "Awoken",
+      "es": "Despertarse"
+    },
+    {
+      "base": "Be (am, are, is)",
+      "past": "Was / Were",
+      "part": "Been",
+      "es": "Ser / Estar"
+    },
+    {
+      "base": "Bear",
+      "past": "Bore",
+      "part": "Borne / Born",
+      "es": "Soportar, dar a luz"
+    },
+    {
+      "base": "Beat",
+      "past": "Beat",
+      "part": "Beaten",
+      "es": "Golpear"
+    },
+    {
+      "base": "Become",
+      "past": "Became",
+      "part": "Become",
+      "es": "Llegar a ser"
+    },
+    {
+      "base": "Begin",
+      "past": "Began",
+      "part": "Begun",
+      "es": "Empezar"
+    },
+    {
+      "base": "Bend",
+      "past": "Bent",
+      "part": "Bent",
+      "es": "Doblar"
+    },
+    {
+      "base": "Bet",
+      "past": "Bet",
+      "part": "Bet",
+      "es": "Apostar"
+    },
+    {
+      "base": "Bind",
+      "past": "Bound",
+      "part": "Bound",
+      "es": "Atar, encuadernar"
+    },
+    {
+      "base": "Bid",
+      "past": "Bid",
+      "part": "Bid",
+      "es": "Pujar"
+    },
+    {
+      "base": "Bite",
+      "past": "Bit",
+      "part": "Bitten",
+      "es": "Morder"
+    },
+    {
+      "base": "Bleed",
+      "past": "Bled",
+      "part": "Bled",
+      "es": "Sangrar"
+    },
+    {
+      "base": "Blow",
+      "past": "Blew",
+      "part": "Blown",
+      "es": "Soplar"
+    },
+    {
+      "base": "Break",
+      "past": "Broke",
+      "part": "Broken",
+      "es": "Romper"
+    },
+    {
+      "base": "Breed",
+      "past": "Bred",
+      "part": "Bred",
+      "es": "Criar"
+    },
+    {
+      "base": "Bring",
+      "past": "Brought",
+      "part": "Brought",
+      "es": "Traer / Llevar"
+    },
+    {
+      "base": "Broadcast",
+      "past": "Broadcast",
+      "part": "Broadcast",
+      "es": "Radiar"
+    },
+    {
+      "base": "Build",
+      "past": "Built",
+      "part": "Built",
+      "es": "Edificar"
+    },
+    {
+      "base": "Burn",
+      "past": "Burnt / Burned",
+      "part": "Burnt / Burned",
+      "es": "Quemar"
+    },
+    {
+      "base": "Burst",
+      "past": "Burst",
+      "part": "Burst",
+      "es": "Reventar"
+    },
+    {
+      "base": "Buy",
+      "past": "Bought",
+      "part": "Bought",
+      "es": "Comprar"
+    },
+    {
+      "base": "Cast",
+      "past": "Cast",
+      "part": "Cast",
+      "es": "Arrojar"
+    },
+    {
+      "base": "Catch",
+      "past": "Caught",
+      "part": "Caught",
+      "es": "Coger / Atrapar / Tomar (bus)"
+    },
+    {
+      "base": "Come",
+      "past": "Came",
+      "part": "Come",
+      "es": "Venir"
+    },
+    {
+      "base": "Cost",
+      "past": "Cost",
+      "part": "Cost",
+      "es": "Costar"
+    },
+    {
+      "base": "Cut",
+      "past": "Cut",
+      "part": "Cut",
+      "es": "Cortar"
+    },
+    {
+      "base": "Choose",
+      "past": "Chose",
+      "part": "Chosen",
+      "es": "Elegir"
+    },
+    {
+      "base": "Cling",
+      "past": "Clung",
+      "part": "Clung",
+      "es": "Agarrarse"
+    },
+    {
+      "base": "Creep",
+      "past": "Crept",
+      "part": "Crept",
+      "es": "Arrastrarse"
+    },
+    {
+      "base": "Deal",
+      "past": "Dealt",
+      "part": "Dealt",
+      "es": "Tratar"
+    },
+    {
+      "base": "Dig",
+      "past": "Dug",
+      "part": "Dug",
+      "es": "Cavar"
+    },
+    {
+      "base": "Do (Does)",
+      "past": "Did",
+      "part": "Done",
+      "es": "Hacer"
+    },
+    {
+      "base": "Draw",
+      "past": "Drew",
+      "part": "Drawn",
+      "es": "Dibujar"
+    },
+    {
+      "base": "Dream",
+      "past": "Dreamt / Dreamed",
+      "part": "Dreamt / Dreamed",
+      "es": "Soñar"
+    },
+    {
+      "base": "Drink",
+      "past": "Drank",
+      "part": "Drunk",
+      "es": "Beber"
+    },
+    {
+      "base": "Drive",
+      "past": "Drove",
+      "part": "Driven",
+      "es": "Conducir"
+    },
+    {
+      "base": "Eat",
+      "past": "Ate",
+      "part": "Eaten",
+      "es": "Comer"
+    },
+    {
+      "base": "Fall",
+      "past": "Fell",
+      "part": "Fallen",
+      "es": "Caer"
+    },
+    {
+      "base": "Feed",
+      "past": "Fed",
+      "part": "Fed",
+      "es": "Alimentar"
+    },
+    {
+      "base": "Feel",
+      "past": "Felt",
+      "part": "Felt",
+      "es": "Sentir"
+    },
+    {
+      "base": "Fight",
+      "past": "Fought",
+      "part": "Fought",
+      "es": "Luchar"
+    },
+    {
+      "base": "Find",
+      "past": "Found",
+      "part": "Found",
+      "es": "Encontrar"
+    },
+    {
+      "base": "Flee",
+      "past": "Fled",
+      "part": "Fled",
+      "es": "Huir"
+    },
+    {
+      "base": "Fly",
+      "past": "Flew",
+      "part": "Flown",
+      "es": "Volar"
+    },
+    {
+      "base": "Forbid",
+      "past": "Forbade",
+      "part": "Forbidden",
+      "es": "Prohibir"
+    },
+    {
+      "base": "Forget",
+      "past": "Forgot",
+      "part": "Forgotten",
+      "es": "Olvidar"
+    },
+    {
+      "base": "Forgive",
+      "past": "Forgave",
+      "part": "Forgiven",
+      "es": "Perdonar"
+    },
+    {
+      "base": "Freeze",
+      "past": "Froze",
+      "part": "Frozen",
+      "es": "Helar"
+    },
+    {
+      "base": "Get",
+      "past": "Got",
+      "part": "Got / Gotten",
+      "es": "Obtener"
+    },
+    {
+      "base": "Give",
+      "past": "Gave",
+      "part": "Given",
+      "es": "Dar"
+    },
+    {
+      "base": "Go (Goes)",
+      "past": "Went",
+      "part": "Gone",
+      "es": "Ir"
+    },
+    {
+      "base": "Grow",
+      "past": "Grew",
+      "part": "Grown",
+      "es": "Crecer"
+    },
+    {
+      "base": "Grind",
+      "past": "Ground",
+      "part": "Ground",
+      "es": "Moler"
+    },
+    {
+      "base": "Hang",
+      "past": "Hung",
+      "part": "Hung",
+      "es": "Colgar"
+    },
+    {
+      "base": "Have",
+      "past": "Had",
+      "part": "Had",
+      "es": "Haber o Tener"
+    },
+    {
+      "base": "Hear",
+      "past": "Heard",
+      "part": "Heard",
+      "es": "Oír"
+    },
+    {
+      "base": "Hide",
+      "past": "Hid",
+      "part": "Hidden",
+      "es": "Ocultar"
+    },
+    {
+      "base": "Hit",
+      "past": "Hit",
+      "part": "Hit",
+      "es": "Golpear"
+    },
+    {
+      "base": "Hold",
+      "past": "Held",
+      "part": "Held",
+      "es": "Agarrar / Celebrar"
+    },
+    {
+      "base": "Hurt",
+      "past": "Hurt",
+      "part": "Hurt",
+      "es": "Herir"
+    },
+    {
+      "base": "Keep",
+      "past": "Kept",
+      "part": "Kept",
+      "es": "Conservar"
+    },
+    {
+      "base": "Know",
+      "past": "Knew",
+      "part": "Known",
+      "es": "Saber / Conocer"
+    },
+    {
+      "base": "Kneel",
+      "past": "Knelt",
+      "part": "Knelt",
+      "es": "Arrodillarse"
+    },
+    {
+      "base": "Knit",
+      "past": "Knit",
+      "part": "Knit",
+      "es": "Hacer punto"
+    },
+    {
+      "base": "Lay",
+      "past": "Laid",
+      "part": "Laid",
+      "es": "Poner"
+    },
+    {
+      "base": "Lead",
+      "past": "Led",
+      "part": "Led",
+      "es": "Conducir"
+    },
+    {
+      "base": "Lean",
+      "past": "Leant",
+      "part": "Leant",
+      "es": "Apoyarse"
+    },
+    {
+      "base": "Leap",
+      "past": "Leapt",
+      "part": "Leapt",
+      "es": "Brincar"
+    },
+    {
+      "base": "Learn",
+      "past": "Learnt / Learned",
+      "part": "Learnt / Learned",
+      "es": "Aprender"
+    },
+    {
+      "base": "Leave",
+      "past": "Left",
+      "part": "Left",
+      "es": "Dejar"
+    },
+    {
+      "base": "Lend",
+      "past": "Lent",
+      "part": "Lent",
+      "es": "Prestar"
+    },
+    {
+      "base": "Let",
+      "past": "Let",
+      "part": "Let",
+      "es": "Permitir"
+    },
+    {
+      "base": "Lie",
+      "past": "Lay",
+      "part": "Lain",
+      "es": "Echarse"
+    },
+    {
+      "base": "Light",
+      "past": "Lit",
+      "part": "Lit",
+      "es": "Encender"
+    },
+    {
+      "base": "Lose",
+      "past": "Lost",
+      "part": "Lost",
+      "es": "Perder"
+    },
+    {
+      "base": "Make",
+      "past": "Made",
+      "part": "Made",
+      "es": "Hacer"
+    },
+    {
+      "base": "Mean",
+      "past": "Meant",
+      "part": "Meant",
+      "es": "Significar"
+    },
+    {
+      "base": "Meet",
+      "past": "Met",
+      "part": "Met",
+      "es": "Encontrar"
+    },
+    {
+      "base": "Mistake",
+      "past": "Mistook",
+      "part": "Mistaken",
+      "es": "Equivocar"
+    },
+    {
+      "base": "Overcome",
+      "past": "Overcame",
+      "part": "Overcome",
+      "es": "Vencer"
+    },
+    {
+      "base": "Pay",
+      "past": "Paid",
+      "part": "Paid",
+      "es": "Pagar"
+    },
+    {
+      "base": "Put",
+      "past": "Put",
+      "part": "Put",
+      "es": "Poner"
+    },
+    {
+      "base": "Read",
+      "past": "Read",
+      "part": "Read",
+      "es": "Leer"
+    },
+    {
+      "base": "Ride",
+      "past": "Rode",
+      "part": "Ridden",
+      "es": "Montar"
+    },
+    {
+      "base": "Ring",
+      "past": "Rang",
+      "part": "Rung",
+      "es": "Llamar"
+    },
+    {
+      "base": "Rise",
+      "past": "Rose",
+      "part": "Risen",
+      "es": "Levantarse"
+    },
+    {
+      "base": "Run",
+      "past": "Ran",
+      "part": "Run",
+      "es": "Correr"
+    },
+    {
+      "base": "Say",
+      "past": "Said",
+      "part": "Said",
+      "es": "Decir"
+    },
+    {
+      "base": "See",
+      "past": "Saw",
+      "part": "Seen",
+      "es": "Ver"
+    },
+    {
+      "base": "Seek",
+      "past": "Sought",
+      "part": "Sought",
+      "es": "Buscar"
+    },
+    {
+      "base": "Sell",
+      "past": "Sold",
+      "part": "Sold",
+      "es": "Vender"
+    },
+    {
+      "base": "Send",
+      "past": "Sent",
+      "part": "Sent",
+      "es": "Enviar"
+    },
+    {
+      "base": "Set",
+      "past": "Set",
+      "part": "Set",
+      "es": "Poner(se)"
+    },
+    {
+      "base": "Sew",
+      "past": "Sewed",
+      "part": "Sewed / Sewn",
+      "es": "Coser"
+    },
+    {
+      "base": "Shake",
+      "past": "Shook",
+      "part": "Shaken",
+      "es": "Sacudir"
+    },
+    {
+      "base": "Shear",
+      "past": "Shore",
+      "part": "Shorn",
+      "es": "Esquilar"
+    },
+    {
+      "base": "Shine",
+      "past": "Shone",
+      "part": "Shone",
+      "es": "Brillar"
+    },
+    {
+      "base": "Shoot",
+      "past": "Shot",
+      "part": "Shot",
+      "es": "Disparar"
+    },
+    {
+      "base": "Show",
+      "past": "Showed",
+      "part": "Shown",
+      "es": "Mostrar"
+    },
+    {
+      "base": "Shrink",
+      "past": "Shrank",
+      "part": "Shrunk",
+      "es": "Encogerse"
+    },
+    {
+      "base": "Shut",
+      "past": "Shut",
+      "part": "Shut",
+      "es": "Cerrar"
+    },
+    {
+      "base": "Sing",
+      "past": "Sang",
+      "part": "Sung",
+      "es": "Cantar"
+    },
+    {
+      "base": "Sink",
+      "past": "Sank",
+      "part": "Sunk",
+      "es": "Hundir"
+    },
+    {
+      "base": "Sit",
+      "past": "Sat",
+      "part": "Sat",
+      "es": "Sentarse"
+    },
+    {
+      "base": "Sleep",
+      "past": "Slept",
+      "part": "Slept",
+      "es": "Dormir"
+    },
+    {
+      "base": "Slide",
+      "past": "Slid",
+      "part": "Slid",
+      "es": "Resbalar"
+    },
+    {
+      "base": "Smell",
+      "past": "Smelt",
+      "part": "Smelt",
+      "es": "Oler"
+    },
+    {
+      "base": "Sow",
+      "past": "Sowed",
+      "part": "Sowed / Sown",
+      "es": "Sembrar"
+    },
+    {
+      "base": "Speak",
+      "past": "Spoke",
+      "part": "Spoken",
+      "es": "Hablar"
+    },
+    {
+      "base": "Speed",
+      "past": "Sped",
+      "part": "Sped",
+      "es": "Acelerar"
+    },
+    {
+      "base": "Spell",
+      "past": "Spelt",
+      "part": "Spelt",
+      "es": "Deletrear"
+    },
+    {
+      "base": "Spend",
+      "past": "Spent",
+      "part": "Spent",
+      "es": "Gastar"
+    },
+    {
+      "base": "Spill",
+      "past": "Spilt / Spilled",
+      "part": "Spilt / Spilled",
+      "es": "Derramar"
+    },
+    {
+      "base": "Spin",
+      "past": "Spun",
+      "part": "Spun",
+      "es": "Hilar"
+    },
+    {
+      "base": "Spit",
+      "past": "Spat",
+      "part": "Spat",
+      "es": "Escupir"
+    },
+    {
+      "base": "Split",
+      "past": "Split",
+      "part": "Split",
+      "es": "Hender / partir / rajar"
+    },
+    {
+      "base": "Spoil",
+      "past": "Spoilt / Spoiled",
+      "part": "Spoilt / Spoiled",
+      "es": "Estropear"
+    },
+    {
+      "base": "Spread",
+      "past": "Spread",
+      "part": "Spread",
+      "es": "Extender"
+    },
+    {
+      "base": "Spring",
+      "past": "Sprang",
+      "part": "Sprung",
+      "es": "Saltar"
+    },
+    {
+      "base": "Stand",
+      "past": "Stood",
+      "part": "Stood",
+      "es": "Estar en pie"
+    },
+    {
+      "base": "Steal",
+      "past": "Stole",
+      "part": "Stolen",
+      "es": "Robar"
+    },
+    {
+      "base": "Stick",
+      "past": "Stuck",
+      "part": "Stuck",
+      "es": "Pegar / Engomar"
+    },
+    {
+      "base": "Sting",
+      "past": "Stung",
+      "part": "Stung",
+      "es": "Picar"
+    },
+    {
+      "base": "Stink",
+      "past": "Stank / Stunk",
+      "part": "Stunk",
+      "es": "Apestar"
+    },
+    {
+      "base": "Stride",
+      "past": "Strode",
+      "part": "Stridden",
+      "es": "Dar zancadas"
+    },
+    {
+      "base": "Strike",
+      "past": "Struck",
+      "part": "Struck",
+      "es": "Golpear"
+    },
+    {
+      "base": "Swear",
+      "past": "Swore",
+      "part": "Sworn",
+      "es": "Jurar"
+    },
+    {
+      "base": "Sweat",
+      "past": "Sweat",
+      "part": "Sweat",
+      "es": "Sudar"
+    },
+    {
+      "base": "Sweep",
+      "past": "Swept",
+      "part": "Swept",
+      "es": "Barrer"
+    },
+    {
+      "base": "Swell",
+      "past": "Swelled",
+      "part": "Swollen",
+      "es": "Hinchar"
+    },
+    {
+      "base": "Swim",
+      "past": "Swam",
+      "part": "Swum",
+      "es": "Nadar"
+    },
+    {
+      "base": "Swing",
+      "past": "Swung",
+      "part": "Swung",
+      "es": "Columpiarse"
+    },
+    {
+      "base": "Take",
+      "past": "Took",
+      "part": "Taken",
+      "es": "Coger / Tomar"
+    },
+    {
+      "base": "Teach",
+      "past": "Taught",
+      "part": "Taught",
+      "es": "Enseñar"
+    },
+    {
+      "base": "Tear",
+      "past": "Tore",
+      "part": "Torn",
+      "es": "Rasgar"
+    },
+    {
+      "base": "Tell",
+      "past": "Told",
+      "part": "Told",
+      "es": "Decir"
+    },
+    {
+      "base": "Think",
+      "past": "Thought",
+      "part": "Thought",
+      "es": "Pensar"
+    },
+    {
+      "base": "Throw",
+      "past": "Threw",
+      "part": "Thrown",
+      "es": "Arrojar / Tirar"
+    },
+    {
+      "base": "Thrust",
+      "past": "Thrust",
+      "part": "Thrust",
+      "es": "Introducir"
+    },
+    {
+      "base": "Tread",
+      "past": "Trod",
+      "part": "Trodden",
+      "es": "Pisar, hollar"
+    },
+    {
+      "base": "Understand",
+      "past": "Understood",
+      "part": "Understood",
+      "es": "Entender"
+    },
+    {
+      "base": "Undergo",
+      "past": "Underwent",
+      "part": "Undergone",
+      "es": "Sufrir"
+    },
+    {
+      "base": "Undertake",
+      "past": "Undertook",
+      "part": "Undertaken",
+      "es": "Emprender"
+    },
+    {
+      "base": "Wake",
+      "past": "Woke",
+      "part": "Woken",
+      "es": "Despertarse"
+    },
+    {
+      "base": "Wear",
+      "past": "Wore",
+      "part": "Worn",
+      "es": "Llevar puesto"
+    },
+    {
+      "base": "Weave",
+      "past": "Wove",
+      "part": "Woven",
+      "es": "Tejer"
+    },
+    {
+      "base": "Weep",
+      "past": "Wept",
+      "part": "Wept",
+      "es": "Llorar"
+    },
+    {
+      "base": "Wet",
+      "past": "Wet",
+      "part": "Wet",
+      "es": "Mojar"
+    },
+    {
+      "base": "Win",
+      "past": "Won",
+      "part": "Won",
+      "es": "Ganar"
+    },
+    {
+      "base": "Wind",
+      "past": "Wound",
+      "part": "Wound",
+      "es": "Enrollar"
+    },
+    {
+      "base": "Withdraw",
+      "past": "Withdrew",
+      "part": "Withdrawn",
+      "es": "Retirarse"
+    },
+    {
+      "base": "Wring",
+      "past": "Wrung",
+      "part": "Wrung",
+      "es": "Torcer"
+    },
+    {
+      "base": "Write",
+      "past": "Wrote",
+      "part": "Written",
+      "es": "Escribir"
     }
   ]
 }
