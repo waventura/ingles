@@ -266,6 +266,7 @@ let currentB3BankFilter = 'all';
 
 function setB3BankFilter(f) {
   currentB3BankFilter = f || 'all';
+  b3BankLimit = 20;
   document.querySelectorAll('.b3bank-filter-btn').forEach(btn => {
     const active = btn.dataset.bankf === currentB3BankFilter;
     btn.className = active
@@ -311,13 +312,16 @@ function renderB3VerbBank() {
     );
   }
 
-  if (countEl) countEl.textContent = `Mostrando ${list.length} verbos`;
+  if (countEl) countEl.textContent = `${list.length} verbos`;
   if (!list.length) {
     el.innerHTML = `<div class="sm:col-span-2 text-center py-6 text-xs text-slate-400 font-bold">No se encontraron verbos con "${escapeHtml(q)}".</div>`;
     return;
   }
 
-  el.innerHTML = list.map(v => {
+  const visible = q ? list : list.slice(0, b3BankLimit);
+  const remaining = list.length - visible.length;
+
+  el.innerHTML = visible.map(v => {
     const isIrreg = v.kind === 'irregular';
     const speakText = isIrreg
       ? `${v.base.replace(/\([^)]*\)/g, '')}. ${v.past.replace(/\//g, ', ')}. ${v.part.replace(/\//g, ', ')}.`
@@ -339,7 +343,17 @@ function renderB3VerbBank() {
         </div>
       </button>
     `;
-  }).join('');
+  }).join('') + (remaining > 0 ? `
+    <button type="button" onclick="loadMoreB3Bank()" class="sm:col-span-2 min-h-[44px] w-full rounded-xl bg-indigo-50 hover:bg-indigo-100 border border-indigo-200 text-indigo-700 font-extrabold text-xs active:scale-[0.99] transition">
+      Ver 20 verbos más (quedan ${remaining}) ↓
+    </button>
+  ` : '');
+}
+
+let b3BankLimit = 20;
+function loadMoreB3Bank() {
+  b3BankLimit += 20;
+  renderB3VerbBank();
 }
 
 const B3_NUM_WORDS = {
@@ -428,15 +442,22 @@ function toggleB3ReadingEs() {
 }
 
 let currentB3VerbFilter = 'all';
+let b3PastLimit = 6;
 
 function setB3VerbFilter(f) {
   currentB3VerbFilter = f || 'all';
+  b3PastLimit = 6;
   document.querySelectorAll('.b3vfilter-btn').forEach(btn => {
     const active = btn.dataset.b3vfilter === currentB3VerbFilter;
     btn.className = active
       ? 'b3vfilter-btn px-3 py-1.5 rounded-xl text-xs font-bold bg-indigo-600 text-white'
       : 'b3vfilter-btn px-3 py-1.5 rounded-xl text-xs font-bold bg-slate-100 text-slate-700';
   });
+  renderB3PastVerbs();
+}
+
+function loadMoreB3Past() {
+  b3PastLimit += 6;
   renderB3PastVerbs();
 }
 
@@ -456,7 +477,10 @@ function renderB3PastVerbs() {
     return;
   }
 
-  el.innerHTML = filtered.map(v => {
+  const visible = q ? filtered : filtered.slice(0, b3PastLimit);
+  const remaining = filtered.length - visible.length;
+
+  el.innerHTML = visible.map(v => {
     const isIrreg = v.type === 'irregular';
     const badge = isIrreg
       ? `<span class="px-2 py-0.5 rounded-md bg-purple-100 text-purple-800 text-[10px] font-black">Irregular</span>`
@@ -496,7 +520,11 @@ function renderB3PastVerbs() {
         </div>
       </div>
     `;
-  }).join('');
+  }).join('') + (remaining > 0 ? `
+    <button type="button" onclick="loadMoreB3Past()" class="sm:col-span-2 min-h-[44px] w-full rounded-xl bg-indigo-50 hover:bg-indigo-100 border border-indigo-200 text-indigo-700 font-extrabold text-xs active:scale-[0.99] transition">
+      Ver 6 verbos más (quedan ${remaining}) ↓
+    </button>
+  ` : '');
 }
 
 function switchReinforceSub(sub) {
@@ -1080,7 +1108,10 @@ function renderQuestionBank() {
   const practicedCount = all.filter(q => state.practicedQuestions[q.id] || state.practicedQuestions[q.num]).length;
   document.getElementById('qbank-progress-badge').textContent = `${practicedCount}/${all.length}`;
 
-  list.innerHTML = filtered.map(item => {
+  const visible = query ? filtered : filtered.slice(0, qbankLimit);
+  const remaining = filtered.length - visible.length;
+
+  list.innerHTML = visible.map(item => {
     const key = item.id;
     const done = !!(state.practicedQuestions[key] || (!item.fromClassroom && state.practicedQuestions[item.num]));
     const myAns = state.userAnswers?.[key] ?? (!item.fromClassroom ? (state.userAnswers?.[item.num] || '') : '');
@@ -1160,7 +1191,17 @@ function renderQuestionBank() {
         </div>
       </div>
     `;
-  }).join('');
+  }).join('') + (remaining > 0 ? `
+    <button type="button" onclick="loadMoreQBank()" class="min-h-[46px] w-full rounded-2xl bg-indigo-50 hover:bg-indigo-100 border border-indigo-200 text-indigo-700 font-extrabold text-xs active:scale-[0.99] transition">
+      Ver 8 preguntas más (quedan ${remaining}) ↓
+    </button>
+  ` : '');
+}
+
+let qbankLimit = 8;
+function loadMoreQBank() {
+  qbankLimit += 8;
+  renderQuestionBank();
 }
 
 function togglePanel(id) {
@@ -3078,8 +3119,23 @@ function toggleTheme() {
   initThemeUI();
 }
 
+function initCleanAccordions() {
+  document.addEventListener('toggle', e => {
+    const el = e.target;
+    if (!el || el.tagName !== 'DETAILS' || !el.open) return;
+    const parent = el.parentElement;
+    if (!parent || !el.closest('main')) return;
+    Array.from(parent.children).forEach(sib => {
+      if (sib !== el && sib.tagName === 'DETAILS' && sib.open) {
+        sib.open = false;
+      }
+    });
+  }, true);
+}
+
 async function initAll() {
   initThemeUI();
+  initCleanAccordions();
   await loadAllData();
   renderAllDynamic();
   initFlashcardSwipe();
