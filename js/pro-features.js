@@ -748,11 +748,46 @@ function nextDictationItem() {
 }
 
 // ------------------------------------------------------------
-// 7. REGISTRO OFFLINE (PWA SERVICE WORKER)
+// 7. REGISTRO OFFLINE + AUTO-ACTUALIZACIÓN PWA
 // ------------------------------------------------------------
 if ('serviceWorker' in navigator) {
+  let swReloading = false;
+  let hadController = !!navigator.serviceWorker.controller;
+
+  navigator.serviceWorker.addEventListener('controllerchange', () => {
+    if (!hadController || swReloading) return;
+    swReloading = true;
+    showToast('🔄 Nueva actualización lista — recargando...');
+    setTimeout(() => window.location.reload(), 650);
+  });
+
   window.addEventListener('load', () => {
-    navigator.serviceWorker.register('/sw.js').catch(() => {});
+    navigator.serviceWorker.register('/sw.js', { updateViaCache: 'none' }).then(reg => {
+      const triggerUpdate = () => {
+        if (navigator.onLine) reg.update().catch(() => {});
+      };
+
+      // Si ya hay un worker esperando, activarlo de inmediato
+      if (reg.waiting) reg.waiting.postMessage('SKIP_WAITING');
+
+      reg.addEventListener('updatefound', () => {
+        const nw = reg.installing;
+        if (!nw) return;
+        nw.addEventListener('statechange', () => {
+          if (nw.state === 'installed' && navigator.serviceWorker.controller) {
+            nw.postMessage('SKIP_WAITING');
+          }
+        });
+      });
+
+      // Revisar cambios al abrir la PWA, volver a primer plano o recuperar conexión
+      triggerUpdate();
+      document.addEventListener('visibilitychange', () => {
+        if (document.visibilityState === 'visible') triggerUpdate();
+      });
+      window.addEventListener('focus', triggerUpdate);
+      window.addEventListener('online', triggerUpdate);
+    }).catch(() => {});
   });
 }
 window.addEventListener('offline', () => showToast('📴 Modo sin conexión activo — puedes seguir estudiando'));
