@@ -1685,35 +1685,47 @@
     {
       "num": 39,
       "level": "B3",
-      "tense": "Simple Past (Fin de semana)",
-      "q": "Tell me about your last weekend.",
-      "qEs": "Cuéntame sobre tu último fin de semana.",
-      "formula": "Last weekend was [adjetivo]. On Saturday, I [verbo pasado] and [verbo pasado]. I didn't [verbo base]. On Sunday, I visited [persona/lugar] and we [verbo pasado].",
+      "tense": "Simple Past (B3)",
+      "q": "What did you do last weekend?",
+      "qEs": "¿Qué hiciste el fin de semana pasado?",
+      "formula": "Last weekend was [adjetivo]. On Saturday morning, I woke up at [hora] and [verbo pasado]. I didn't [verbo base]. In the afternoon, I [verbo pasado]. On Sunday, I visited [persona/lugar], we ate [comida] at [hora], and finally I went to bed at [hora].",
       "keywords": [
         {
           "en": "last weekend",
           "es": "el fin de semana pasado"
         },
         {
-          "en": "went out",
-          "es": "salí"
+          "en": "woke up",
+          "es": "me desperté"
         },
         {
           "en": "didn't work",
           "es": "no trabajé"
         },
         {
+          "en": "cleaned",
+          "es": "limpié (/d/)"
+        },
+        {
+          "en": "bought",
+          "es": "compré"
+        },
+        {
+          "en": "cooked",
+          "es": "cociné (/t/)"
+        },
+        {
           "en": "visited",
           "es": "visité (/id/)"
         },
         {
-          "en": "spent time",
-          "es": "pasé tiempo"
+          "en": "watched",
+          "es": "vi / miré (/t/)"
         }
       ],
-      "tip": "Incluye al menos una oración negativa con \"didn't + verbo base\" (I didn't work / I didn't wake up early) para demostrar dominio del pasado.",
-      "ansEn": "Last weekend was really relaxing. On Saturday morning, I didn't wake up early; I slept until nine o'clock. After that, I cleaned my room, bought groceries, and cooked lunch at home. In the evening, I met my friends and we watched a great movie. On Sunday, I visited my family, we ate together at noon, and I didn't work at all.",
-      "ansEs": "El fin de semana pasado fue muy relajante. El sábado por la mañana no me desperté temprano; dormí hasta las nueve en punto. Después limpié mi cuarto, compré víveres y cociné el almuerzo en casa. Por la noche me reuní con mis amigos y vimos una gran película. El domingo visité a mi familia, comimos juntos al mediodía y no trabajé nada."
+      "tip": "Para llegar al minuto (01:00) divide tu historia en Sábado (mañana, tarde, noche) y Domingo, e incluye al menos 1 oración negativa con \"didn't + verbo base\" y horas en formato 12 hrs.",
+      "ansEn": "Last weekend was really relaxing and fun. On Saturday morning, I didn't wake up early; I slept until nine o'clock. After that, I drank a cup of coffee, cleaned my room, and listened to music. In the afternoon, I went to the supermarket, bought some groceries, and cooked lunch at home. On Saturday night, I met my friends at half past seven and we watched a great movie together. On Sunday, I visited my family around noon, we ate delicious food, and talked for hours. I didn't work at all. Finally, I went back home at quarter to nine, took a shower, and went to bed at ten o'clock.",
+      "ansEs": "El fin de semana pasado fue muy relajante y divertido. El sábado por la mañana no me desperté temprano; dormí hasta las nueve en punto. Después, tomé una taza de café, limpié mi cuarto y escuché música. En la tarde fui al supermercado, compré víveres y cociné el almuerzo en casa. El sábado por la noche me reuní con mis amigos a las siete y media y vimos una gran película juntos. El domingo visité a mi familia alrededor del mediodía, comimos comida deliciosa y conversamos por horas. No trabajé nada. Finalmente regresé a casa a las nueve menos cuarto (8:45), me duché y me acosté a las diez en punto."
     }
   ],
   "baseFlashcards": [
