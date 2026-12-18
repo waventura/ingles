@@ -1745,33 +1745,37 @@
           "es": "las vacaciones pasadas"
         },
         {
-          "en": "three months ago",
-          "es": "hace tres meses"
+          "en": "a few months ago",
+          "es": "hace unos meses"
         },
         {
-          "en": "traveled",
-          "es": "viajé (/d/)"
+          "en": "went to the beach",
+          "es": "fui a la playa"
         },
         {
-          "en": "stayed",
-          "es": "nos quedamos (/d/)"
+          "en": "swam",
+          "es": "nadamos (pasado de swim)"
         },
         {
-          "en": "enjoyed",
-          "es": "disfrutamos (/d/)"
+          "en": "ate seafood",
+          "es": "comimos mariscos"
         },
         {
-          "en": "took photos",
-          "es": "tomé fotos"
+          "en": "cool weather",
+          "es": "clima fresco"
         },
         {
-          "en": "last year",
-          "es": "el año pasado"
+          "en": "small towns",
+          "es": "pueblitos"
+        },
+        {
+          "en": "came back home",
+          "es": "regresé a casa"
         }
       ],
       "tip": "Evaluación oficial: incluye al menos una expresión con LAST (antes de un nombre: last vacation, last year) y una con AGO (después de un número: three months ago, two weeks ago).",
-      "ansEn": "Last vacation was amazing and very relaxing. About three months ago, I traveled with my family to the beach for four days. We left home at six thirty in the morning and arrived before noon. During the day, we swam in the ocean, walked on the sand, and took a lot of photos. At night, we ate fresh seafood and watched the sunset together. I didn't check my work email at all! We bought some souvenirs for our friends and returned home on Sunday evening. It was the best trip I had last year, and I really enjoyed spending time with my family.",
-      "ansEs": "Mis últimas vacaciones fueron increíbles y muy relajantes. Hace unos tres meses viajé con mi familia a la playa por cuatro días. Salimos de casa a las seis y media de la mañana y llegamos antes del mediodía. Durante el día nadamos en el mar, caminamos en la arena y tomamos muchas fotos. Por la noche comimos mariscos frescos y vimos el atardecer juntos. ¡No revisé mi correo del trabajo para nada! Compramos algunos recuerdos para nuestros amigos y regresamos a casa el domingo por la noche. Fue el mejor viaje que tuve el año pasado y disfruté mucho pasar tiempo con mi familia."
+      "ansEn": "My last vacation was really fun and relaxing. A few months ago, I went to the beach with my family. We almost always plan one or two trips a year so we can all go together and have a great time. We swam in the ocean, walked on the sand, and ate delicious seafood together. Also, on my vacations I love going out with my girlfriend. We really like going to places with cool weather, like the mountains or small towns, where we can drink coffee, talk, and relax. Finally, I came back home feeling very happy and ready for my routine.",
+      "ansEs": "Mis últimas vacaciones fueron muy divertidas y relajantes. Hace unos meses fui a la playa con mi familia. Casi siempre planeamos uno o dos viajes al año para poder ir todos juntos y pasarla muy bien. Nadamos en el mar, caminamos por la arena y comimos mariscos deliciosos juntos. Además, en mis vacaciones me encanta salir con mi novia. Nos gusta mucho ir a lugares con clima fresco, como las montañas o pueblitos, donde podemos tomar café, platicar y relajarnos. Finalmente, regresé a casa sintiéndome muy feliz y listo para mi rutina."
     }
   ],
   "baseFlashcards": [

@@ -1,4 +1,4 @@
-const CACHE_NAME = 'ingles-b1-b3-v6';
+const CACHE_NAME = 'ingles-b1-b3-v7';
 const CORE_ASSETS = [
   '/',
   '/index.html',
