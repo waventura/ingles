@@ -114,6 +114,11 @@
       "id": "b3_3",
       "level": "B3",
       "title": "3. Banco Completo de Verbos (Irregulares + Regulares /t/, /d/, /id/)"
+    },
+    {
+      "id": "b3_4",
+      "level": "B3",
+      "title": "4. Expresiones de Tiempo en Pasado: LAST y AGO"
     }
   ],
   "connectors": [
@@ -1646,8 +1651,8 @@
         }
       ],
       "tip": "Combina verbos irregulares (woke up, ate, went, bought) con regulares (-ed: worked /t/, played /d/, visited /id/) y horas en formato de 12 hrs.",
-      "ansEn": "Yesterday was a very productive day. First, I woke up at half past six, brushed my teeth, and drank a cup of coffee. After that, I worked on my computer and finished my tasks before noon. In the afternoon, I visited my grandmother, bought some fruit at the market, and cooked dinner. Finally, at quarter past nine, I watched a movie, called my best friend, and went to bed at ten thirty.",
-      "ansEs": "Ayer fue un día muy productivo. Primero, me desperté a las seis y media, me cepillé los dientes y tomé una taza de café. Después, trabajé en mi computadora y terminé mis tareas antes del mediodía. En la tarde, visité a mi abuela, compré algo de fruta en el mercado y cociné la cena. Finalmente, a las nueve y cuarto vi una película, llamé a mi mejor amigo y me fui a dormir a las diez y media."
+      "ansEn": "Yesterday was a busy day for me. I woke up at 7:00 AM and drank a cup of coffee. Then, I ate breakfast with my family and walked to the bus stop. I started work at 9:00 AM. During the morning, I answered many emails and talked to my boss. I had a sandwich for lunch at 1:00 PM in the park. In the afternoon, I finished my work and went to the supermarket. I bought some fruit and milk for the week. When I arrived home, I cooked dinner and watched a movie on TV. I felt very tired, so I went to bed early, at 10:30 PM. It was a productive day.",
+      "ansEs": "Ayer fue un día ocupado para mí. Me desperté a las 7:00 AM y tomé una taza de café. Luego desayuné con mi familia y caminé a la parada del autobús. Empecé a trabajar a las 9:00 AM. Durante la mañana respondí muchos correos y hablé con mi jefe. Almorcé un sándwich a la 1:00 PM en el parque. En la tarde terminé mi trabajo y fui al supermercado. Compré algo de fruta y leche para la semana. Cuando llegué a casa, cociné la cena y vi una película en la tele. Me sentí muy cansado, así que me acosté temprano, a las 10:30 PM. Fue un día productivo."
     },
     {
       "num": 38,
@@ -1726,6 +1731,47 @@
       "tip": "Para llegar al minuto (01:00) divide tu historia en Sábado (mañana, tarde, noche) y Domingo, e incluye al menos 1 oración negativa con \"didn't + verbo base\" y horas en formato 12 hrs.",
       "ansEn": "Last weekend was really relaxing and fun. On Saturday morning, I didn't wake up early; I slept until nine o'clock. After that, I drank a cup of coffee, cleaned my room, and listened to music. In the afternoon, I went to the supermarket, bought some groceries, and cooked lunch at home. On Saturday night, I met my friends at half past seven and we watched a great movie together. On Sunday, I visited my family around noon, we ate delicious food, and talked for hours. I didn't work at all. Finally, I went back home at quarter to nine, took a shower, and went to bed at ten o'clock.",
       "ansEs": "El fin de semana pasado fue muy relajante y divertido. El sábado por la mañana no me desperté temprano; dormí hasta las nueve en punto. Después, tomé una taza de café, limpié mi cuarto y escuché música. En la tarde fui al supermercado, compré víveres y cociné el almuerzo en casa. El sábado por la noche me reuní con mis amigos a las siete y media y vimos una gran película juntos. El domingo visité a mi familia alrededor del mediodía, comimos comida deliciosa y conversamos por horas. No trabajé nada. Finalmente regresé a casa a las nueve menos cuarto (8:45), me duché y me acosté a las diez en punto."
+    },
+    {
+      "num": 40,
+      "level": "B3",
+      "tense": "Simple Past • LAST & AGO",
+      "q": "What did you do last vacation?",
+      "qEs": "¿Qué hiciste en tus últimas vacaciones?",
+      "formula": "Last vacation was [adjetivo]. I went to [lugar] [número] months ago with [personas]. We stayed there for [días]. During the day, we [verbo pasado] and [verbo pasado]. I didn't [verbo base]. It was unforgettable!",
+      "keywords": [
+        {
+          "en": "last vacation",
+          "es": "las vacaciones pasadas"
+        },
+        {
+          "en": "three months ago",
+          "es": "hace tres meses"
+        },
+        {
+          "en": "traveled",
+          "es": "viajé (/d/)"
+        },
+        {
+          "en": "stayed",
+          "es": "nos quedamos (/d/)"
+        },
+        {
+          "en": "enjoyed",
+          "es": "disfrutamos (/d/)"
+        },
+        {
+          "en": "took photos",
+          "es": "tomé fotos"
+        },
+        {
+          "en": "last year",
+          "es": "el año pasado"
+        }
+      ],
+      "tip": "Evaluación oficial: incluye al menos una expresión con LAST (antes de un nombre: last vacation, last year) y una con AGO (después de un número: three months ago, two weeks ago).",
+      "ansEn": "Last vacation was amazing and very relaxing. About three months ago, I traveled with my family to the beach for four days. We left home at six thirty in the morning and arrived before noon. During the day, we swam in the ocean, walked on the sand, and took a lot of photos. At night, we ate fresh seafood and watched the sunset together. I didn't check my work email at all! We bought some souvenirs for our friends and returned home on Sunday evening. It was the best trip I had last year, and I really enjoyed spending time with my family.",
+      "ansEs": "Mis últimas vacaciones fueron increíbles y muy relajantes. Hace unos tres meses viajé con mi familia a la playa por cuatro días. Salimos de casa a las seis y media de la mañana y llegamos antes del mediodía. Durante el día nadamos en el mar, caminamos en la arena y tomamos muchas fotos. Por la noche comimos mariscos frescos y vimos el atardecer juntos. ¡No revisé mi correo del trabajo para nada! Compramos algunos recuerdos para nuestros amigos y regresamos a casa el domingo por la noche. Fue el mejor viaje que tuve el año pasado y disfruté mucho pasar tiempo con mi familia."
     }
   ],
   "baseFlashcards": [
@@ -2721,6 +2767,54 @@
         "Negativo: He didn't teach on Sunday.",
         "Familia -aught: catch → caught, teach → taught."
       ]
+    },
+    {
+      "cat": "Last & Ago (B3)",
+      "en": "Last night",
+      "pron": "/last nait/",
+      "es": "Anoche (LAST va ANTES de un nombre)",
+      "ex": "Last night, we watched a movie at home.",
+      "exEs": "Anoche vimos una película en casa.",
+      "uses": [
+        "No digas \"the last night\" — solo \"last night\".",
+        "Otros: last Friday, last month, last year, last Christmas."
+      ]
+    },
+    {
+      "cat": "Last & Ago (B3)",
+      "en": "Two days ago",
+      "pron": "/tu deis a-góu/",
+      "es": "Hace dos días (AGO va DESPUÉS de un número)",
+      "ex": "He called two days ago to confirm the meeting.",
+      "exEs": "Él llamó hace dos días para confirmar la reunión.",
+      "uses": [
+        "Nunca digas \"ago two days\" — AGO siempre va al final.",
+        "Otros: ten minutes ago, three years ago, two weeks ago."
+      ]
+    },
+    {
+      "cat": "Last & Ago (B3)",
+      "en": "Last vacation",
+      "pron": "/last vei-kéi-shon/",
+      "es": "Las vacaciones pasadas",
+      "ex": "What did you do last vacation?",
+      "exEs": "¿Qué hiciste en tus últimas vacaciones?"
+    },
+    {
+      "cat": "Last & Ago (B3)",
+      "en": "Last Christmas",
+      "pron": "/last krís-mas/",
+      "es": "La Navidad pasada",
+      "ex": "Last Christmas, my sister and I cooked dinner.",
+      "exEs": "La Navidad pasada, mi hermana y yo cocinamos la cena."
+    },
+    {
+      "cat": "Last & Ago (B3)",
+      "en": "Ten minutes ago",
+      "pron": "/ten mí-nits a-góu/",
+      "es": "Hace diez minutos",
+      "ex": "I sent the email ten minutes ago.",
+      "exEs": "Envié el correo hace diez minutos."
     }
   ],
   "quizBank": [
@@ -3623,6 +3717,42 @@
       "ans": 1,
       "exp": "Regla de oro: cuando aparece \"did not / didn't\", el verbo vuelve a su forma base (leave).",
       "es": "\"El tren no salió a tiempo esta mañana.\""
+    },
+    {
+      "level": "B3",
+      "q": "Elige la oración correcta usando LAST o AGO:",
+      "opts": [
+        "She traveled to China month last.",
+        "She traveled to China last month.",
+        "She traveled to China ago month."
+      ],
+      "ans": 1,
+      "exp": "LAST siempre va ANTES de un nombre de tiempo (last month, last night, last year).",
+      "es": "\"Ella viajó a China el mes pasado.\""
+    },
+    {
+      "level": "B3",
+      "q": "Elige la oración correcta para decir \"Envié el correo hace diez minutos\":",
+      "opts": [
+        "I sent the email ago ten minutes.",
+        "I sent the email ten minutes ago.",
+        "I sent the email last ten minutes."
+      ],
+      "ans": 1,
+      "exp": "AGO siempre va DESPUÉS de un número o cantidad de tiempo (ten minutes ago, two days ago).",
+      "es": "\"Envié el correo hace diez minutos.\""
+    },
+    {
+      "level": "B3",
+      "q": "¿Qué auxiliar se usa en preguntas de Pasado Simple para TODAS las personas (I, you, he, she, we, they)?",
+      "opts": [
+        "Do / Does",
+        "Did",
+        "Was / Were para todos los verbos"
+      ],
+      "ans": 1,
+      "exp": "En Simple Past, DID sirve para todas las personas y funciona como el signo \"¿\" que marca el pasado.",
+      "es": "\"Did she buy the tickets at noon?\""
     }
   ],
   "homework": {
@@ -4332,6 +4462,32 @@
         ],
         "hint": "Después de didn't el verbo va en forma base.",
         "exp": "Con didn't el verbo vuelve a forma base: didn't go."
+      },
+      {
+        "level": "B3",
+        "topic": "LAST vs AGO",
+        "sentence": "We moved to this neighborhood three years ___.",
+        "answer": "ago",
+        "options": [
+          "last",
+          "ago",
+          "before"
+        ],
+        "hint": "Hay un número/cantidad de tiempo (three years) antes del espacio.",
+        "exp": "AGO siempre va después de una cantidad de tiempo: three years ago."
+      },
+      {
+        "level": "B3",
+        "topic": "LAST vs AGO",
+        "sentence": "___ Christmas, my sister and I cooked dinner.",
+        "answer": "Last",
+        "options": [
+          "Ago",
+          "Last",
+          "The last"
+        ],
+        "hint": "Christmas es un nombre/festividad.",
+        "exp": "LAST va antes de un nombre o festividad, sin \"the\": Last Christmas."
       }
     ],
     "miniChallenges": [
@@ -4813,6 +4969,37 @@
           "o'clock."
         ],
         "exp": "Pasado irregular de take = took. Hora exacta con at."
+      },
+      {
+        "level": "B3",
+        "topic": "LAST & AGO",
+        "promptEs": "Ordena: \"Envié el correo hace diez minutos.\"",
+        "words": [
+          "I",
+          "sent",
+          "the",
+          "email",
+          "ten",
+          "minutes",
+          "ago."
+        ],
+        "exp": "AGO siempre va al final, después de la cantidad de tiempo (ten minutes ago)."
+      },
+      {
+        "level": "B3",
+        "topic": "LAST & AGO",
+        "promptEs": "Ordena: \"Anoche vimos una película en casa.\"",
+        "words": [
+          "Last",
+          "night,",
+          "we",
+          "watched",
+          "a",
+          "movie",
+          "at",
+          "home."
+        ],
+        "exp": "LAST va antes de un nombre (Last night) y nunca lleva \"the\"."
       }
     ]
   },

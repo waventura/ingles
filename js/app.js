@@ -247,16 +247,17 @@ function switchB2Sub(sub) {
 }
 
 function switchB3Sub(sub) {
-  const views = { time: 'b3-time-view', past: 'b3-past-view', bank: 'b3-bank-view' };
-  const btns = { time: 'subtab-b3-time', past: 'subtab-b3-past', bank: 'subtab-b3-bank' };
+  const views = { time: 'b3-time-view', past: 'b3-past-view', lastago: 'b3-lastago-view', bank: 'b3-bank-view' };
+  const btns = { time: 'subtab-b3-time', past: 'subtab-b3-past', lastago: 'subtab-b3-lastago', bank: 'subtab-b3-bank' };
   Object.keys(views).forEach(k => {
     const active = k === sub;
     document.getElementById(views[k])?.classList.toggle('hidden', !active);
     const btn = document.getElementById(btns[k]);
     if (btn) {
+      const color = k === 'time' ? 'text-teal-700' : k === 'past' ? 'text-emerald-700' : k === 'lastago' ? 'text-amber-700' : 'text-indigo-700';
       btn.className = active
-        ? `min-h-[44px] rounded-xl font-extrabold text-xs transition bg-white ${k === 'time' ? 'text-teal-700' : k === 'past' ? 'text-emerald-700' : 'text-indigo-700'} shadow-sm px-1.5`
-        : 'min-h-[44px] rounded-xl font-extrabold text-xs transition text-slate-600 px-1.5';
+        ? `flex flex-col sm:flex-row items-center justify-center gap-0.5 sm:gap-1 min-h-[48px] sm:min-h-[42px] px-1 rounded-xl font-extrabold transition bg-white ${color} shadow-sm`
+        : 'flex flex-col sm:flex-row items-center justify-center gap-0.5 sm:gap-1 min-h-[48px] sm:min-h-[42px] px-1 rounded-xl font-extrabold transition text-slate-600';
     }
   });
   if (sub === 'bank') renderB3VerbBank();
@@ -439,6 +440,31 @@ function speakB3Reading() {
 
 function toggleB3ReadingEs() {
   document.getElementById('b3-reading-es')?.classList.toggle('hidden');
+}
+
+function speakB3MyDay() {
+  const el = document.getElementById('b3-myday-en');
+  if (!el) return;
+  speak(el.innerText.replace(/\s+/g, ' ').trim());
+}
+
+function toggleB3MyDayEs() {
+  document.getElementById('b3-myday-es')?.classList.toggle('hidden');
+}
+
+function checkLastAgo(id, choice, answer, fullSentence) {
+  const fb = document.getElementById('la-fb-' + id);
+  if (!fb) return;
+  const ok = choice === answer;
+  fb.classList.remove('hidden');
+  fb.className = `text-[11px] font-bold px-2.5 py-1.5 rounded-lg ${ok ? 'bg-emerald-50 text-emerald-800 border border-emerald-200' : 'bg-rose-50 text-rose-800 border border-rose-200'}`;
+  fb.textContent = ok
+    ? `✅ ¡Correcto! "${fullSentence}"`
+    : `❌ Usa ${answer.toUpperCase()} — recuerda: LAST antes de nombre, AGO después de número.`;
+  if (ok) {
+    if (typeof awardXp === 'function') awardXp(2);
+    speak(fullSentence);
+  }
 }
 
 let currentB3VerbFilter = 'all';

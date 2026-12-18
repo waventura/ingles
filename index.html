@@ -1230,11 +1230,24 @@
         <p class="text-xs text-teal-50 mt-1">Domina el reloj en inglés (AM/PM, digital y tradicional) y el pasado simple con los 3 sonidos de -ed, verbos irregulares y lectura guiada.</p>
       </div>
 
-      <!-- Sub-navegación B3 -->
-      <div class="grid grid-cols-3 gap-1 bg-slate-200/80 p-1 rounded-2xl">
-        <button id="subtab-b3-time" onclick="switchB3Sub('time')" class="min-h-[44px] rounded-xl font-extrabold text-xs transition bg-white text-teal-700 shadow-sm px-1.5">🕐 1. La Hora</button>
-        <button id="subtab-b3-past" onclick="switchB3Sub('past')" class="min-h-[44px] rounded-xl font-extrabold text-xs transition text-slate-600 px-1.5">⏪ 2. Pasado</button>
-        <button id="subtab-b3-bank" onclick="switchB3Sub('bank')" class="min-h-[44px] rounded-xl font-extrabold text-xs transition text-slate-600 px-1.5">📚 3. Banco (227)</button>
+      <!-- Sub-navegación B3 (1 sola fila compacta) -->
+      <div class="grid grid-cols-4 gap-1 bg-slate-200/80 p-1 rounded-2xl">
+        <button id="subtab-b3-time" onclick="switchB3Sub('time')" class="flex flex-col sm:flex-row items-center justify-center gap-0.5 sm:gap-1 min-h-[48px] sm:min-h-[42px] px-1 rounded-xl font-extrabold transition bg-white text-teal-700 shadow-sm">
+          <span class="text-base sm:text-sm leading-none">🕐</span>
+          <span class="text-[11px] sm:text-xs leading-tight truncate">Hora</span>
+        </button>
+        <button id="subtab-b3-past" onclick="switchB3Sub('past')" class="flex flex-col sm:flex-row items-center justify-center gap-0.5 sm:gap-1 min-h-[48px] sm:min-h-[42px] px-1 rounded-xl font-extrabold transition text-slate-600">
+          <span class="text-base sm:text-sm leading-none">⏪</span>
+          <span class="text-[11px] sm:text-xs leading-tight truncate">Pasado</span>
+        </button>
+        <button id="subtab-b3-lastago" onclick="switchB3Sub('lastago')" class="flex flex-col sm:flex-row items-center justify-center gap-0.5 sm:gap-1 min-h-[48px] sm:min-h-[42px] px-1 rounded-xl font-extrabold transition text-slate-600">
+          <span class="text-base sm:text-sm leading-none">📅</span>
+          <span class="text-[11px] sm:text-xs leading-tight truncate">Last/Ago</span>
+        </button>
+        <button id="subtab-b3-bank" onclick="switchB3Sub('bank')" class="flex flex-col sm:flex-row items-center justify-center gap-0.5 sm:gap-1 min-h-[48px] sm:min-h-[42px] px-1 rounded-xl font-extrabold transition text-slate-600">
+          <span class="text-base sm:text-sm leading-none">📚</span>
+          <span class="text-[11px] sm:text-xs leading-tight truncate">Banco</span>
+        </button>
       </div>
 
       <!-- ===================================== -->
@@ -1508,16 +1521,22 @@
             <div class="space-y-1.5">
               <div class="font-black text-indigo-700">❓ Questions (?): <span class="font-mono font-semibold text-slate-700">Did + Subject + Verb (base) + ?</span></div>
               <div class="grid grid-cols-1 sm:grid-cols-2 gap-1.5">
-                <button onclick="speak('Did you wake up early yesterday? Yes, I did. No, I didn\'t.')" class="sm:col-span-2 text-left bg-indigo-50/70 hover:bg-indigo-100/70 border border-indigo-200 rounded-xl p-3 flex justify-between gap-2">
-                  <div>
-                    <strong>Did you wake up early yesterday? → Yes, I did. / No, I didn't.</strong>
-                    <div class="text-[11px] text-slate-500">¿Te despertaste temprano ayer? → Sí. / No.</div>
-                  </div>
-                  <span>🔊</span>
-                </button>
+                <button onclick="speak('Did you wake up early yesterday? Yes, I did. No, I didn\'t.')" class="text-left bg-indigo-50/70 hover:bg-indigo-100/70 border border-indigo-200 rounded-xl p-2.5 flex justify-between gap-2"><div><strong>Did you wake up early yesterday?</strong><div class="text-[11px] text-slate-500">Yes, I did. / No, I didn't.</div></div><span>🔊</span></button>
+                <button onclick="speak('Did she buy the tickets at noon? Yes, she did. No, she didn\'t.')" class="text-left bg-indigo-50/70 hover:bg-indigo-100/70 border border-indigo-200 rounded-xl p-2.5 flex justify-between gap-2"><div><strong>Did she buy the tickets at noon?</strong><div class="text-[11px] text-slate-500">Yes, she did. / No, she didn't.</div></div><span>🔊</span></button>
+                <button onclick="speak('Did they watch a movie last night? Yes, they did. No, they didn\'t.')" class="text-left bg-indigo-50/70 hover:bg-indigo-100/70 border border-indigo-200 rounded-xl p-2.5 flex justify-between gap-2"><div><strong>Did they watch a movie last night?</strong><div class="text-[11px] text-slate-500">Yes, they did. / No, they didn't.</div></div><span>🔊</span></button>
+                <button onclick="speak('Did Mark eat breakfast at home? Yes, he did. No, he didn\'t.')" class="text-left bg-indigo-50/70 hover:bg-indigo-100/70 border border-indigo-200 rounded-xl p-2.5 flex justify-between gap-2"><div><strong>Did Mark eat breakfast at home?</strong><div class="text-[11px] text-slate-500">Yes, he did. / No, he didn't.</div></div><span>🔊</span></button>
                 <button onclick="speak('What did you do yesterday?')" class="text-left bg-indigo-50/70 hover:bg-indigo-100/70 border border-indigo-200 rounded-xl p-2.5 flex justify-between gap-2"><div><strong>What did you do yesterday?</strong><div class="text-[11px] text-slate-500">¿Qué hiciste ayer?</div></div><span>🔊</span></button>
                 <button onclick="speak('What did you do last weekend?')" class="text-left bg-indigo-50/70 hover:bg-indigo-100/70 border border-indigo-200 rounded-xl p-2.5 flex justify-between gap-2"><div><strong>What did you do last weekend?</strong><div class="text-[11px] text-slate-500">¿Qué hiciste el fin de semana pasado?</div></div><span>🔊</span></button>
+                <button onclick="speak('What did you do last vacation?')" class="sm:col-span-2 text-left bg-indigo-50/70 hover:bg-indigo-100/70 border border-indigo-200 rounded-xl p-2.5 flex justify-between gap-2"><div><strong>What did you do last vacation?</strong><div class="text-[11px] text-slate-500">¿Qué hiciste en tus últimas vacaciones?</div></div><span>🔊</span></button>
               </div>
+            </div>
+
+            <!-- Diferencia clave: Do/Don't vs Did/Didn't -->
+            <div class="bg-sky-50 border border-sky-200 rounded-xl p-3 text-sky-950 space-y-1">
+              <div class="font-black">🔑 Diferencia clave: <code>Do / Don't</code> vs. <code>Did / Didn't</code></div>
+              <p>• <strong>Do / Don't</strong> → <strong>Presente Simple</strong> (rutinas de hoy o siempre).</p>
+              <p>• <strong>Did / Didn't</strong> → <strong>Pasado Simple</strong> (acciones terminadas). Sirve para <strong>TODAS</strong> las personas (<em>I, you, he, she, it, we, they</em>).</p>
+              <p>• En preguntas, <code>Do</code> y <code>Did</code> funcionan como el signo <strong>"¿"</strong> que avisa en qué tiempo está la pregunta.</p>
             </div>
 
             <!-- Tip de la garganta y del imán del pasado -->
@@ -1636,6 +1655,29 @@
           </div>
         </details>
 
+        <!-- Lectura Modelo: My Day Yesterday (1.ª persona) -->
+        <details class="bg-white rounded-2xl border border-indigo-200 shadow-sm overflow-hidden">
+          <summary class="p-4 flex items-center justify-between cursor-pointer select-none min-h-[54px] bg-indigo-50/60">
+            <span class="font-extrabold text-sm text-indigo-950">📖 Lectura Modelo: My Day Yesterday (1.ª persona)</span>
+            <span class="chevron text-indigo-600 text-xs shrink-0">▼</span>
+          </summary>
+          <div class="px-4 pb-4 space-y-3 border-t border-indigo-100 pt-3 text-xs">
+            <div class="flex flex-wrap gap-2">
+              <button type="button" onclick="speakB3MyDay()" class="min-h-[40px] px-3.5 py-1.5 rounded-xl bg-indigo-600 hover:bg-indigo-700 text-white font-extrabold active:scale-95 transition">🔊 Escuchar Lectura</button>
+              <button type="button" onclick="toggleB3MyDayEs()" class="min-h-[40px] px-3.5 py-1.5 rounded-xl bg-amber-50 hover:bg-amber-100 text-amber-800 border border-amber-200 font-extrabold active:scale-95 transition">🇪🇸 Ver / Ocultar Traducción</button>
+            </div>
+            <div id="b3-myday-en" class="bg-slate-50 border border-slate-200 rounded-xl p-3.5 leading-relaxed text-slate-800 space-y-2">
+              <p>Yesterday <strong>was</strong> a busy day for me. I <strong>woke up</strong> at 7:00 AM and <strong>drank</strong> a cup of coffee. Then, I <strong>ate</strong> breakfast with my family and <strong>walked</strong> to the bus stop. I <strong>started</strong> work at 9:00 AM. During the morning, I <strong>answered</strong> many emails and <strong>talked</strong> to my boss. I <strong>had</strong> a sandwich for lunch at 1:00 PM in the park.</p>
+              <p>In the afternoon, I <strong>finished</strong> my work and <strong>went</strong> to the supermarket. I <strong>bought</strong> some fruit and milk for the week. When I <strong>arrived</strong> home, I <strong>cooked</strong> dinner and <strong>watched</strong> a movie on TV. I <strong>felt</strong> very tired, so I <strong>went</strong> to bed early, at 10:30 PM. It <strong>was</strong> a productive day.</p>
+            </div>
+            <div id="b3-myday-es" class="hidden bg-amber-50/70 border border-amber-200 rounded-xl p-3.5 leading-relaxed text-slate-700 space-y-2">
+              <div class="font-black text-amber-900">🇪🇸 Traducción al Español</div>
+              <p>Ayer fue un día ocupado para mí. Me desperté a las 7:00 AM y tomé una taza de café. Luego desayuné con mi familia y caminé a la parada del autobús. Empecé a trabajar a las 9:00 AM. Durante la mañana respondí muchos correos y hablé con mi jefe. Almorcé un sándwich a la 1:00 PM en el parque.</p>
+              <p>En la tarde terminé mi trabajo y fui al supermercado. Compré algo de fruta y leche para la semana. Cuando llegué a casa, cociné la cena y vi una película en la tele. Me sentí muy cansado, así que me acosté temprano, a las 10:30 PM. Fue un día productivo.</p>
+            </div>
+          </div>
+        </details>
+
         <!-- Lectura de Tarea: Mark's Day Yesterday -->
         <details class="bg-white rounded-2xl border-2 border-teal-200 shadow-sm overflow-hidden">
           <summary class="p-4 flex items-center justify-between cursor-pointer select-none min-h-[54px] bg-teal-50/60">
@@ -1721,7 +1763,102 @@
       </div>
 
       <!-- ===================================== -->
-      <!-- SUB-VISTA B3-3: BANCO COMPLETO (227)  -->
+      <!-- SUB-VISTA B3-3: LAST Y AGO            -->
+      <!-- ===================================== -->
+      <div id="b3-lastago-view" class="hidden space-y-3">
+        <!-- Regla clave visual -->
+        <div class="bg-white rounded-2xl border border-slate-200 shadow-sm p-4 space-y-3 text-xs">
+          <div class="font-black text-sm text-slate-900">📅 Expresiones de Tiempo en Pasado: <code>LAST</code> vs. <code>AGO</code></div>
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-2">
+            <div class="bg-indigo-50 border border-indigo-200 rounded-xl p-3 space-y-1">
+              <div class="font-black text-indigo-900 text-sm">LAST <span class="font-normal text-xs">(el / la pasado/a)</span></div>
+              <p class="text-slate-700">Va <strong>ANTES</strong> de un <strong>nombre</strong> (día, mes, año, estación, festividad).</p>
+              <div class="font-mono text-[11px] text-indigo-800">last Friday • last night • last month • last year • last Christmas</div>
+            </div>
+            <div class="bg-teal-50 border border-teal-200 rounded-xl p-3 space-y-1">
+              <div class="font-black text-teal-900 text-sm">AGO <span class="font-normal text-xs">(hace...)</span></div>
+              <p class="text-slate-700">Va <strong>DESPUÉS</strong> de un <strong>número / cantidad de tiempo</strong>.</p>
+              <div class="font-mono text-[11px] text-teal-800">two days ago • ten minutes ago • three years ago</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Tips anti-error -->
+        <details class="bg-amber-50 border border-amber-200 rounded-2xl overflow-hidden text-xs">
+          <summary class="px-4 py-3 font-black text-amber-900 cursor-pointer select-none flex items-center justify-between gap-2">
+            <span>💡 Tips para NO Confundir LAST y AGO</span>
+            <span class="chevron text-amber-600 text-xs shrink-0">▼</span>
+          </summary>
+          <ul class="px-4 pb-3.5 pt-2 border-t border-amber-200/70 space-y-1.5 text-slate-700 leading-relaxed">
+            <li>• <strong>¿Hay número?</strong> (2 días, 10 minutos, 3 años) → usa <strong>AGO al final</strong> (❌ <em>ago two days</em> → ✅ <strong>two days ago</strong>).</li>
+            <li>• <strong>¿Es un nombre?</strong> (noche, viernes, Navidad, vacaciones) → usa <strong>LAST antes y SIN "the"</strong> (❌ <em>the last night</em> → ✅ <strong>last night</strong>).</li>
+            <li>• <strong>Truco en español:</strong> "hace dos días" en inglés se invierte → <em>dos días atrás</em> (<code>two days ago</code>).</li>
+          </ul>
+        </details>
+
+        <!-- Las 8 oraciones oficiales del PDF -->
+        <details class="bg-white rounded-2xl border border-slate-200 shadow-sm overflow-hidden">
+          <summary class="p-4 flex items-center justify-between cursor-pointer select-none min-h-[54px]">
+            <span class="font-extrabold text-sm text-slate-900">🔊 Las 8 Oraciones Oficiales del PDF (toca para oír)</span>
+            <span class="chevron text-slate-400 text-xs shrink-0">▼</span>
+          </summary>
+          <div class="px-4 pb-4 pt-3 border-t border-slate-100 grid grid-cols-1 sm:grid-cols-2 gap-2 text-xs">
+            <button onclick="speak('Last night, we watched a movie at home.')" class="text-left bg-indigo-50/60 hover:bg-indigo-100/60 border border-indigo-200 rounded-xl p-2.5 flex justify-between gap-2"><div><strong>1. Last night, we watched a movie at home.</strong><div class="text-[11px] text-slate-500">Anoche vimos una película en casa.</div></div><span>🔊</span></button>
+            <button onclick="speak('She traveled to China last month.')" class="text-left bg-indigo-50/60 hover:bg-indigo-100/60 border border-indigo-200 rounded-xl p-2.5 flex justify-between gap-2"><div><strong>2. She traveled to China last month.</strong><div class="text-[11px] text-slate-500">Ella viajó a China el mes pasado.</div></div><span>🔊</span></button>
+            <button onclick="speak('They finished the project last year.')" class="text-left bg-indigo-50/60 hover:bg-indigo-100/60 border border-indigo-200 rounded-xl p-2.5 flex justify-between gap-2"><div><strong>3. They finished the project last year.</strong><div class="text-[11px] text-slate-500">Ellos terminaron el proyecto el año pasado.</div></div><span>🔊</span></button>
+            <button onclick="speak('I sent the email ten minutes ago.')" class="text-left bg-teal-50/60 hover:bg-teal-100/60 border border-teal-200 rounded-xl p-2.5 flex justify-between gap-2"><div><strong>4. I sent the email ten minutes ago.</strong><div class="text-[11px] text-slate-500">Envié el correo hace diez minutos.</div></div><span>🔊</span></button>
+            <button onclick="speak('We moved to this neighborhood three years ago.')" class="text-left bg-teal-50/60 hover:bg-teal-100/60 border border-teal-200 rounded-xl p-2.5 flex justify-between gap-2"><div><strong>5. We moved to this neighborhood three years ago.</strong><div class="text-[11px] text-slate-500">Nos mudamos a este vecindario hace tres años.</div></div><span>🔊</span></button>
+            <button onclick="speak('He called two days ago to confirm the meeting.')" class="text-left bg-teal-50/60 hover:bg-teal-100/60 border border-teal-200 rounded-xl p-2.5 flex justify-between gap-2"><div><strong>6. He called two days ago to confirm the meeting.</strong><div class="text-[11px] text-slate-500">Él llamó hace dos días para confirmar la reunión.</div></div><span>🔊</span></button>
+            <button onclick="speak('Last Christmas, my sister and I cooked dinner.')" class="text-left bg-indigo-50/60 hover:bg-indigo-100/60 border border-indigo-200 rounded-xl p-2.5 flex justify-between gap-2"><div><strong>7. Last Christmas, my sister and I cooked dinner.</strong><div class="text-[11px] text-slate-500">La Navidad pasada, mi hermana y yo cocinamos la cena.</div></div><span>🔊</span></button>
+            <button onclick="speak('My family and I rewatched the movie two days ago.')" class="text-left bg-teal-50/60 hover:bg-teal-100/60 border border-teal-200 rounded-xl p-2.5 flex justify-between gap-2"><div><strong>8. My family and I rewatched the movie two days ago.</strong><div class="text-[11px] text-slate-500">Mi familia y yo volvimos a ver la película hace dos días.</div></div><span>🔊</span></button>
+          </div>
+        </details>
+
+        <!-- Mini-Práctica rápida: LAST o AGO -->
+        <details class="bg-white rounded-2xl border border-slate-200 shadow-sm overflow-hidden">
+          <summary class="p-4 flex items-center justify-between cursor-pointer select-none min-h-[54px]">
+            <span class="font-extrabold text-sm text-slate-900">⚡ Mini-Práctica Rápida: ¿LAST o AGO?</span>
+            <span class="chevron text-slate-400 text-xs shrink-0">▼</span>
+          </summary>
+          <div class="px-4 pb-4 pt-3 border-t border-slate-100 space-y-2.5 text-xs">
+            <div class="bg-slate-50 border border-slate-200 rounded-xl p-3 space-y-2">
+              <div class="font-bold text-slate-900">1. ___ Friday, I went to the cinema.</div>
+              <div class="flex gap-2">
+                <button type="button" onclick="checkLastAgo(1,'last','last','Last Friday, I went to the cinema.')" class="flex-1 min-h-[38px] rounded-lg bg-white border border-slate-200 font-extrabold active:scale-95">LAST</button>
+                <button type="button" onclick="checkLastAgo(1,'ago','last','Last Friday, I went to the cinema.')" class="flex-1 min-h-[38px] rounded-lg bg-white border border-slate-200 font-extrabold active:scale-95">AGO</button>
+              </div>
+              <div id="la-fb-1" class="hidden"></div>
+            </div>
+            <div class="bg-slate-50 border border-slate-200 rounded-xl p-3 space-y-2">
+              <div class="font-bold text-slate-900">2. She bought that car two years ___.</div>
+              <div class="flex gap-2">
+                <button type="button" onclick="checkLastAgo(2,'last','ago','She bought that car two years ago.')" class="flex-1 min-h-[38px] rounded-lg bg-white border border-slate-200 font-extrabold active:scale-95">LAST</button>
+                <button type="button" onclick="checkLastAgo(2,'ago','ago','She bought that car two years ago.')" class="flex-1 min-h-[38px] rounded-lg bg-white border border-slate-200 font-extrabold active:scale-95">AGO</button>
+              </div>
+              <div id="la-fb-2" class="hidden"></div>
+            </div>
+            <div class="bg-slate-50 border border-slate-200 rounded-xl p-3 space-y-2">
+              <div class="font-bold text-slate-900">3. I drank coffee twenty minutes ___.</div>
+              <div class="flex gap-2">
+                <button type="button" onclick="checkLastAgo(3,'last','ago','I drank coffee twenty minutes ago.')" class="flex-1 min-h-[38px] rounded-lg bg-white border border-slate-200 font-extrabold active:scale-95">LAST</button>
+                <button type="button" onclick="checkLastAgo(3,'ago','ago','I drank coffee twenty minutes ago.')" class="flex-1 min-h-[38px] rounded-lg bg-white border border-slate-200 font-extrabold active:scale-95">AGO</button>
+              </div>
+              <div id="la-fb-3" class="hidden"></div>
+            </div>
+            <div class="bg-slate-50 border border-slate-200 rounded-xl p-3 space-y-2">
+              <div class="font-bold text-slate-900">4. What did you do ___ vacation?</div>
+              <div class="flex gap-2">
+                <button type="button" onclick="checkLastAgo(4,'last','last','What did you do last vacation?')" class="flex-1 min-h-[38px] rounded-lg bg-white border border-slate-200 font-extrabold active:scale-95">LAST</button>
+                <button type="button" onclick="checkLastAgo(4,'ago','last','What did you do last vacation?')" class="flex-1 min-h-[38px] rounded-lg bg-white border border-slate-200 font-extrabold active:scale-95">AGO</button>
+              </div>
+              <div id="la-fb-4" class="hidden"></div>
+            </div>
+          </div>
+        </details>
+      </div>
+
+      <!-- ===================================== -->
+      <!-- SUB-VISTA B3-4: BANCO COMPLETO (227)  -->
       <!-- ===================================== -->
       <div id="b3-bank-view" class="hidden space-y-3">
         <!-- Tips de Memoria: Las 4 Familias Mágicas de Irregulares -->
